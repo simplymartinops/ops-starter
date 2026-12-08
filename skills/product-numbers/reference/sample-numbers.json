@@ -1,0 +1,48 @@
+{
+  "_note": "SAMPLE ONLY. An invented candle maker, given no name, with made-up figures, to show the shape and test the script. Not any real business's numbers.",
+  "updated": "2026-01-15",
+  "currency": "USD",
+  "fixed_costs_per_month": {
+    "workshop_rent": 400,
+    "software": 60,
+    "insurance": 40
+  },
+  "products": [
+    {
+      "name": "Sample Candle, 8 oz",
+      "price": 12.00,
+      "units_per_batch": 40,
+      "batch_costs": {"wax_and_wicks": 90.00, "labour": 60.00},
+      "per_unit_costs": {
+        "packaging_per_unit": 0.85,
+        "shipping_paid_by_seller": 0,
+        "payment_fee_pct": 2.9,
+        "payment_fee_fixed": 0.30,
+        "platform_fee_pct": 0
+      },
+      "expected_units_per_month": 150,
+      "advertised_price": 12.00
+    },
+    {
+      "name": "Sample Gift Box of Three",
+      "price": 30.00,
+      "units_per_batch": 10,
+      "batch_costs": {"wax_and_wicks": 110.00, "labour": 50.00},
+      "per_unit_costs": {
+        "packaging_per_unit": 3.20,
+        "payment_fee_pct": 2.9,
+        "payment_fee_fixed": 0.30
+      },
+      "expected_units_per_month": 20,
+      "mandatory_fees_charged_to_customer": {"handling": 2.00},
+      "advertised_price": 30.00
+    },
+    {
+      "name": "Sample Candle, new scent",
+      "price": 12.00,
+      "units_per_batch": 40,
+      "batch_costs": {"wax_and_wicks": null, "labour": 60.00},
+      "per_unit_costs": {"packaging_per_unit": 0.85, "payment_fee_pct": 2.9, "payment_fee_fixed": 0.30}
+    }
+  ]
+}

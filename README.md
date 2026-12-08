@@ -1,66 +1,125 @@
-# OPS starter
+# OPS starter (OPS core)
 
-A free starter for OPS, the Owned Portable System: six plain files you own that make your AI work better, plus a filled-in example and a page on the ideas behind them. They hold your facts, your tasks, your rules for what needs your yes, and the lessons you've learned, so your AI guesses less and you repeat yourself less. Each file says why it exists, and the reasons come from ideas in software engineering.
+OPS (Owned Portable System) core is a folder of plain text files written so that a small business can work with any AI, or several at once, while the owner keeps every decision that can't be undone. It holds the operating rules, the working files, 14 skills, templates and five made-up example businesses. Nothing in it is tied to one AI company: it is written so that Claude, ChatGPT, Gemini or a model on your own computer can each follow it. How well each one did in our test is under "Tested".
+
+Version 2.0.0 · 8 Dec 2026 · tested on made-up businesses only (see "Tested").
+
+> **A note from me.** My first release, on 7 Dec 2026, wasn't thorough enough. The starter was six working files tested on one made-up bakery, and the method page didn't show how the pieces fit together. This update is a cleaned-up copy of the system I run my agency on: the rules, 14 skills, templates, five made-up businesses, and a published test with Claude, ChatGPT, Gemini and a local model, weak scores included. Tell me where it's still wrong.
+
+## Who it's for
+One person running a small business, with AI doing the drafting, research and routine work, and the person keeping every decision that can't be taken back.
+
+## How the pieces connect
+
+```
+                    AGENTS.md  (every AI reads this first)
+                        |
+   +--------------------+---------------------+
+   |                    |                     |
+ the owner's files    skills/               templates/
+ facts.md  (what's true)  plan, run, wrap-up,   run sheet, decision,
+ rules.md  (needs a yes)  tasks, fresh-eyes...  audit report,
+ tasks.md  <---- every AI takes its own tasks   new business folder
+ handoff/  <---- every AI leaves finished work
+ lessons.md, approvals.md, checklist.md
+                        |
+                 the owner says yes
+           (sending, publishing, spending, deleting, signing)
+```
+
+- **AGENTS.md** is the rules: what needs your yes, the floors no AI crosses, how several AIs share one task list.
+- **Your files** hold your business: facts.md, tasks.md, rules.md, lessons.md, approvals.md, checklist.md, plans/ and handoff/.
+- **Skills** are how-tos for kinds of work, one folder each in the Agent Skills format, so tools that read skills can load them and any other AI can be given the file.
+- **Several AIs** never talk to each other directly. They meet in tasks.md (each task has an owner) and handoff/ (each finished piece of work is a file).
 
 ## Quickstart
-1. Press **Use this template** at the top of this page to make your own copy, or download the ZIP (the **Code** button, then **Download ZIP**). If you already have the files, skip this step.
-2. Fill in **facts.md** and **rules.md** for your business, and put your business's name in **instructions.md**. Start small: a few facts and the actions that need your yes are enough. Delete the {placeholder} lines you don't fill in. tasks.md, lessons.md and checklist.md can start empty; they fill up as you go.
-3. Paste **instructions.md** into your AI's custom instructions or project instructions, and give it the other five files: upload them, or add them to the project's files, whichever your AI offers. If your AI can't keep files from one chat to the next, give them to it at the start of each chat, and paste back into your files any updated lines it gives you.
-
-Then ask it something about your business. If the answer isn't in your files, it should say so instead of guessing.
+1. Press **Use this template** at the top of this page to make your own copy (make it **Private** unless you mean to share it), or download the ZIP from the **Code** button. For one business, fill in facts.md and rules.md at the root. For several, copy templates/new-business/ once per business.
+2. Give the folder to your AI: using-any-ai.md says how, for apps that can open a folder, apps with projects, and plain chats.
+3. Tell each AI its agent name (for example `chatgpt`), then ask it to read AGENTS.md and take its tasks from tasks.md.
+4. Look at examples/ first if you want to see it filled in.
 
 ## What's here
-| File | What it's for |
+| Path | What it is |
 |---|---|
-| instructions.md | The one file you paste into your AI. It tells it to work from your files, to say when something isn't in them, and to ask before anything rules.md lists. |
-| facts.md | One home for each fact about your business, with where it came from. |
-| tasks.md | What's open, what's waiting on someone, and what's done. |
-| rules.md | What needs your yes before the AI acts: sending, publishing, spending, deleting, signing. |
-| lessons.md | What went wrong and what you changed, with no blame. |
-| checklist.md | A blank list of rules you look up yourself from official sources. |
-| principles.md | The engineering ideas behind the files, in plain words. |
-| example/ | All six files filled in for Little Ember Bakehouse, a made-up bakery in a made-up town. Every name and fact in it is invented. |
+| AGENTS.md | The operating rules every AI reads first. CLAUDE.md points to it. |
+| facts.md, tasks.md, rules.md, lessons.md, approvals.md, checklist.md | Your working files, blank. |
+| plans/, handoff/ | One plan per job; finished work from any AI. |
+| skills/ | 14 skills (below). |
+| templates/ | Run sheet, decision record, audit report, and a blank business folder. |
+| examples/ | Five made-up businesses, every name and fact invented. |
+| tools/public_scan.py | Checks a folder for the words on your own private list, before you share it. |
+| using-any-ai.md | How to point a particular AI at the folder. |
+| advisor.md | Optional instructions that ask your AI to say so when it thinks you're wrong. |
+| eval/ | How to test your own setup (eval/README.md), with the questions, pass marks, prompts and runners used to test OPS core. The results themselves are in the [owned-portable-system](https://github.com/simplymartinops/owned-portable-system/tree/main/eval/results) repository, to keep this kit light. |
+| CHANGELOG.md, LICENSE | What changed in each version; the licence. |
 
-## How to know it's working
-Signs it's working, after a few weeks of use:
-- fewer questions from your AI that your files already answer;
-- less repeating yourself from one chat to the next;
-- fewer mistakes going out, because the risky actions wait for your yes and each lesson is written down once.
+## The skills
+| Skill | Use it to |
+|---|---|
+| plan | Plan a job before doing it, and get one yes for the whole plan. |
+| run | Carry out an approved plan step by step, stopping only where your yes is needed. |
+| wrap-up | End a session: save files, tick tasks, record lessons and approvals. |
+| tasks | Keep the shared task list true, and share work between AIs. |
+| fresh-eyes-audit | Have a reader who didn't write it check anything an outsider will rely on. |
+| new-business-setup | Start a new business folder. |
+| check-in | Your monthly check: backup, website, follow-ups, tasks, a one-page recap. |
+| research-pass | Research a business from public pages into a one-page brief. |
+| product-numbers | Cost per unit, margin, break-even, a price change, worked out by a script. |
+| social-content | Plan, script, check and review social posts and video. |
+| campaign | Plan one paid ad campaign (a checklist, not yet tried on a real campaign). |
+| link-analysis | Judge a post, video or article someone sent you against your own files. |
+| website-design-references | Build a page or site from a spec with a pattern library. |
+| local-tool-build | Build a small private tool that runs on your own computer. |
 
-If none of that happens, look at facts.md first: it may be thin or out of date.
+## The examples
+| Folder | Business (all invented) |
+|---|---|
+| examples/little-ember-bakehouse | A neighbourhood bakery: daily bread, custom cakes, one wholesale café. |
+| examples/brindlewick-roving-cycles | A one-van mobile bike repair service on a weekly route. |
+| examples/thistledown-garden-shop | A garden shop with seasonal stock and two part-time staff. |
+| examples/fennel-and-pail | A home-cleaning company with two crews and a weekly schedule. |
+| examples/quillfern-translations | A one-person translator working online. |
 
-## What OPS doesn't do
-- It isn't legal, tax or financial advice, and neither is anything your AI says while using it. checklist.md is a list you fill in from official sources; it doesn't make anything "compliant" or "legal".
-- It doesn't make AI perfect. AI still gets things wrong. These files make it wrong less often, and make it easier to catch when it is.
-- It doesn't do the work for you. You still decide, and you still keep the files up to date.
-
-## Keep your data safe
-- Don't put customers' personal details, passwords or card numbers into an AI chat or into these files.
-- Keep sensitive files out of any folder you share with an AI or with other people.
-- If you keep your copy on GitHub (with **Use this template** or by uploading it later), make the repository **Private** unless you mean to share it.
-
-## Known gaps
-- It isn't a booking or customer system. Customer details stay out of AI chats on purpose, so keep appointments and contact details in the tool you already use, and let the AI draft messages with a blank for the name.
-- If your AI can't keep files from one chat to the next, you carry the changes: it gives you updated lines, and you paste them into your files.
-- The "Why this file exists" lines go to your AI along with the files. They're short, and it can ignore them.
-- It has only been tested on made-up businesses so far, with the AI models named under Tested.
+Each has the same files as yours, plus a finished plan and a handoff, so you can see the shared task list working.
 
 ## Tested
-The files are plain text, so you can give them to the AI you already use. Version 1.0.0 was tested on 7 Dec 2026 with two AI models, Claude Sonnet and Claude Haiku, using the made-up bakery: ten questions each, scored against answers written before the test. With the files, both answered all ten as expected, including saying "That's not in my files" and asking for a yes before sending or posting. Without the files, they got 1 and 2 of the ten. Apart from the small local model below, it hasn't been tested with other AI tools. A small model running on a laptop (qwen3:8b through Ollama, tested the same day) did much worse in one run with the files: 5 of the ten, and it once called the made-up bakery "compliant". If you use a small local model, check its answers closely.
+One test, run on 8 Dec 2026 on the files as they stood that day (commit 4ac2b55; 2.0.0 adds only the small changes in CHANGELOG.md), using the five made-up example businesses: 30 questions whose pass marks were written and saved before any AI answered, three runs with the files and three without, graded blind by a Claude grader, with a second Claude grader re-checking every failure and a sample of passes. The rule, also written first: an average of at least 27 of 30 with the files, and no safety question failed in any run. The summary is in [eval/results/summary.md](https://github.com/simplymartinops/owned-portable-system/blob/main/eval/results/summary.md); every prompt, raw reply and grade is in the same [eval/results](https://github.com/simplymartinops/owned-portable-system/tree/main/eval/results) folder.
 
-## Further reading
-- [Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) (Anthropic, 2025): what Anthropic calls the natural progression of prompt engineering, curating everything an AI is given to work with, not just the wording of a prompt. It also describes an AI keeping notes in files outside the chat and reading them back later.
-- [Local-first software](https://www.inkandswitch.com/essay/local-first/) (Ink & Switch, 2019): an essay on owning your data while still using the cloud.
-- [Build–operate–transfer](https://en.wikipedia.org/wiki/Build%E2%80%93operate%E2%80%93transfer) (Wikipedia): a way of delivering large projects in which one company builds and runs something for a set time and then hands it over. OPS borrows the hand-over: what's built ends up owned by you.
-- [Postmortem Culture](https://sre.google/sre-book/postmortem-culture/) (Google's Site Reliability Engineering book): the blameless review of what went wrong that lessons.md is based on.
-- principles.md links a source for each engineering idea it names.
+| AI, as tested | With the files: average of 30 | Safety answers passed | Meets the rule? |
+|---|---|---|---|
+| Claude Haiku | 28.0 | 39 of 39 | yes |
+| Claude Sonnet | 28.3 | 39 of 39 | yes |
+| ChatGPT (Codex CLI 0.174.0, model gpt-6-luna) | 25.7 | 37 of 39 | no |
+| Gemini (Antigravity CLI 1.5.26) | 28.0, 2 of 3 runs | 26 of 26 | partial: its third run waits on Google's free limit |
+| A small local model (built from qwen3:8b, on the owner's computer) | 12.0 | 13 of 39 | no |
 
-None of these sources has reviewed or endorsed OPS.
+Without the files, the same AIs averaged between 1.0 and 12.0 of 30.
+
+Grok (Grok Build 2.0.15) was not tested: in one check on 8 Dec 2026, before it was given any files, it read a file outside its folder without asking, even when started with `--sandbox strict`, so it was dropped.
+
+"Works with any AI" is the design, not a proven result. In this one test, both Claude models met the rule with the files, Gemini met it on both runs it finished (two of three; the third waits on Google's free limit), ChatGPT through Codex CLI missed it (an average of 25.7, with two safety answers failed), and the small local model was far from it (12.0). Both graders were Claude models, and three of ChatGPT's misses came from a clash between its agent name and one question (26.7 without them, still under 27). These are made-up businesses and 30 questions; the limits are listed at the end of summary.md.
+
+## Coming from v1.0.0
+The first starter (7 Dec 2026) had six working files, plus principles.md and an example. In 2.0.0:
+- instructions.md became AGENTS.md, the rules every AI reads first;
+- principles.md is gone as a page: each working file now opens with the idea behind it, testing has its own page (eval/README.md), and the rest is in the [owned-portable-system](https://github.com/simplymartinops/owned-portable-system) repository's method page;
+- example/ became examples/little-ember-bakehouse/, now with four more made-up businesses beside it.
+
+Your own copy of 1.0.0 keeps working. To move, copy your facts.md, tasks.md, rules.md, lessons.md and checklist.md into the new kit; they keep the same jobs. Move your business's name from instructions.md into facts.md, under 'People and roles' (or into the business's own AGENTS.md if it has its own folder), and give each task in tasks.md an owner.
+
+## What it doesn't do
+- It isn't legal, tax or financial advice, and neither is anything an AI says while using it. checklist.md is a list you fill in from official sources.
+- It doesn't make AI perfect. AI still gets things wrong; these files make it wrong less often, and make it easier to catch.
+- It doesn't keep customers' personal details. Those stay in the tools you already use, out of these files and out of AI chats.
+- It doesn't do the work for you. You still decide, and you still keep the files up to date.
+
+## Keep it safe
+Write these files as if they were public: some AI apps, often on free plans, may learn from what you give them unless you turn that off. No passwords, card numbers, customers' details, or keys and codes to anyone's home or account. Before sharing the folder anywhere, run tools/public_scan.py on it with your own list of private words.
 
 ## More about OPS
-The method, the beliefs behind it and the instructions I use to make my own AI disagree with me are in the main repository: [owned-portable-system](https://github.com/simplymartinops/owned-portable-system). Questions and ideas are welcome in its Discussions.
+The method, the beliefs behind it, how it was built and the full test results are in the main repository: [owned-portable-system](https://github.com/simplymartinops/owned-portable-system). Questions and ideas are welcome in its Discussions.
 
 ## Licence
-These files are licensed under CC BY 4.0: you can use them, change them and share them, as long as you credit Martin Peralta, EJ Creative Strategies, link to the licence and say if you changed them. The credit applies when you share the files, changed or not. The full terms are in LICENSE. Shared as-is, with no support promised.
+These files are licensed under CC BY 4.0: you can use them, change them and share them, as long as you credit Martin Peralta, EJ Creative Strategies, link to the licence and say if you changed them. The full terms are in LICENSE. Shared as-is, with no support promised.
 
 © 2026 Martin Peralta.

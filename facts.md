@@ -5,6 +5,7 @@ Why this file exists: every fact about your business has one home. The engineeri
 How to use it:
 - One fact per line, with where it came from and the date you wrote it down or last checked it. If the source is you, write "me".
 - If you aren't sure of something, write "unconfirmed" instead of guessing. Your AI will treat it the same way.
+- Say how sure the source is, in the source's own words (for example: on the licence, the owner said so, a supplier's email, a post claims it). That wording travels with the fact wherever it is copied. A claim with no source stays out or is marked unconfirmed; it is never softened into vaguer words that still make the claim.
 - Other files point here instead of copying a fact.
 - Start small. Delete the rows and sections you don't need yet; an empty section is fine.
 - Leave out customers' personal details, passwords and card numbers. They don't belong in any file you give an AI.

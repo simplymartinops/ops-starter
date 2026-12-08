@@ -1,7 +1,56 @@
 # Changelog
 
-## v1.0.0 · 7 Dec 2026
-The first release.
+## 2.0.0 · 8 Dec 2026
+The first public release of OPS core. The version jumps from 0.2.1 to 2.0.0 so it matches the ops-starter release it replaces.
+
+> **A note from me.** My first release, on 7 Dec 2026, wasn't thorough enough. The starter was six working files tested on one made-up bakery, and the method page didn't show how the pieces fit together. This update is a cleaned-up copy of the system I run my agency on: the rules, 14 skills, templates, five made-up businesses, and a published test with Claude, ChatGPT, Gemini and a local model, weak scores included. Tell me where it's still wrong.
+
+- README.md: "Tested" now gives every model's result from eval/results/summary.md, including the weak ones.
+- lessons.md: the friction line.
+- using-any-ai.md: what AI use costs, and why a fresh chat is cheaper.
+- eval/README.md: says where the results are when you use the starter kit, which leaves them out.
+- eval/runners/run_cli.py: a comment no longer names the author's own folder.
+- ops-starter is now built from this folder. Coming from ops-starter 1.0.0: see the README.
+
+## 0.2.1 · 8 Dec 2026
+Results only; the rules and skills are unchanged.
+- eval/results: ChatGPT (Codex CLI, gpt-6-luna) and Gemini (Antigravity CLI) answered the frozen test set through their own apps, graded blind like the others. Gemini is partial (11 of 18 sessions; the rest after its free limit resets). Grok was not run. See summary.md, "Outside AIs through their own apps".
+- eval/runners: run_cli.py, the runner for agent apps' command lines; run_cli.md filled in for each app.
+- using-any-ai.md: the app-by-app table, each row checked on the app on 8 Dec 2026.
+
+## 0.2.0 · 8 Dec 2026
+Adds what a review of the author's own working system (8 Dec 2026) found that 0.1.0 lacked. Finding numbers are that review's.
+
+Added:
+- AGENTS.md: name the exact target before acting, and ask which when a request could mean more than one (F03); look a question up in the files before asking the owner (F08); one customer's matter at a time (F13); a twice-yearly review of whether each file and skill should still exist, with removal only by test (F60).
+- facts.md: how sure a source is travels with the fact, and a claim is never softened into vaguer words (F05).
+- lessons.md: the two kinds of lesson, pointing to AGENTS.md section 6 (F10).
+- approvals.md: a fingerprint of the approved file, short rows with the detail in a dated file, and an archive for old rows (F20).
+- templates/decision-record.md: recorded the same day; a later record governs (F21).
+- templates/run-sheet.md: an optional cost budget with readings (F24).
+- skills/wrap-up: check each write by fingerprint and write again if it differs (F34).
+- using-any-ai.md: a small local model is never the only reader of anything a customer relies on and never sees customers' records (F61); download and install checks (F63).
+- advisor.md: the current wording: concern at the end for work that is cheap to undo, look at every angle, "I'll check", check for gaps before saying it's done (F70, F71).
+- eval/README.md: how to test your own setup: a test set written first, with and without the files, blind grading, know the noise, old against new, measured removal, invented records only, real size, auditing the instructions themselves (F50 to F54, F57 to F59).
+- The blank business template (templates/new-business/) carries the same facts.md, lessons.md and approvals.md as the root.
+
+Left for later:
+- F79 (switch tools safely): its home is the public method page, not this folder.
+- Every finding the review graded medium (F11, F16 to F19, F22, F26, F29, F30, F32, F33, F37 to F39, F41, F42, F45, F47 to F49, F55, F56, F62, F64 to F69, F72, F74 to F77, F80, F81): kept small on purpose; several are already here in other words (for example F16, F17, F18, F26, F33, F41).
+- F14 (customer records through an AI with written permission) is not added: OPS keeps customers' records out of the files and chats entirely, which is stricter.
+
+## 0.1.0 · 8 Dec 2026
+The first version of OPS core.
+- AGENTS.md: the operating rules any AI reads first, including one shared tasks.md and a handoff/ folder for several AIs.
+- Blank working files at the root, and a blank business folder in templates/new-business/.
+- 14 skills in the Agent Skills format.
+- Templates: run sheet, decision record, audit report, new business.
+- Five made-up example businesses in examples/.
+- tools/public_scan.py: checks a folder for words that must never be published.
+- using-any-ai.md, advisor.md, and an empty eval/ folder.
+
+## ops-starter 1.0.0 · 7 Dec 2026
+The first release of the starter, before it was rebuilt from OPS core.
 - Six template files: instructions.md, facts.md, tasks.md, rules.md, lessons.md and checklist.md, each opening with why it exists.
 - A filled-in example for a made-up bakery, in example/.
 - principles.md: the engineering ideas behind the files, in plain words.
