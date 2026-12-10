@@ -1,6 +1,6 @@
 ---
 name: run
-description: Do one approved run sheet step by step, stopping only at its stop-points, then wrap up. Use when told "run: plans/<sheet>.md" or for a fast-lane job.
+description: "Carry out one approved plan (run sheet) step by step, stopping only where the owner's yes is needed, then wrap up. Use when told to run a plan in plans/, or for a small fast-lane job."
 ---
 
 # Run: do one approved run sheet
@@ -39,4 +39,4 @@ A fact keeps its original source wherever it is copied: say where and when it wa
 5. If your tools can send the owner a notice, send one line saying what needs them first.
 
 ## Source
-Part of OPS core 0.1.0 (8 Dec 2026). Licence: see LICENSE at the folder root.
+Part of OPS core (the version is in CHANGELOG.md), from https://github.com/simplymartinops/ops-starter. Licence: CC BY 4.0, credit Martin Peralta, EJ Creative Strategies (full terms in LICENSE).

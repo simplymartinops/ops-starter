@@ -52,4 +52,4 @@ MOTION PATTERNS SEEN ELSEWHERE, WITH LIMITS
 - If your site builder wraps custom code, test a small piece first. Whether it limits animation libraries, external scripts or frame rate is something to {CONFIRM} on a test page before promising it to the owner. Avoid base64 images and large pastes.
 
 ## Source
-Part of OPS core 0.1.0 (8 Dec 2026). Licence: see LICENSE at the folder root.
+Part of OPS core (the version is in CHANGELOG.md), from https://github.com/simplymartinops/ops-starter. Licence: CC BY 4.0, credit Martin Peralta, EJ Creative Strategies (full terms in LICENSE).

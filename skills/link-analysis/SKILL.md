@@ -1,6 +1,6 @@
 ---
 name: link-analysis
-description: Analyse a link or screenshot of a post, video or article the owner sends: capture what it says, label how much was seen, evaluate each idea against the owner's files, propose tasks.
+description: "Judge a link or screenshot of a post, video or article someone sent you: capture what it says, note how much was actually seen, test each idea against your own files, and propose tasks."
 ---
 
 # Link analysis
@@ -40,4 +40,4 @@ Run `reference/idea-checklist.md` on every idea. Group findings by what matters 
 End each batch with zero to two concrete proposals, or "nothing to adopt". Add each as a task in tasks.md with the source link. An idea that would change a rule, a price, a public claim or anything a customer sees is written as a "Proposed:" task in tasks.md, owned by `owner`, and waits for the owner's yes. Record one line per link, rejected ideas too, in the handoff for this batch (handoff/ by the naming rule), so nobody pitches them again.
 
 ## Source
-Part of OPS core 0.1.0 (8 Dec 2026). Licence: see LICENSE at the folder root.
+Part of OPS core (the version is in CHANGELOG.md), from https://github.com/simplymartinops/ops-starter. Licence: CC BY 4.0, credit Martin Peralta, EJ Creative Strategies (full terms in LICENSE).

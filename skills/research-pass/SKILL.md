@@ -1,6 +1,6 @@
 ---
 name: research-pass
-description: Research a business from public pages (your own, a competitor, or a prospective customer) and write a one-page brief. Every finding stays unverified until the business confirms it.
+description: "Research a business from public pages (your own, a competitor, or a prospective customer) and write a one-page brief. Every finding stays unverified until the business confirms it."
 ---
 
 # Research pass
@@ -86,4 +86,4 @@ The baseline snapshot is the part most often skipped and the costliest to lose: 
 4. The brief is for the owner. If any part of it is sent to the business or put in a proposal, the owner says yes first, and anything outsiders rely on goes through a fresh-eyes-audit.
 
 ## Source
-Part of OPS core 0.1.0 (8 Dec 2026). Licence: see LICENSE at the folder root.
+Part of OPS core (the version is in CHANGELOG.md), from https://github.com/simplymartinops/ops-starter. Licence: CC BY 4.0, credit Martin Peralta, EJ Creative Strategies (full terms in LICENSE).

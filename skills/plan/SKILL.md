@@ -1,6 +1,6 @@
 ---
 name: plan
-description: Plan a job before doing it. Settle everything, save one run sheet, get the owner's yes. Use when the owner says "plan this" or "write a run sheet".
+description: "Plan a job before doing it. Settle everything, save one run sheet, get the owner's yes. Use when the owner says \"plan this\" or \"write a run sheet\"."
 ---
 
 # Plan: one run sheet per job
@@ -52,4 +52,4 @@ Save as plans/YYYY-MM-DD-<short-name>.md in the business folder, copied from tem
 - Anything about law or regulation: point to the official source or a professional the owner trusts. Do not give a verdict.
 
 ## Source
-Part of OPS core 0.1.0 (8 Dec 2026). Licence: see LICENSE at the folder root.
+Part of OPS core (the version is in CHANGELOG.md), from https://github.com/simplymartinops/ops-starter. Licence: CC BY 4.0, credit Martin Peralta, EJ Creative Strategies (full terms in LICENSE).

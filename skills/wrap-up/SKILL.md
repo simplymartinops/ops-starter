@@ -1,11 +1,11 @@
 ---
 name: wrap-up
-description: End a work session safely. Save changed files in place, commit, tick tasks, record lessons and approvals. Use when the owner says "wrap up", "checkpoint" or "save progress".
+description: "End a work session safely. Save changed files in place, commit, tick tasks, record lessons and approvals. Use when the owner says \"wrap up\", \"checkpoint\" or \"save progress\"."
 ---
 
 # Wrap-up
 
-Run this when the owner says "wrap up", or when a session is ending and files changed. An approved run sheet that names wrap-up counts as the owner's "wrap up". Anything wrap-up would delete outright, rather than move to an archive folder, is named to the owner first.
+Decisions and finished work are saved into their files as they happen (AGENTS.md section 8, "Save as you go"), so wrap-up is the check and the close, not the first time anything is saved. Run this when the owner says "wrap up", or when a session is ending and files changed. An approved run sheet that names wrap-up counts as the owner's "wrap up". Anything wrap-up would delete outright, rather than move to an archive folder, is named to the owner first.
 For "checkpoint" or "save progress" in a long session, run steps 1, 5 and 6 for the files changed so far. The commit message starts "Checkpoint:". Leave lessons and the backup check for the full wrap-up.
 
 ## Only one at a time
@@ -38,4 +38,4 @@ If your AI cannot write to the folder, say so in your report. Put each unsaved f
 - Never adopt a "Proposed:" item yourself.
 
 ## Source
-Part of OPS core 0.2.0 (8 Dec 2026). Licence: see LICENSE at the folder root.
+Part of OPS core (the version is in CHANGELOG.md), from https://github.com/simplymartinops/ops-starter. Licence: CC BY 4.0, credit Martin Peralta, EJ Creative Strategies (full terms in LICENSE).

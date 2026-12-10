@@ -1,6 +1,6 @@
 ---
 name: local-tool-build
-description: Build a small private tool that runs on the owner's own computer (one local web page plus a standard-library Python server): structure, privacy, testing, delivery.
+description: "Build a small private tool that runs on your own computer (one local web page plus a small Python server with no extra installs): structure, privacy, testing and delivery."
 ---
 
 # Building a small private tool on the owner's computer
@@ -60,4 +60,4 @@ Use it for a tool only the owner uses: an editor, a converter, a dashboard over 
 - Update the spec and tasks.md with the evidence and what is still unchecked.
 
 ## Source
-Part of OPS core 0.1.0 (8 Dec 2026). Licence: see LICENSE at the folder root.
+Part of OPS core (the version is in CHANGELOG.md), from https://github.com/simplymartinops/ops-starter. Licence: CC BY 4.0, credit Martin Peralta, EJ Creative Strategies (full terms in LICENSE).

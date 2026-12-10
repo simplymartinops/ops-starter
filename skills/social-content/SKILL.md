@@ -1,6 +1,6 @@
 ---
 name: social-content
-description: Plan, script, check and review organic social posts and video for the owner's business: series, hooks, shot lists, platform rules, and review against the account's own numbers.
+description: "Plan, script, check and review organic social posts and video for your business: series, hooks, shot lists, platform rules, and review against the account's own numbers."
 ---
 
 # Social content
@@ -55,4 +55,4 @@ The brief and shot list live in the post's `post.md`.
 - Every three months, re-read the sources in `platforms.md` and update the lines and dates. Change `foundation.md` only when evidence shows a principle was wrong.
 
 ## Source
-Part of OPS core 0.1.0 (8 Dec 2026). Licence: see LICENSE at the folder root.
+Part of OPS core (the version is in CHANGELOG.md), from https://github.com/simplymartinops/ops-starter. Licence: CC BY 4.0, credit Martin Peralta, EJ Creative Strategies (full terms in LICENSE).

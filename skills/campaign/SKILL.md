@@ -1,6 +1,6 @@
 ---
 name: campaign
-description: Plan one paid ad campaign for the owner's own business (Meta, Google, TikTok): brief, offer, creative, landing page, follow-up and weekly reporting.
+description: "Plan one paid ad campaign for your own business (Meta, Google or TikTok): brief, offer, creative, landing page, follow-up and weekly reporting. A checklist, not yet tried on a real campaign."
 ---
 
 # Campaign
@@ -43,4 +43,4 @@ Use `reference/brief-template.md` for the brief and the campaign record.
 The owner has approved the brief in writing; every ad and the landing page passed the audit; spend was turned on by the owner; and the campaign record is saved in the business folder with its date and `handoff/` note naming what this checklist got wrong, each as a "Proposed:" task in tasks.md, owned by `owner`.
 
 ## Source
-Part of OPS core 0.1.0 (8 Dec 2026). Licence: see LICENSE at the folder root.
+Part of OPS core (the version is in CHANGELOG.md), from https://github.com/simplymartinops/ops-starter. Licence: CC BY 4.0, credit Martin Peralta, EJ Creative Strategies (full terms in LICENSE).

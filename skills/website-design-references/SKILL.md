@@ -1,6 +1,6 @@
 ---
 name: website-design-references
-description: Build or rework a website, landing page or page section from a spec, using a built-in pattern library and checks for contrast, targets, motion and focus.
+description: "Build or rework a website, landing page or page section from a spec, using a built-in pattern library and checks for contrast, targets, motion and focus."
 ---
 
 # Website design system and pattern library
@@ -216,4 +216,4 @@ Each recipe is a starting point, not a template. Workflow step 4 applies: at lea
 - Patterns proven on real builds are added as "Proposed:" tasks in tasks.md, owned by `owner`.
 
 ## Source
-Part of OPS core 0.1.0 (8 Dec 2026). Licence: see LICENSE at the folder root.
+Part of OPS core (the version is in CHANGELOG.md), from https://github.com/simplymartinops/ops-starter. Licence: CC BY 4.0, credit Martin Peralta, EJ Creative Strategies (full terms in LICENSE).

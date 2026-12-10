@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.0 · 10 Dec 2026
+Easier to start with; the rules and the test are unchanged except where listed.
+- skills/: every skill's description is now quoted and free of angle brackets, so all 14 pass the checker in Anthropic's skill-creator skill (quick_validate.py, from github.com/anthropics/skills, read and run 10 Dec 2026) and a strict YAML reader. Before, eight failed the strict reader (an unquoted colon) and run's description held `<sheet>`, which the skill checker rejects because angle brackets read as markup. Seven descriptions now speak to you directly ('your business', 'your own'), and each skill's last line names its source and licence, so a skill copied on its own still carries them.
+- ai-basics.md: new. How AI works in plain words (why it forgets, why it guesses, instructions, skills, agents, cost, privacy, local models), and why each file here exists.
+- README.md: three-step start first; the skills grouped into a core and three optional packs; the v1.0.0 move notes moved here, under 2.0.0.
+- AGENTS.md section 8 and skills/wrap-up: save as you go. A decision or finished piece of work is written into its file when it is made, not held for the end; "wrap up" checks the saves, ticks tasks and commits. A chat closed without "wrap up" loses nothing that was decided.
+- skills/tasks: description now says decisions are recorded as they are made (AGENTS.md section 8).
+
 ## 2.0.0 · 8 Dec 2026
 The first public release of OPS core. The version jumps from 0.2.1 to 2.0.0 so it matches the ops-starter release it replaces.
 
@@ -10,7 +18,14 @@ The first public release of OPS core. The version jumps from 0.2.1 to 2.0.0 so i
 - using-any-ai.md: what AI use costs, and why a fresh chat is cheaper.
 - eval/README.md: says where the results are when you use the starter kit, which leaves them out.
 - eval/runners/run_cli.py: a comment no longer names the author's own folder.
-- ops-starter is now built from this folder. Coming from ops-starter 1.0.0: see the README.
+- ops-starter is now built from this folder.
+
+Coming from ops-starter 1.0.0 (7 Dec 2026), which had six working files, plus principles.md and an example:
+- instructions.md became AGENTS.md, the rules every AI reads first;
+- principles.md is gone as a page: each working file now opens with the idea behind it, testing has its own page (eval/README.md), and the rest is in the [owned-portable-system](https://github.com/simplymartinops/owned-portable-system) repository's method page;
+- example/ became examples/little-ember-bakehouse/, now with four more made-up businesses beside it.
+
+Your own copy of 1.0.0 keeps working. To move, copy your facts.md, tasks.md, rules.md, lessons.md and checklist.md into the new kit; they keep the same jobs. Move your business's name from instructions.md into facts.md, under 'People and roles' (or into the business's own AGENTS.md if it has its own folder), and give each task in tasks.md an owner.
 
 ## 0.2.1 · 8 Dec 2026
 Results only; the rules and skills are unchanged.

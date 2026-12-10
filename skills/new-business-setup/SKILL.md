@@ -1,6 +1,6 @@
 ---
 name: new-business-setup
-description: Start a new business folder in OPS from the template: ask the owner first, fill facts and rules, add the first tasks. Use when a business has no folder yet.
+description: "Set up the OPS folder for your own business (or each business, if you run several) from the template: ask first, fill in facts and rules, add the first tasks. Use when a business has no folder yet."
 ---
 
 # New business setup
@@ -40,4 +40,4 @@ In a few lines: what was created, how many {CONFIRM}s remain and the three that 
 - Never send, publish, sign or spend as part of setup.
 
 ## Source
-Part of OPS core 0.1.0 (8 Dec 2026). Licence: see LICENSE at the folder root.
+Part of OPS core (the version is in CHANGELOG.md), from https://github.com/simplymartinops/ops-starter. Licence: CC BY 4.0, credit Martin Peralta, EJ Creative Strategies (full terms in LICENSE).

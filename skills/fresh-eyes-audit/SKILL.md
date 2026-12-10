@@ -1,6 +1,6 @@
 ---
 name: fresh-eyes-audit
-description: Before anything an outsider will rely on goes out, a reader who did not write it checks it against the owner's files. Use for quotes, claim pages, legal pages, signed papers.
+description: "Before anything an outsider will rely on goes out, a reader who did not write it checks it against the owner's files. Use for quotes, claim pages, legal pages, signed papers."
 ---
 
 # Fresh-eyes audit
@@ -54,4 +54,4 @@ A document is CLEARED only for the exact checksum recorded; any later edit means
 - `reference/checklists.md`: what to check and which evidence to give, per document type.
 
 ## Source
-Part of OPS core 0.1.0 (8 Dec 2026). Licence: see LICENSE at the folder root.
+Part of OPS core (the version is in CHANGELOG.md), from https://github.com/simplymartinops/ops-starter. Licence: CC BY 4.0, credit Martin Peralta, EJ Creative Strategies (full terms in LICENSE).

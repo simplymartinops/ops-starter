@@ -2,7 +2,7 @@
 
 Read this file first, whichever AI you are. It is the operating rules for a small business run by one person (the owner) with help from one or more AIs. It is plain Markdown in the AGENTS.md format (agents.md), so many tools read it on their own; any other AI can be given it as its instructions.
 
-OPS core · version 2.0.0 · 8 Dec 2026
+OPS core · version 2.1.0 · 10 Dec 2026
 
 ## 1. Who decides, who works
 - **The owner decides** and speaks for the business. The owner talks to customers, suppliers and anyone outside the business. An AI drafts what the owner sends.
@@ -123,7 +123,8 @@ These are absolute. Each protects a customer, another person or the law. A floor
 ## 8. Files and the end of a session
 - **Living files keep one name**, with no version in the file name; the version and date are a line inside. Dated records (plans, decisions, audits) keep their dates.
 - **Write files in place from the current file**, never retyped from memory or chat: retyped text drifts.
-- **At the end of a session** (skills/wrap-up): write each changed file in place, tick what finished in tasks.md and add what came up, propose lessons, and, if the folder is a git repository, make one commit and check nothing is left uncommitted.
+- **Save as you go.** When the owner decides something or a piece of work is finished, write it into its file then (a fact into facts.md, a task change into tasks.md, a yes into approvals.md, work into handoff/), not at the end. A chat that closes early, or that the owner simply leaves, then loses nothing that was decided. If you can't write files, give the owner the lines to paste at that moment.
+- **At the end of a session** (skills/wrap-up): check every save was made, tick what finished in tasks.md and add what came up, propose lessons, and, if the folder is a git repository, make one commit and check nothing is left uncommitted.
 - **Ship something.** A session ends with something built, sent (with the owner's yes) or tested, or a task moved forward. A session that ships nothing names the one step it unblocked.
 
 ## 9. Keep it small

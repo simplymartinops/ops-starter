@@ -1,6 +1,6 @@
 ---
 name: check-in
-description: A monthly check-in the owner runs with an AI on their own business: dated backup, read-only website check, follow-up flows, tidy task list, lessons, one-page recap.
+description: "Run a monthly check-in on your own business with an AI: a dated backup, a read-only website check, follow-up flows, a tidy task list, lessons and a one-page recap."
 ---
 
 # Check-in (monthly)
@@ -50,4 +50,4 @@ Add the findings as tasks, add a "Next check-in" task due about a month out (own
 - Never state a price from memory; point to the owner's price file.
 
 ## Source
-Part of OPS core 0.1.0 (8 Dec 2026). Licence: see LICENSE at the folder root.
+Part of OPS core (the version is in CHANGELOG.md), from https://github.com/simplymartinops/ops-starter. Licence: CC BY 4.0, credit Martin Peralta, EJ Creative Strategies (full terms in LICENSE).

@@ -1,6 +1,6 @@
 ---
 name: product-numbers
-description: Work out a product's cost per unit, margin, break-even or the effect of a price change from a numbers file, with the maths done by a script. Use for businesses that sell products.
+description: "Work out a product's cost per unit, margin, break-even or the effect of a price change from a numbers file, with the maths done by a script. Use for businesses that sell products."
 ---
 
 # Product numbers
@@ -50,4 +50,4 @@ Per product the script prints: price, any mandatory fees, what the seller takes 
 - It does not file, book or forecast anything.
 
 ## Source
-Part of OPS core 0.1.0 (8 Dec 2026). Licence: see LICENSE at the folder root.
+Part of OPS core (the version is in CHANGELOG.md), from https://github.com/simplymartinops/ops-starter. Licence: CC BY 4.0, credit Martin Peralta, EJ Creative Strategies (full terms in LICENSE).

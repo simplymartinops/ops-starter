@@ -1,6 +1,6 @@
 ---
 name: tasks
-description: Keep the shared task list (tasks.md) true: read it at the start, record decisions, tick with evidence, add what came up, and share work between AIs without clashes.
+description: "Keep the shared task list (tasks.md) true: read it at the start, record decisions as they are made, tick with evidence, add what came up, and share work between several AIs without clashes."
 ---
 
 # Tasks
@@ -52,4 +52,4 @@ A deadline that matters by law, contract or money goes on the list with its due 
 - Never state a price or a legal conclusion in a task; mark it {CONFIRM}.
 
 ## Source
-Part of OPS core 0.1.0 (8 Dec 2026). Licence: see LICENSE at the folder root.
+Part of OPS core (the version is in CHANGELOG.md), from https://github.com/simplymartinops/ops-starter. Licence: CC BY 4.0, credit Martin Peralta, EJ Creative Strategies (full terms in LICENSE).
