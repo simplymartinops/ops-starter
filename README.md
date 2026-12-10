@@ -35,6 +35,7 @@ Want to see it filled in first? Open [examples/little-ember-bakehouse](examples/
 
 - **AGENTS.md** is the rules: what needs your yes, the lines no AI crosses, how several AIs share one task list.
 - **Your files** hold your business. Each fact lives in one place.
+- **tasks.md is your board:** what's open, what's waiting on whom and since when, and what's done. Any AI can read it, and you can open it in any text editor.
 - **Skills** are how-tos the AI loads when a job matches (below).
 - **Several AIs** never talk to each other directly. They meet in tasks.md (each task has an owner) and handoff/ (each finished piece of work is a file).
 

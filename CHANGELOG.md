@@ -4,7 +4,7 @@
 Easier to start with; the rules and the test are unchanged except where listed.
 - skills/: every skill's description is now quoted and free of angle brackets, so all 14 pass the checker in Anthropic's skill-creator skill (quick_validate.py, published at github.com/anthropics/skills; run 10 Dec 2026) and a strict YAML reader. Before, eight failed the strict reader (an unquoted colon) and run's description held `<sheet>`, which the skill checker rejects because angle brackets read as markup. Seven descriptions now speak to you directly ('your business', 'your own'), and each skill's last line names its source and licence, so a skill copied on its own still carries them.
 - ai-basics.md: new. How AI works in plain words (why it forgets, why it guesses, instructions, skills, agents, cost, privacy, local models), and why each file here exists.
-- README.md: three-step start first; the skills grouped into a core and three optional packs; the v1.0.0 move notes moved here, under 2.0.0.
+- README.md: three-step start first; tasks.md named as your board; the skills grouped into a core and three optional packs; the v1.0.0 move notes moved here, under 2.0.0.
 - AGENTS.md section 8 and skills/wrap-up: save as you go. A decision or finished piece of work is written into its file when it is made, not held for the end; "wrap up" checks the saves, ticks tasks and commits. A chat closed without "wrap up" loses nothing that was decided.
 - skills/tasks: description now says decisions are recorded as they are made (AGENTS.md section 8).
 
