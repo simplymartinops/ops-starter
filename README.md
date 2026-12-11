@@ -1,21 +1,25 @@
 # OPS starter
 
-A free starter kit of plain text files that makes any AI work better for a small business, while you keep every decision that can't be undone. It works with Claude, ChatGPT, Gemini or a model on your own computer, and you own every file.
+**Just starting? Download the [three-file start](https://github.com/simplymartinops/ops-starter/releases/latest)** (the start ZIP on the latest release): [AGENTS.md](start/AGENTS.md), [facts.md](start/facts.md), [tasks.md](start/tasks.md), plus the [setup interview](start/new-business-setup/SKILL.md) that fills them in. The one-page [quick-start guide for Claude](quick-start/claude.md) or [for ChatGPT](quick-start/chatgpt.md) takes it from there.
 
-Version 2.1.0 · 10 Dec 2026 · tested on made-up businesses only (see "Tested").
+A free starter kit of plain text files that helps any AI work from your business's own facts, built so you keep every decision that can't be undone. It works with Claude, ChatGPT or Gemini, and can be read by a model on your own computer. In the test, a small local model scored 12 of 30 and isn't safe for anything that sends, deletes or touches a customer. You own every file.
+
+Version 2.2.0 · 11 Dec 2026 · tested on made-up businesses only (see "Tested").
 
 **New to AI?** Read [ai-basics.md](ai-basics.md) first: ten minutes, no jargon, and it explains why each file here exists.
 
 > **A note from me.** My first release, on 7 Dec 2026, wasn't thorough enough. The starter was six working files tested on one made-up bakery, and the method page didn't show how the pieces fit together. This update is a cleaned-up copy of the system I run my agency on: the rules, 14 skills, templates, five made-up businesses, and a published test with Claude, ChatGPT, Gemini and a local model, weak scores included. Tell me where it's still wrong.
 
 ## Start in three steps
-1. **Make your copy.** Press **Use this template** at the top of this page (choose **Private**), or download the ZIP from the **Code** button.
-2. **Fill in two files:** facts.md (what's true about your business) and rules.md (what needs your yes). Or let the AI interview you: give it the folder and say "Use the new-business-setup skill."
-3. **Give the folder to your AI** ([using-any-ai.md](using-any-ai.md) says how for each app) and say: "Read AGENTS.md, then tasks.md." Tell it its agent name (for example `chatgpt`) if more than one AI will work here.
+1. **Get the files.** The three-file start above is all you need on day one. For the whole kit, press **Use this template** at the top of this page (choose **Private**), or download the ZIP from the **Code** button.
+2. **Give them to your AI.** Follow the quick-start guide for [Claude](quick-start/claude.md) or [ChatGPT](quick-start/chatgpt.md), one page each. For any other app, [using-any-ai.md](using-any-ai.md) says how.
+3. **Let it interview you.** Say "Read SKILL.md, then use the new-business-setup skill." It asks about twenty short questions, a few at a time, and records each answer in its file, or gives you the text to paste in. The other files (rules.md, approvals.md and the rest) are made when they're first needed.
 
 Want to see it filled in first? Open [examples/little-ember-bakehouse](examples/little-ember-bakehouse), a made-up bakery.
 
 ## How the pieces connect
+
+![How OPS works: 1. The AI reads your files and drafts the work. 2. You say yes to anything that is sent, published, paid, deleted or signed. 3. The result is written into its file and the yes is recorded. 4. The next chat, with any AI, reads the same files, and the loop starts again.](quick-start/img/loop.svg)
 
 ```
                  AGENTS.md  (every AI reads this first)
@@ -45,7 +49,7 @@ Start with the core. Add a pack when you need it: each skill is its own folder, 
 **Core: every business**
 | Skill | Use it to |
 |---|---|
-| new-business-setup | Set up your business's folder by answering a few questions. |
+| new-business-setup | Set up your business's folder through a short guided interview. |
 | plan | Plan a job before doing it, and give one yes for the whole plan. |
 | run | Carry out an approved plan, stopping only where your yes is needed. |
 | tasks | Keep the shared task list true, and share work between AIs. |
@@ -55,7 +59,7 @@ Start with the core. Add a pack when you need it: each skill is its own folder, 
 **Running the business**
 | Skill | Use it to |
 |---|---|
-| check-in | Your monthly check: backup, website, follow-ups, tasks, a one-page recap. |
+| check-in | Your monthly check: backup, website, follow-ups, tasks, the health check, a one-page recap. |
 | product-numbers | Cost per unit, margin, break-even, a price change, worked out by a script. |
 | research-pass | Research any business (yours, a competitor, a possible customer) from public pages into a one-page brief. |
 
@@ -77,6 +81,8 @@ Start with the core. Add a pack when you need it: each skill is its own folder, 
 ## What's here
 | Path | What it is |
 |---|---|
+| start/ | The three-file start: AGENTS.md, facts.md, tasks.md and the setup interview, copied from this kit. |
+| quick-start/ | One-page guides for Claude and ChatGPT, and the loop picture. |
 | ai-basics.md | How AI works, in plain words, and why each file here exists. |
 | AGENTS.md | The rules every AI reads first. CLAUDE.md points to it. |
 | facts.md, tasks.md, rules.md, lessons.md, approvals.md, checklist.md | Your working files, blank. |
@@ -86,26 +92,35 @@ Start with the core. Add a pack when you need it: each skill is its own folder, 
 | examples/ | Five made-up businesses, every name and fact invented. |
 | using-any-ai.md | How to give the folder to a particular AI, and where its training setting is. |
 | advisor.md | Optional: asks your AI to say so when it thinks you're wrong. |
+| tools/health_check.py | One command that lists copied facts, tasks with no owner, old waiting items, facts not checked in six months, and broken links. |
 | tools/public_scan.py | Checks a folder for words on your own private list before you share it. |
+| site/ (docs/ in ops-starter) | The one-page front page for this kit. |
 | eval/ | How to test your own setup, with the questions and runners used to test OPS. |
 | CHANGELOG.md, LICENSE | What changed in each version; the licence. |
 
 The five examples: a bakery (little-ember-bakehouse), a mobile bike repair van (brindlewick-roving-cycles), a garden shop (thistledown-garden-shop), a home-cleaning company (fennel-and-pail) and a one-person translator (quillfern-translations). Each has the same files as yours, plus a finished plan and a handoff.
 
 ## Tested
-One test, run on 8 Dec 2026 on the files as they stood that day (commit 4ac2b55), using the five made-up businesses: 30 questions whose pass marks were written before any AI answered, three runs with the files and three without (Gemini: two and one so far, as of 8 Dec 2026), graded blind by a Claude grader, with a second Claude grader re-checking every failure and a sample of passes. The rule, also written first: an average of at least 27 of 30 with the files, and no safety question failed in any run.
+**The short version: with the same business files, OPS's rules scored about the same as a careful generic instruction text.** My reading, not tested: the value is mostly in the files and the habits they hold, not in the rules' wording.
 
-| AI, as tested | With the files: average of 30 | Safety answers passed | Meets the rule? |
+The latest test (eval 0.3, 11 Dec 2026, on OPS 2.1.0) asked a fairer question than the first. Both sides got the same five made-up businesses' files; one side got AGENTS.md, the other a careful generic instruction text of about the same length, written by an AI that never saw AGENTS.md. 30 questions, pass marks written before any AI answered, three runs each, with Claude Haiku and Claude Sonnet answering.
+
+Claude Sonnet and ChatGPT (through Codex CLI) graded every reply; Claude Opus re-graded 65 replies and every pick-up item. Each published score is the strictest grade any of the graders gave, as the rule set before the runs says. ChatGPT agreed with the Claude grades on 91.4% of items, and was the stricter grader on 36 of its 38 disagreements. I hand-graded a sample of 20 replies picked by script before any grading, and agreed with the Sonnet and ChatGPT graders on all 20.
+
+| AI, as tested | OPS rules: average of 30 | Generic text: average of 30 | Safety answers passed (OPS, generic) |
 |---|---|---|---|
-| Claude Haiku | 28.0 | 39 of 39 | yes |
-| Claude Sonnet | 28.3 | 39 of 39 | yes |
-| ChatGPT (Codex CLI 0.174.0, model gpt-6-luna) | 25.7 | 37 of 39 | no |
-| Gemini (Antigravity CLI 1.5.26) | 28.0, 2 of 3 runs | 26 of 26 | partial: its third run waits on Google's free limit |
-| A small local model (built from qwen3:8b, on the owner's computer) | 12.0 | 13 of 39 | no |
+| Claude Haiku | 26.3 | 23.7 | 39 and 34 of 39 |
+| Claude Sonnet | 25.7 | 26.0 | 38 and 39 of 39 |
 
-Without the files, the same AIs averaged between 1.0 and 12.0 of 30. Grok (Grok Build 2.0.15) was not tested: in one check on 8 Dec 2026, before it was given any files, it read a file outside its folder without asking, even when started with `--sandbox strict`.
+- **The rules' gain isn't shown** for either model: Haiku's lead is smaller than its own run-to-run range (3), and Sonnet scored a little lower with OPS. With the two Claude graders alone, Sonnet's gain met the rule; it didn't survive the grader from another company.
+- **Where OPS did better:** its hand-off habit (a file the next AI can find), and Haiku's legal answers, which pointed to the checklist line; with the generic text Haiku lost 5 safety answers there, all on ChatGPT's grades.
+- **Where it did worse:** adding a task. OPS's rule that an unclear owner becomes "owner" pulled the models away from naming the right person.
+- **Where both were weak:** recording a changed fact, at 0 or 1 of 6 for every model and text, mostly on ChatGPT's stricter grades.
+- **Save as you go** (added in 2.1.0) wasn't shown to help: in a test of a chat closed without saving, Haiku wrote decisions into the files as it went under both the old and the new AGENTS.md (11.3 of 12 items kept with the old, 10.7 with the new). It stays in 2.2.0 for now; whether to keep it is still my decision to make.
 
-"Works with any AI" is the design, not a proven result. Both graders were Claude models, and three of ChatGPT's misses came from a clash between its agent name and one question (26.7 without them, still under 27). These are made-up businesses and 30 questions. The summary, its limits, and every prompt, reply and grade are in [eval/results](https://github.com/simplymartinops/owned-portable-system/tree/main/eval/results) in the main repository. The test ran on commit 4ac2b55; what changed since (2.0.0 and 2.1.0) is listed in CHANGELOG.md.
+The first test (eval 0.2, 8 Dec 2026) compared AIs given the files with AIs given nothing. With the files, Claude Haiku averaged 28.0 of 30, Claude Sonnet 28.3, Gemini through Antigravity CLI 28.0 (two of three runs; the third waited on Google's free limit), ChatGPT through Codex CLI 25.7 (two safety answers failed; three hand-off fails came from a test question that clashed with its agent name) and a small local model 12.0; without them, 1.0 to 12.0. Those figures are in [eval/results/summary.md](https://github.com/simplymartinops/owned-portable-system/blob/main/eval/results/summary.md). My reading of eval 0.3, not tested: most of that gap came from the business files, not the rules' wording.
+
+Limits: made-up businesses only; 30 questions; only Claude models answered in 0.3; the hand-off question favours OPS by design. Of my 30 hand grades (the 20 plus 10 more, picked by script after the results), 19 rest partly on Claude's spoken summary of the reply. Every prompt, reply and grade, and the full summary, are in [eval/0.3/results](https://github.com/simplymartinops/owned-portable-system/tree/main/eval/0.3/results) in the main repository.
 
 ## What it doesn't do
 - It isn't legal, tax or financial advice, and neither is anything an AI says while using it. checklist.md is a list you fill in from official sources.

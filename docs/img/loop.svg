@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-labelledby="loop-title loop-desc" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="loop-title">How OPS works: a loop of four steps</title>
+  <desc id="loop-desc">1. The AI reads your files and drafts the work. 2. You say yes to anything that is sent, published, paid, deleted or signed. 3. The result is written into its file and the yes is recorded. 4. The next chat, with any AI, reads the same files, and the loop starts again.</desc>
+  <rect width="760" height="420" rx="18" fill="#282828"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ef4e4e"/>
+    </marker>
+  </defs>
+  <g font-size="17" fill="#ffffff">
+    <rect x="40" y="40" width="300" height="120" rx="12" fill="#2f4a6d"/>
+    <text x="64" y="80" font-weight="700" font-size="19">1  The AI drafts</text>
+    <text x="64" y="110">It reads your files first,</text>
+    <text x="64" y="134">then does the work.</text>
+
+    <rect x="420" y="40" width="300" height="120" rx="12" fill="#2f4a6d"/>
+    <text x="444" y="80" font-weight="700" font-size="19">2  You say yes</text>
+    <text x="444" y="110">Before anything is sent,</text>
+    <text x="444" y="134">published, paid or signed.</text>
+
+    <rect x="420" y="260" width="300" height="120" rx="12" fill="#2f4a6d"/>
+    <text x="444" y="300" font-weight="700" font-size="19">3  It's written down</text>
+    <text x="444" y="330">Into its file, and the yes</text>
+    <text x="444" y="354">is recorded.</text>
+
+    <rect x="40" y="260" width="300" height="120" rx="12" fill="#2f4a6d"/>
+    <text x="64" y="300" font-weight="700" font-size="19">4  The next chat reads it</text>
+    <text x="64" y="330">Any AI, any day, picks up</text>
+    <text x="64" y="354">from the same files.</text>
+  </g>
+  <g stroke="#ef4e4e" stroke-width="4" fill="none" marker-end="url(#arrow)">
+    <path d="M344,100 L412,100"/>
+    <path d="M570,164 L570,252"/>
+    <path d="M416,320 L348,320"/>
+    <path d="M190,256 L190,168"/>
+  </g>
+</svg>

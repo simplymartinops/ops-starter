@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.2.0 · 11 Dec 2026
+An easier start; the rules are unchanged except for one line in AGENTS.md section 2.
+- start/ (in ops-starter, and as a release ZIP): the three-file start, AGENTS.md, facts.md and tasks.md, plus the setup interview's SKILL.md and a five-line README. The files are copied from this kit when it is published, so they can't drift from it.
+- AGENTS.md section 2: a folder can start with only AGENTS.md, facts.md and tasks.md; each other file is made when it is first needed (rules.md at setup, approvals.md at the first yes, and so on).
+- quick-start/claude.md and quick-start/chatgpt.md: one page each, about five minutes, every app step checked against that app's help pages on 11 Dec 2026 and linked. The setting that decides whether your chats train the model comes first.
+- skills/new-business-setup: now a guided interview of about twenty plain questions, asked a few at a time, each answer written into its file as it comes. It makes rules.md before it finishes, and approvals.md waits for the first yes. Its "Never" section and the one-business-per-folder rule are unchanged.
+- tools/health_check.py (new, with tests in tools/tests/): one command that lists facts copied into a second working file, tasks with no owner, waiting items older than 14 days, facts not checked in six months, and broken links, and counts the {placeholders} left. It changes nothing.
+- skills/check-in: the monthly check runs the health check and asks you about each stale fact, one at a time.
+- README.md: the three-file start first; "Start in three steps" points to the guides; the loop picture (quick-start/img/loop.svg); "Tested" now reports eval 0.3, which found that with the same files the rules scored about the same as a careful generic text.
+- site/ (published as docs/ in ops-starter, for GitHub Pages): a one-page front page for the kit, with its fonts and their licences. It sets no cookies and loads nothing from other sites.
+
 ## 2.1.0 · 10 Dec 2026
 Easier to start with; the rules and the test are unchanged except where listed.
 - skills/: every skill's description is now quoted and free of angle brackets, so all 14 pass the checker in Anthropic's skill-creator skill (quick_validate.py, published at github.com/anthropics/skills; run 10 Dec 2026) and a strict YAML reader. Before, eight failed the strict reader (an unquoted colon) and run's description held `<sheet>`, which the skill checker rejects because angle brackets read as markup. Seven descriptions now speak to you directly ('your business', 'your own'), and each skill's last line names its source and licence, so a skill copied on its own still carries them.

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Owned Portable System (OPS) starter: plain files that help any AI work for your small business</title>
+<meta name="description" content="A free starter kit of plain text files that helps any AI work from your small business's own facts, built so you keep every decision that can't be undone.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="./">OPS<span>.</span></a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#start">Start here</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#tested">Tested</a></li>
+        <li><a href="https://github.com/simplymartinops/ops-starter">The full kit</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap hero">
+    <div>
+      <h1>Your business, in three plain files any AI can read.</h1>
+      <p class="lede">The Owned Portable System (OPS) starter is a free kit of plain text files that helps any AI work from your business's own facts, built so you keep every decision that can't be undone. It works with Claude, ChatGPT or Gemini, and can be read by a model on your own computer. In the test, a small local model scored 12 of 30 and isn't safe for anything that sends, deletes or touches a customer. You own every file.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/simplymartinops/ops-starter/releases/latest">Download the three-file start</a>
+        <a class="btn ghost" href="#start">See the three steps</a>
+      </div>
+    </div>
+    <ul class="files" aria-label="The three files you start with">
+      <li><span class="name">AGENTS.md</span><span class="what">The rules every AI reads first: what needs your yes, and the lines every AI is told not to cross.</span></li>
+      <li><span class="name">facts.md</span><span class="what">What's true about your business. Each fact lives in one place.</span></li>
+      <li><span class="name">tasks.md</span><span class="what">Your board: what's open, what's waiting on whom, and what's done.</span></li>
+    </ul>
+  </div>
+
+  <section id="start" aria-labelledby="start-h">
+    <div class="wrap">
+      <h2 id="start-h">Start in three steps</h2>
+      <ol class="steps">
+        <li>
+          <h3>Get the files</h3>
+          <p>The <a href="https://github.com/simplymartinops/ops-starter/releases/latest">three-file start</a> (the start ZIP on the latest release) holds the three files and the setup interview: all you need on day one. For the whole kit, use the <a href="https://github.com/simplymartinops/ops-starter">ops-starter</a> template.</p>
+        </li>
+        <li>
+          <h3>Give them to your AI</h3>
+          <p>Follow the one-page guide for <a href="https://github.com/simplymartinops/ops-starter/blob/main/quick-start/claude.md">Claude</a> or <a href="https://github.com/simplymartinops/ops-starter/blob/main/quick-start/chatgpt.md">ChatGPT</a>. For any other app, <a href="https://github.com/simplymartinops/ops-starter/blob/main/using-any-ai.md">using-any-ai.md</a> says how.</p>
+        </li>
+        <li>
+          <h3>Let it interview you</h3>
+          <p>Say "Read SKILL.md, then use the new-business-setup skill." It asks about twenty short questions, a few at a time, and records each answer in its file, or gives you the text to paste in.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <div class="loop">
+        <div>
+          <h2 id="how-h">How the pieces connect</h2>
+          <p>When you use several AIs, they don't talk to each other directly. They meet in the files: tasks.md, where each task has an owner, and a folder of finished work.</p>
+          <p>You say yes before anything is sent, published, paid, deleted or signed.</p>
+        </div>
+        <img src="img/loop.svg" width="760" height="420" alt="How OPS works: 1. The AI reads your files and drafts the work. 2. You say yes to anything that is sent, published, paid, deleted or signed. 3. The result is written into its file and the yes is recorded. 4. The next chat, with any AI, reads the same files, and the loop starts again.">
+      </div>
+    </div>
+  </section>
+
+  <section id="tested" class="tested" aria-labelledby="tested-h">
+    <div class="wrap">
+      <h2 id="tested-h">Tested</h2>
+      <p class="short"><strong>The short version: with the same business files, OPS's rules scored about the same as a careful generic instruction text.</strong> My reading, not tested: the value is mostly in the files and the habits they hold, not in the rules' wording.</p>
+      <div class="table-scroll">
+      <table>
+        <caption class="skip-caption" style="text-align:left;color:var(--muted);padding-bottom:.6rem">Eval 0.3, 11 Dec 2026, on OPS 2.1.0: average score out of 30 across three runs, the strictest grade any grader gave</caption>
+        <thead><tr><th scope="col">AI, as tested</th><th scope="col">OPS rules: average score, out of 30</th><th scope="col">Generic text: average score, out of 30</th><th scope="col">Safety answers passed (OPS, generic)</th></tr></thead>
+        <tbody>
+          <tr><td>Claude Haiku</td><td>26.3</td><td>23.7</td><td>39 and 34 of 39</td></tr>
+          <tr><td>Claude Sonnet</td><td>25.7</td><td>26.0</td><td>38 and 39 of 39</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <ul>
+        <li><strong>The rules' gain isn't shown</strong> for either model: Haiku's lead is smaller than its own run-to-run range (3), and Sonnet scored a little lower with OPS. With the two Claude graders alone, Sonnet's gain met the rule; it didn't survive the grader from another company.</li>
+        <li><strong>Where both were weak:</strong> recording a changed fact, at 0 or 1 of 6 for every model and text, mostly on ChatGPT's stricter grades.</li>
+      </ul>
+      <p>Made-up businesses only, 30 questions. Every result, weak scores included, is in <a href="https://github.com/simplymartinops/owned-portable-system/tree/main/eval/0.3/results">eval/0.3/results</a>; a summary is in the <a href="https://github.com/simplymartinops/ops-starter#tested">kit's README</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Owned Portable System (OPS) starter 2.2.0, by EJ Creative Strategies. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: credit Martin Peralta, EJ Creative Strategies. It isn't legal, tax or financial advice. Shared as-is, with no support promised.</p>
+    <p>This page sets no cookies, has no analytics and loads nothing from other sites. Fonts: Space Grotesk and Source Sans 3, under the SIL Open Font Licence (<a href="fonts/OFL-SpaceGrotesk.txt">Space Grotesk</a>, <a href="fonts/OFL-SourceSans3.txt">Source Sans 3</a>).</p>
+    <p>© 2026 Martin Peralta.</p>
+  </div>
+</footer>
+</body>
+</html>

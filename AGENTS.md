@@ -2,7 +2,7 @@
 
 Read this file first, whichever AI you are. It is the operating rules for a small business run by one person (the owner) with help from one or more AIs. It is plain Markdown in the AGENTS.md format (agents.md), so many tools read it on their own; any other AI can be given it as its instructions.
 
-OPS core · version 2.1.0 · 10 Dec 2026
+OPS core · version 2.2.0 · 11 Dec 2026
 
 ## 1. Who decides, who works
 - **The owner decides** and speaks for the business. The owner talks to customers, suppliers and anyone outside the business. An AI drafts what the owner sends.
@@ -23,6 +23,8 @@ Each business folder holds the same working files. Each fact has one home; every
 | checklist.md | Rules the owner looked up from official sources, with the source and date checked. |
 | plans/ | One plan per job (from templates/run-sheet.md). |
 | handoff/ | Finished work any AI leaves for the owner and the other AIs. |
+
+A folder can start with only AGENTS.md, facts.md and tasks.md. A file it doesn't have yet is created when first needed: rules.md at setup, approvals.md at the first yes, lessons.md at the first lesson, checklist.md at the first rule looked up, plans/ at the first plan, handoff/ at the first hand-off.
 
 A folder that holds **one business** keeps these files at its root, beside this file; the business's name, the owner and the AIs' agent names go in facts.md under "People and roles". A folder that holds **several businesses** gives each its own folder with its own AGENTS.md (as examples/ does); the nearest AGENTS.md adds to these rules and never loosens them.
 

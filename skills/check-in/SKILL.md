@@ -30,6 +30,8 @@ Confirm that the automations that ask for reviews or follow up with customers ar
 ## 4. Tidy tasks.md
 Move Done items older than the last month to `archive/tasks-YYYY.md` (keep their lines unchanged). Check every Waiting item has who and since when, every line has an owner, and overdue items are listed for the owner.
 
+Then run the health check: `python3 tools/health_check.py` in the business folder (if your AI can't run code, read the files for the same things). It lists facts copied into a second file, tasks with no owner, waiting items older than 14 days, facts not checked in six months, and broken links. Each finding becomes a task, except stale facts: ask the owner about those one at a time ("Is this still true: <fact> = <value>?"). A yes updates that row's Date to today; a change is written in with the owner as source; "not sure" makes the value {CONFIRM}. Writing down the owner's answer records a fact; it is not a fix.
+
 ## 5. Lessons
 Read `lessons.md`. A lesson that has proven itself goes into the file it belongs to; one touching what needs the owner's yes, a price or term, legal text, or anything the public sees becomes "Proposed: ..." owned by "owner" (see the `tasks` skill). Drop one-off notes.
 
