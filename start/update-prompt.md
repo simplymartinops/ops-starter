@@ -1,0 +1,59 @@
+To the AI: please help me update my OPS files.
+- Read the version line at the top of my AGENTS.md (it looks like "OPS core · version 2.2.0"). If you can't see my files, ask me to paste that line.
+- Below is what changed in each OPS release since 2.0.0, newest first.
+- Tell me in plain words what's new for me since my version, and what to replace, using each newer section's "To update:" line (older sections may not have one). The newest files are in the start ZIP (https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip) and the skills ZIP (https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-skills.zip).
+- Never change facts.md, tasks.md, rules.md, approvals.md or lessons.md unless a section says to, and then show me the change and wait for my yes.
+
+
+---
+
+# What changed in each release (CHANGELOG.md)
+
+## 2.3.0 · 12 Dec 2026
+To update: replace AGENTS.md and two skills, new-business-setup and check-in (or use the whole start ZIP and skills ZIP); your own files are unchanged.
+
+A one-click start, a safe way to update, and pictures of the real steps. The rules are unchanged.
+- Start without downloading anything: the front page's "Start the interview" buttons copy the setup interview as one prompt and open Claude or ChatGPT; "Copy the prompt" works with any other AI. Your AI gives you the text of facts.md, tasks.md and rules.md as you go, and you download AGENTS.md at the end. The prompt is built from the kit's own files when it is published (start/interview-prompt.md), so it can't drift from them.
+- skills/new-business-setup: one new line under "Never": never ask for, or offer to take, a password, login or access code, and if the owner offers one, say not to share it here.
+- Updating: README's new "Updating" section says which files are OPS's (replaced by an update) and which are yours (never touched by one), what the version number means, how to hear about a release, and how to update. The front page's "Update" button copies a short prompt (start/update-prompt.md) that reads your version and tells you what to replace.
+- skills/check-in: the monthly check compares your AGENTS.md version with the latest release and, if it's older, adds a task to update. It changes nothing itself.
+- Fixed download names: every release now has OPS-start.zip and OPS-skills.zip, so the links in the README and on the front page always give the newest; the version is inside, in AGENTS.md and here. The 2.2.0 release keeps its old names.
+- Pictures: a preview image for when the page's link is shared (site/img/og.png); in the quick-start guides, the front page's Start block (Claude guide) and two screenshots of ChatGPT, signed out, with the prompt pasted and its first questions (ChatGPT guide).
+
+## 2.2.0 · 11 Dec 2026
+An easier start; the rules are unchanged except for one line in AGENTS.md section 2.
+- start/ (in ops-starter, and as a release ZIP): the three-file start, AGENTS.md, facts.md and tasks.md, plus the setup interview's SKILL.md and a five-line README. The files are copied from this kit when it is published, so they can't drift from it.
+- AGENTS.md section 2: a folder can start with only AGENTS.md, facts.md and tasks.md; each other file is made when it is first needed (rules.md at setup, approvals.md at the first yes, and so on).
+- quick-start/claude.md and quick-start/chatgpt.md: one page each, about five minutes, every app step checked against that app's help pages on 11 Dec 2026 and linked. The setting that decides whether your chats train the model comes first.
+- skills/new-business-setup: now a guided interview of about twenty plain questions, asked a few at a time, each answer written into its file as it comes. It makes rules.md before it finishes, and approvals.md waits for the first yes. Its "Never" section and the one-business-per-folder rule are unchanged.
+- tools/health_check.py (new, with tests in tools/tests/): one command that lists facts copied into a second working file, tasks with no owner, waiting items older than 14 days, facts not checked in six months, and broken links, and counts the {placeholders} left. It changes nothing.
+- skills/check-in: the monthly check runs the health check and asks you about each stale fact, one at a time.
+- README.md: the three-file start first; "Start in three steps" points to the guides; the loop picture (quick-start/img/loop.svg); "Tested" now reports eval 0.3, which found that with the same files the rules scored about the same as a careful generic text.
+- site/ (published as docs/ in ops-starter, for GitHub Pages): a one-page front page for the kit, with its fonts and their licences. It sets no cookies and loads nothing from other sites.
+
+## 2.1.0 · 10 Dec 2026
+Easier to start with; the rules and the test are unchanged except where listed.
+- skills/: every skill's description is now quoted and free of angle brackets, so all 14 pass the checker in Anthropic's skill-creator skill (quick_validate.py, published at github.com/anthropics/skills; run 10 Dec 2026) and a strict YAML reader. Before, eight failed the strict reader (an unquoted colon) and run's description held `<sheet>`, which the skill checker rejects because angle brackets read as markup. Seven descriptions now speak to you directly ('your business', 'your own'), and each skill's last line names its source and licence, so a skill copied on its own still carries them.
+- ai-basics.md: new. How AI works in plain words (why it forgets, why it guesses, instructions, skills, agents, cost, privacy, local models), and why each file here exists.
+- README.md: three-step start first; tasks.md named as your board; the skills grouped into a core and three optional packs; the v1.0.0 move notes moved here, under 2.0.0.
+- AGENTS.md section 8 and skills/wrap-up: save as you go. A decision or finished piece of work is written into its file when it is made, not held for the end; "wrap up" checks the saves, ticks tasks and commits. A chat closed without "wrap up" loses nothing that was decided.
+- skills/tasks: description now says decisions are recorded as they are made (AGENTS.md section 8).
+
+## 2.0.0 · 8 Dec 2026
+The first public release of OPS core. The version jumps from 0.2.1 to 2.0.0 so it matches the ops-starter release it replaces.
+
+> **A note from me.** My first release, on 7 Dec 2026, wasn't thorough enough. The starter was six working files tested on one made-up bakery, and the method page didn't show how the pieces fit together. This update is a cleaned-up copy of the system I run my agency on: the rules, 14 skills, templates, five made-up businesses, and a published test with Claude, ChatGPT, Gemini and a local model, weak scores included. Tell me where it's still wrong.
+
+- README.md: "Tested" now gives every model's result from eval/results/summary.md, including the weak ones.
+- lessons.md: the friction line.
+- using-any-ai.md: what AI use costs, and why a fresh chat is cheaper.
+- eval/README.md: says where the results are when you use the starter kit, which leaves them out.
+- eval/runners/run_cli.py: a comment no longer names the author's own folder.
+- ops-starter is now built from this folder.
+
+Coming from ops-starter 1.0.0 (7 Dec 2026), which had six working files, plus principles.md and an example:
+- instructions.md became AGENTS.md, the rules every AI reads first;
+- principles.md is gone as a page: each working file now opens with the idea behind it, testing has its own page (eval/README.md), and the rest is in the [owned-portable-system](https://github.com/simplymartinops/owned-portable-system) repository's method page;
+- example/ became examples/little-ember-bakehouse/, now with four more made-up businesses beside it.
+
+Your own copy of 1.0.0 keeps working. To move, copy your facts.md, tasks.md, rules.md, lessons.md and checklist.md into the new kit; they keep the same jobs. Move your business's name from instructions.md into facts.md, under 'People and roles' (or into the business's own AGENTS.md if it has its own folder), and give each task in tasks.md an owner.

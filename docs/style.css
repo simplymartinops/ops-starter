@@ -59,6 +59,19 @@ main,footer,.nav{position:relative;z-index:2}
 .hero .lede{font-size:clamp(18px,1.6vw,21px);color:var(--soft);max-width:40rem;margin:28px auto 0}
 .hero .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:36px}
 .hero .sub{margin-top:18px;font-size:14px;color:var(--dim)}
+/* Start the interview block (hero) */
+.begin{max-width:46rem;margin:36px auto 0;padding:26px 28px 22px;text-align:left}
+.begin-h{font-size:24px;letter-spacing:-.02em}
+.begin .train{margin-top:10px;font-size:16px;color:var(--soft)}
+.begin .train strong{color:var(--ink)}
+.begin-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+button.btn{cursor:pointer;font-family:var(--display)}
+.begin .hint{margin-top:14px;font-size:15px;color:var(--soft)}
+.status{display:block;min-height:1.5em;margin-top:10px;font-size:15px;color:var(--sky)}
+.status:empty{min-height:0;margin:0}
+.hero .upd{max-width:46rem;margin:16px auto 0;font-size:15px;color:var(--soft)}
+.linkbtn{font:inherit;color:var(--ink);background:none;border:0;padding:0;text-decoration:underline;text-decoration-color:rgba(239,78,78,.8);text-decoration-thickness:1.5px;text-underline-offset:4px;cursor:pointer}
+.linkbtn:hover{color:#fff;text-decoration-color:var(--red)}
 /* product composition */
 .stage{position:relative;margin:80px auto 0;max-width:1080px;perspective:1600px}
 .stage::before{content:"";position:absolute;inset:8% 6% -6%;background:radial-gradient(closest-side,rgba(239,78,78,.28),rgba(47,74,109,.35) 55%,transparent);filter:blur(60px);z-index:-1}
@@ -184,6 +197,8 @@ footer p{color:var(--soft);font-size:14.5px;max-width:56rem;margin-bottom:8px}
   .chat{position:relative;right:auto;bottom:auto;width:auto;margin:-24px 16px 0}
 }
 @media (max-width:620px){
+  .begin{padding:20px 18px}
+  .begin-btns .btn{flex:1 1 100%;justify-content:center}
   body{font-size:16px}
   .hero{padding-top:72px}
   section{padding:88px 0}

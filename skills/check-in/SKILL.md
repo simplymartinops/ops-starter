@@ -32,6 +32,8 @@ Move Done items older than the last month to `archive/tasks-YYYY.md` (keep their
 
 Then run the health check: `python3 tools/health_check.py` in the business folder (if your AI can't run code, read the files for the same things). It lists facts copied into a second file, tasks with no owner, waiting items older than 14 days, facts not checked in six months, and broken links. Each finding becomes a task, except stale facts: ask the owner about those one at a time ("Is this still true: <fact> = <value>?"). A yes updates that row's Date to today; a change is written in with the owner as source; "not sure" makes the value {CONFIRM}. Writing down the owner's answer records a fact; it is not a fix.
 
+Then check the OPS version: read the version line at the top of AGENTS.md. If you can open web pages, compare it with the latest release (https://github.com/simplymartinops/ops-starter/releases/latest). If it's older, add a task "Update OPS to {version}" with the latest version filled in, owned by the owner, pointing to the "Updating" section of the OPS README (https://github.com/simplymartinops/ops-starter#updating). Change nothing yourself.
+
 ## 5. Lessons
 Read `lessons.md`. A lesson that has proven itself goes into the file it belongs to; one touching what needs the owner's yes, a price or term, legal text, or anything the public sees becomes "Proposed: ..." owned by "owner" (see the `tasks` skill). Drop one-off notes.
 

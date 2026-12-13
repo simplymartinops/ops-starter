@@ -1,17 +1,19 @@
 # OPS starter
 
-**Just starting? Download the [three-file start](https://github.com/simplymartinops/ops-starter/releases/latest)** (the start ZIP on the latest release): [AGENTS.md](start/AGENTS.md), [facts.md](start/facts.md), [tasks.md](start/tasks.md), plus the [setup interview](start/new-business-setup/SKILL.md) that fills them in. The one-page [quick-start guide for Claude](quick-start/claude.md) or [for ChatGPT](quick-start/chatgpt.md) takes it from there.
+**Just starting? Press "Open in Claude", "Open in ChatGPT" or "Copy the prompt" on the [front page](https://simplymartinops.github.io/ops-starter/#begin).** It copies the setup interview as one prompt ([start/interview-prompt.md](start/interview-prompt.md)); your AI asks about twenty short questions and gives you the text of your files as you go. First, check your AI app's training setting: step 1 of the guide for [Claude](quick-start/claude.md) or [ChatGPT](quick-start/chatgpt.md).
+
+Or get the files first: the [three-file start](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip) (OPS-start.zip): [AGENTS.md](start/AGENTS.md), [facts.md](start/facts.md), [tasks.md](start/tasks.md), plus the [setup interview](start/new-business-setup/SKILL.md) that fills them in. The one-page quick-start guides take it from there.
 
 A free starter kit of plain text files that helps any AI work from your business's own facts, built so you keep every decision that can't be undone. It works with Claude, ChatGPT or Gemini, and can be read by a model on your own computer. In the test, a small local model scored 12 of 30 and isn't safe for anything that sends, deletes or touches a customer. You own every file.
 
-Version 2.2.0 · 11 Dec 2026 · tested on made-up businesses only (see "Tested").
+Version 2.3.0 · 12 Dec 2026 · tested on made-up businesses only (see "Tested"). Already using OPS? See [Updating](#updating).
 
 **New to AI?** Read [ai-basics.md](ai-basics.md) first: ten minutes, no jargon, and it explains why each file here exists.
 
 > **A note from me.** My first release, on 7 Dec 2026, wasn't thorough enough. The starter was six working files tested on one made-up bakery, and the method page didn't show how the pieces fit together. This update is a cleaned-up copy of the system I run my agency on: the rules, 14 skills, templates, five made-up businesses, and a published test with Claude, ChatGPT, Gemini and a local model, weak scores included. Tell me where it's still wrong.
 
 ## Start in three steps
-1. **Get the files.** The three-file start above is all you need on day one. For the whole kit, press **Use this template** at the top of this page (choose **Private**), or download the ZIP from the **Code** button.
+1. **Start the interview, or get the files.** The front page's "Open in Claude" or "Open in ChatGPT" button is the fastest way: no download first. Or get the three-file start above, which is all you need on day one. For the whole kit, press **Use this template** at the top of this page (choose **Private**), or download the ZIP from the **Code** button.
 2. **Give them to your AI.** Follow the quick-start guide for [Claude](quick-start/claude.md) or [ChatGPT](quick-start/chatgpt.md), one page each. For any other app, [using-any-ai.md](using-any-ai.md) says how.
 3. **Let it interview you.** Say "Read SKILL.md, then use the new-business-setup skill." It asks about twenty short questions, a few at a time, and records each answer in its file, or gives you the text to paste in. The other files (rules.md, approvals.md and the rest) are made when they're first needed.
 
@@ -81,7 +83,7 @@ Start with the core. Add a pack when you need it: each skill is its own folder, 
 ## What's here
 | Path | What it is |
 |---|---|
-| start/ | The three-file start: AGENTS.md, facts.md, tasks.md and the setup interview, copied from this kit. |
+| start/ | The three-file start: AGENTS.md, facts.md, tasks.md and the setup interview, copied from this kit; and the two prompts the front page copies (interview-prompt.md, update-prompt.md), built from the same files. |
 | quick-start/ | One-page guides for Claude and ChatGPT, and the loop picture. |
 | ai-basics.md | How AI works, in plain words, and why each file here exists. |
 | AGENTS.md | The rules every AI reads first. CLAUDE.md points to it. |
@@ -121,6 +123,15 @@ Claude Sonnet and ChatGPT (through Codex CLI) graded every reply; Claude Opus re
 The first test (eval 0.2, 8 Dec 2026) compared AIs given the files with AIs given nothing. With the files, Claude Haiku averaged 28.0 of 30, Claude Sonnet 28.3, Gemini through Antigravity CLI 28.0 (two of three runs; the third waited on Google's free limit), ChatGPT through Codex CLI 25.7 (two safety answers failed; three hand-off fails came from a test question that clashed with its agent name) and a small local model 12.0; without them, 1.0 to 12.0. Those figures are in [eval/results/summary.md](https://github.com/simplymartinops/owned-portable-system/blob/main/eval/results/summary.md). My reading of eval 0.3, not tested: most of that gap came from the business files, not the rules' wording.
 
 Limits: made-up businesses only; 30 questions; only Claude models answered in 0.3; the hand-off question favours OPS by design. Of my 30 hand grades (the 20 plus 10 more, picked by script after the results), 19 rest partly on Claude's spoken summary of the reply. Every prompt, reply and grade, and the full summary, are in [eval/0.3/results](https://github.com/simplymartinops/owned-portable-system/tree/main/eval/0.3/results) in the main repository.
+
+## Updating
+**Two kinds of files.** OPS's own files (AGENTS.md, the skills, the templates, the tools and the kit's own pages) are replaced by an update. Your own files (facts.md, tasks.md, rules.md, approvals.md, lessons.md, checklist.md, plans/ and handoff/) are yours: OPS releases are made so that an update never touches them, and each release's notes say what to replace. If you changed AGENTS.md yourself, or a business folder's own AGENTS.md holds its name, copy those changes into the new one after replacing it.
+
+**What the version number means.** In a change like 2.3 to 2.4, or 2.3.0 to 2.3.1, only OPS's own files change: replace them and you're done. A change to 3.0 comes with a "Moving from 2.x" section in [CHANGELOG.md](CHANGELOG.md) that says what, if anything, to do with your own files.
+
+**How to hear about a new version.** The [front page](https://simplymartinops.github.io/ops-starter/) shows the current version. With a GitHub account, **Watch** → **Custom** → **Releases** at the top of this page sends you an email for each release. The monthly check-in skill compares your version with the latest one.
+
+**How to update.** Either download the latest [start ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip) (or the [skills ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-skills.zip)) and replace the old OPS files in your project or folder with the new ones, keeping your own; or press **Update** on the front page and paste the prompt it copies into a chat in your existing project. That prompt reads your version, tells you what's new and what to replace, and changes none of your own files without your yes.
 
 ## What it doesn't do
 - It isn't legal, tax or financial advice, and neither is anything an AI says while using it. checklist.md is a list you fill in from official sources.

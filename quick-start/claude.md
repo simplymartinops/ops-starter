@@ -2,6 +2,12 @@
 
 You need a Claude account (the Free plan works) and the three-file start.
 
+> **Fastest way: no download first.** Do step 1 below (the training setting). Then, on the [OPS front page](https://simplymartinops.github.io/ops-starter/#begin), press **Open in Claude**. Claude opens with the prompt in the message box if you're signed in; if it asks you to sign in first, paste the prompt after (it's already copied). Read it, then press send. Your AI asks about twenty short questions and gives you the text of facts.md, tasks.md and rules.md as you go; save each one. At the end, download AGENTS.md (in the [start ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip)) and keep it with those files.
+>
+> ![The Start the interview block on the OPS front page: a line asking you to check your AI app's training setting first, then three buttons: Open in Claude, Open in ChatGPT and Copy the prompt.](img/start-block.png)
+>
+> The steps below are the full way: a project that holds your files from the start.
+
 **What you'll have at the end:** a Claude project that knows your business's rules, and an AI that interviews you to fill in your facts.
 
 ## 1. Decide whether your chats may train the model
@@ -9,7 +15,7 @@ Open Claude's **Settings**, then **Privacy** (or go straight to claude.ai/settin
 Checked: https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings, 11 Dec 2026
 
 ## 2. Download the three-file start
-From the [OPS starter](https://github.com/simplymartinops/ops-starter), open the `start` folder (or the latest release's start ZIP) and save these four files in one folder on your computer: the three-file start (AGENTS.md, facts.md, tasks.md) and the setup interview, new-business-setup/SKILL.md.
+From the [OPS starter](https://github.com/simplymartinops/ops-starter), open the `start` folder (or download the [start ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip)) and save these four files in one folder on your computer: the three-file start (AGENTS.md, facts.md, tasks.md) and the setup interview, new-business-setup/SKILL.md.
 Checked: an OPS step, not an app step (start/README.md), 11 Dec 2026
 
 ## 3. Make a project
@@ -39,6 +45,8 @@ Checked: an OPS step, not an app step (skills/new-business-setup), 11 Dec 2026
 - **Free plan limits.** Free use has a limit that resets every five hours; Claude tells you when you reach it. A fresh chat starts from the files in the project, so paste in and upload each update before you stop.
   Checked: https://support.claude.com/en/articles/8602283-about-free-claude-usage, 11 Dec 2026
 - **You decide what goes out.** AGENTS.md tells the AI to draft only; you send, publish, pay and sign (section 3).
+- **Skills.** On the Free plan and up, you can also add the OPS skills as Claude skills: download the [skills ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-skills.zip), unzip it, zip one skill's folder, and upload it under **Customize** > **Skills**. Skills need code execution turned on (**Settings** > **Capabilities**).
+  Checked: https://support.claude.com/en/articles/12512180-use-skills-in-claude, 12 Dec 2026
 - **Keep private things out.** No passwords, card numbers or customers' details in these files.
 
 Licence: CC BY 4.0, Martin Peralta, EJ Creative Strategies. Help pages change: if a button has moved, the page linked under that step is the place to look.

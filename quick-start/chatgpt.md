@@ -2,6 +2,18 @@
 
 You need a ChatGPT account (the Free plan works) and the three-file start.
 
+> **Fastest way: no download first.** Do step 1 below (the training setting). Then, on the [OPS front page](https://simplymartinops.github.io/ops-starter/#begin), press **Open in ChatGPT**. ChatGPT opens: paste the prompt into the message box (Cmd-V on a Mac, Ctrl-V on Windows). Read it, then press send. Your AI asks about twenty short questions and gives you the text of facts.md, tasks.md and rules.md as you go; save each one. At the end, download AGENTS.md (in the [start ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip)) and keep it with those files.
+>
+> ![ChatGPT's message box with the OPS setup prompt pasted in, not yet sent. Its first line asks you to check your AI app's training setting, with links to step 1 of the OPS guides.](img/chatgpt-prompt-pasted.png)
+>
+> After you press send, ChatGPT starts with the first group of questions:
+>
+> ![ChatGPT's reply: Group 1 of 6, the business, with four questions: the business's name, what it does in one sentence, where it is, and when it's open.](img/chatgpt-first-questions.png)
+>
+> Screenshots taken signed out, 12 Dec 2026; ChatGPT's wording changes from chat to chat.
+>
+> The steps below are the full way: a project that holds your files from the start.
+
 **What you'll have at the end:** a ChatGPT project that knows your business's rules, and an AI that interviews you to fill in your facts.
 
 ## 1. Decide whether your chats may train the model
@@ -9,7 +21,7 @@ Click your profile icon (bottom left), then **Settings**, then **Data Controls**
 Checked: https://help.openai.com/en/articles/7730893-data-controls-faq, 11 Dec 2026
 
 ## 2. Download the three-file start
-From the [OPS starter](https://github.com/simplymartinops/ops-starter), open the `start` folder (or the latest release's start ZIP) and save these four files in one folder on your computer: the three-file start (AGENTS.md, facts.md, tasks.md) and the setup interview, new-business-setup/SKILL.md.
+From the [OPS starter](https://github.com/simplymartinops/ops-starter), open the `start` folder (or download the [start ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip)) and save these four files in one folder on your computer: the three-file start (AGENTS.md, facts.md, tasks.md) and the setup interview, new-business-setup/SKILL.md.
 Checked: an OPS step, not an app step (start/README.md), 11 Dec 2026
 
 ## 3. Make a project
