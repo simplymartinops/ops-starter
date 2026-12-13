@@ -3,10 +3,10 @@
 How to update, and which files are yours: README's [Updating](README.md#updating) section. Each release from 2.3.0 on says what to replace in its "To update:" line.
 
 ## 2.3.1 · 12 Dec 2026
-To update: replace AGENTS.md and one skill, new-business-setup. If you use the start ZIP or skills ZIP, take only those files from it and keep your own facts.md and tasks.md.
+To update: replace one skill, new-business-setup, and AGENTS.md (only its version line changed; if you edited AGENTS.md, changing that line is enough). If you use the start ZIP or skills ZIP, take only those files from it and keep your own facts.md and tasks.md. If you set up with an earlier version, check that your rules.md has the line 'anything else the business's own rules.md lists'; add it if it's missing.
 
 One line in the setup interview and one label on the front page; the rules are unchanged.
-- skills/new-business-setup: when the interview writes rules.md, it now says to copy all nine lines of AGENTS.md section 3's list, the last one ("anything else the business's own rules.md lists") included. In tests on made-up businesses, the AI sometimes left that last line out.
+- skills/new-business-setup: when the interview writes rules.md, it now says to copy all nine lines of AGENTS.md section 3's list, the last one ("anything else the business's own rules.md lists") included. In tests on made-up businesses, the AI left that last line out in 4 of 6 runs; with the new line it kept all nine in 3 of 3 runs (tested with Claude Sonnet only; not yet with other models or ChatGPT).
 - Front page: the "New in" label now names 2.3, the release that added the one-click start, instead of the current version.
 
 ## 2.3.0 · 12 Dec 2026
