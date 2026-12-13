@@ -20,7 +20,7 @@
     if(app==='claude') win=window.open('https://claude.ai/new?q='+encodeURIComponent(text),'_blank','noopener');
     else if(app==='chatgpt') win=window.open('https://chatgpt.com/','_blank','noopener');
     copy(text).then(function(){
-      say(el, app==='claude' ? 'Copied, and Claude is opening with it in the message box. If it asks you to sign in, paste it after.'
+      say(el, app==='claude' ? 'Copied. Claude is opening; if the box is empty or it asks you to sign in, paste it.'
             : app==='chatgpt' ? 'Copied. ChatGPT is opening: paste it into the message box (Cmd-V or Ctrl-V), read it, then send.'
             : 'Copied. Paste it into a chat with your AI.');
     },function(){

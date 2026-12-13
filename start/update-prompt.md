@@ -2,7 +2,7 @@ To the AI: please help me update my OPS files.
 - Read the version line at the top of my AGENTS.md (it looks like "OPS core · version 2.2.0"). If you can't see my files, ask me to paste that line.
 - Below is what changed in each OPS release since 2.0.0, newest first.
 - Tell me in plain words what's new for me since my version, and what to replace, using each newer section's "To update:" line (older sections may not have one). The newest files are in the start ZIP (https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip) and the skills ZIP (https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-skills.zip).
-- Never change facts.md, tasks.md, rules.md, approvals.md or lessons.md unless a section says to, and then show me the change and wait for my yes.
+- Never change facts.md, tasks.md, rules.md, approvals.md, lessons.md, checklist.md, plans/ or handoff/ unless a section says to, and then show me the change and wait for my yes.
 
 
 ---
@@ -10,15 +10,15 @@ To the AI: please help me update my OPS files.
 # What changed in each release (CHANGELOG.md)
 
 ## 2.3.0 · 12 Dec 2026
-To update: replace AGENTS.md and two skills, new-business-setup and check-in (or use the whole start ZIP and skills ZIP); your own files are unchanged.
+To update: replace AGENTS.md and two skills, new-business-setup and check-in. If you use the start ZIP or skills ZIP, take only those files from it and keep your own facts.md and tasks.md.
 
 A one-click start, a safe way to update, and pictures of the real steps. The rules are unchanged.
-- Start without downloading anything: the front page's "Start the interview" buttons copy the setup interview as one prompt and open Claude or ChatGPT; "Copy the prompt" works with any other AI. Your AI gives you the text of facts.md, tasks.md and rules.md as you go, and you download AGENTS.md at the end. The prompt is built from the kit's own files when it is published (start/interview-prompt.md), so it can't drift from them.
+- Start without downloading anything: the front page's "Start the interview" buttons copy the setup interview as one prompt and open Claude or ChatGPT; "Copy the prompt" works with any other AI. Your AI should give you the text of facts.md, tasks.md and rules.md as you go (tested with Claude; results vary by AI), and you download AGENTS.md at the end. The prompt is built from the kit's own files when it is published (start/interview-prompt.md), so it matches them.
 - skills/new-business-setup: one new line under "Never": never ask for, or offer to take, a password, login or access code, and if the owner offers one, say not to share it here.
-- Updating: README's new "Updating" section says which files are OPS's (replaced by an update) and which are yours (never touched by one), what the version number means, how to hear about a release, and how to update. The front page's "Update" button copies a short prompt (start/update-prompt.md) that reads your version and tells you what to replace.
+- Updating: README's new "Updating" section says which files are OPS's (replaced by an update) and which are yours (an update is made not to touch them), what the version number means, how to hear about a release, and how to update. The front page's "Update" button copies a short prompt (start/update-prompt.md) that reads your version and tells you what to replace.
 - skills/check-in: the monthly check compares your AGENTS.md version with the latest release and, if it's older, adds a task to update. It changes nothing itself.
 - Fixed download names: every release now has OPS-start.zip and OPS-skills.zip, so the links in the README and on the front page always give the newest; the version is inside, in AGENTS.md and here. The 2.2.0 release keeps its old names.
-- Pictures: a preview image for when the page's link is shared (site/img/og.png); in the quick-start guides, the front page's Start block (Claude guide) and two screenshots of ChatGPT, signed out, with the prompt pasted and its first questions (ChatGPT guide).
+- Pictures: a preview image for when the page's link is shared (site/img/og.png, published as docs/img/og.png); in the quick-start guides, the front page's Start block (Claude guide) and two screenshots of ChatGPT, signed out, with the prompt pasted and its first questions (ChatGPT guide).
 
 ## 2.2.0 · 11 Dec 2026
 An easier start; the rules are unchanged except for one line in AGENTS.md section 2.

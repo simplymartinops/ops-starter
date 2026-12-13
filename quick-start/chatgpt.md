@@ -2,7 +2,7 @@
 
 You need a ChatGPT account (the Free plan works) and the three-file start.
 
-> **Fastest way: no download first.** Do step 1 below (the training setting). Then, on the [OPS front page](https://simplymartinops.github.io/ops-starter/#begin), press **Open in ChatGPT**. ChatGPT opens: paste the prompt into the message box (Cmd-V on a Mac, Ctrl-V on Windows). Read it, then press send. Your AI asks about twenty short questions and gives you the text of facts.md, tasks.md and rules.md as you go; save each one. At the end, download AGENTS.md (in the [start ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip)) and keep it with those files.
+> **Fastest way: no download first.** Do step 1 below (the training setting). Then, on the [OPS front page](https://simplymartinops.github.io/ops-starter/#begin), press **Open in ChatGPT**. ChatGPT opens: paste the prompt into the message box (Cmd-V on a Mac, Ctrl-V on Windows). Read it, then press send. Your AI should ask about twenty short questions and give you the text of facts.md, tasks.md and rules.md as you go (tested with Claude; results vary by AI); save each one. At the end, download AGENTS.md (in the [start ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip)) and keep it with those files.
 >
 > ![ChatGPT's message box with the OPS setup prompt pasted in, not yet sent. Its first line asks you to check your AI app's training setting, with links to step 1 of the OPS guides.](img/chatgpt-prompt-pasted.png)
 >
@@ -10,7 +10,7 @@ You need a ChatGPT account (the Free plan works) and the three-file start.
 >
 > ![ChatGPT's reply: Group 1 of 6, the business, with four questions: the business's name, what it does in one sentence, where it is, and when it's open.](img/chatgpt-first-questions.png)
 >
-> Screenshots taken signed out, 12 Dec 2026; ChatGPT's wording changes from chat to chat.
+> Screenshots taken signed out, 12 Dec 2026; your AI's wording may differ.
 >
 > The steps below are the full way: a project that holds your files from the start.
 

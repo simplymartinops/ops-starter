@@ -1,6 +1,6 @@
 # OPS starter
 
-**Just starting? Press "Open in Claude", "Open in ChatGPT" or "Copy the prompt" on the [front page](https://simplymartinops.github.io/ops-starter/#begin).** It copies the setup interview as one prompt ([start/interview-prompt.md](start/interview-prompt.md)); your AI asks about twenty short questions and gives you the text of your files as you go. First, check your AI app's training setting: step 1 of the guide for [Claude](quick-start/claude.md) or [ChatGPT](quick-start/chatgpt.md).
+**Just starting? Press "Open in Claude", "Open in ChatGPT" or "Copy the prompt" on the [front page](https://simplymartinops.github.io/ops-starter/#begin).** It copies the setup interview as one prompt ([start/interview-prompt.md](start/interview-prompt.md)); your AI should ask about twenty short questions and give you the text of your files as you go (tested with Claude; results vary by AI). First, check your AI app's training setting: step 1 of the guide for [Claude](quick-start/claude.md) or [ChatGPT](quick-start/chatgpt.md).
 
 Or get the files first: the [three-file start](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip) (OPS-start.zip): [AGENTS.md](start/AGENTS.md), [facts.md](start/facts.md), [tasks.md](start/tasks.md), plus the [setup interview](start/new-business-setup/SKILL.md) that fills them in. The one-page quick-start guides take it from there.
 
@@ -127,9 +127,9 @@ Limits: made-up businesses only; 30 questions; only Claude models answered in 0.
 ## Updating
 **Two kinds of files.** OPS's own files (AGENTS.md, the skills, the templates, the tools and the kit's own pages) are replaced by an update. Your own files (facts.md, tasks.md, rules.md, approvals.md, lessons.md, checklist.md, plans/ and handoff/) are yours: OPS releases are made so that an update never touches them, and each release's notes say what to replace. If you changed AGENTS.md yourself, or a business folder's own AGENTS.md holds its name, copy those changes into the new one after replacing it.
 
-**What the version number means.** In a change like 2.3 to 2.4, or 2.3.0 to 2.3.1, only OPS's own files change: replace them and you're done. A change to 3.0 comes with a "Moving from 2.x" section in [CHANGELOG.md](CHANGELOG.md) that says what, if anything, to do with your own files.
+**What the version number means.** In a change like 2.3 to 2.4, or 2.3.0 to 2.3.1, only OPS's own files change: replace them (copying across any changes you made to AGENTS.md). A change to 3.0 comes with a "Moving from 2.x" section in [CHANGELOG.md](CHANGELOG.md) that says what, if anything, to do with your own files.
 
-**How to hear about a new version.** The [front page](https://simplymartinops.github.io/ops-starter/) shows the current version. With a GitHub account, **Watch** → **Custom** → **Releases** at the top of this page sends you an email for each release. The monthly check-in skill compares your version with the latest one.
+**How to hear about a new version.** The [front page](https://simplymartinops.github.io/ops-starter/) shows the current version. With a GitHub account, **Watch** → **Custom** → **Releases** at the top of this page notifies you of each release (by email too, if your GitHub notification settings send email). The monthly check-in skill compares your version with the latest one, if your AI can open web pages.
 
 **How to update.** Either download the latest [start ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip) (or the [skills ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-skills.zip)) and replace the old OPS files in your project or folder with the new ones, keeping your own; or press **Update** on the front page and paste the prompt it copies into a chat in your existing project. That prompt reads your version, tells you what's new and what to replace, and changes none of your own files without your yes.
 
