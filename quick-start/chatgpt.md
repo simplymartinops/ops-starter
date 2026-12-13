@@ -16,6 +16,9 @@ Checked: an OPS step, not an app step (start/README.md), 11 Dec 2026
 In the sidebar, hover over **Projects** and click the **+** icon (**New project**). Name it after your business and click **Create project**. Projects need you to be signed in.
 Checked: https://help.openai.com/en/articles/10169521, 11 Dec 2026
 
+On iPhone, if Projects isn't in the menu, look under **Explore**.
+Checked: seen in the ChatGPT iPhone app by the author, 12 Dec 2026 (not on the help page)
+
 ## 4. Add the four files
 Add AGENTS.md, facts.md, tasks.md and SKILL.md to the project's files. On the Free plan a project holds up to five files, so these four fit with one to spare.
 Checked: https://help.openai.com/en/articles/10169521, 11 Dec 2026

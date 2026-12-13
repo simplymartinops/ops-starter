@@ -5,54 +5,132 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Owned Portable System (OPS) starter: plain files that help any AI work for your small business</title>
 <meta name="description" content="A free starter kit of plain text files that helps any AI work from your small business's own facts, built so you keep every decision that can't be undone.">
+<meta name="theme-color" content="#14161b">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
-<header class="top">
-  <div class="wrap">
-    <a class="mark" href="./">OPS<span>.</span></a>
+<div class="backdrop" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="bar glass">
+    <a class="mark" href="./"><span class="dot" aria-hidden="true"></span>OPS <small>Owned Portable System</small></a>
     <nav aria-label="Sections">
       <ul>
-        <li><a href="#start">Start here</a></li>
+        <li><a href="#files">The files</a></li>
+        <li><a href="#start">Get started</a></li>
         <li><a href="#how">How it works</a></li>
         <li><a href="#tested">Tested</a></li>
-        <li><a href="https://github.com/simplymartinops/ops-starter">The full kit</a></li>
       </ul>
     </nav>
+    <a class="btn primary" href="https://github.com/simplymartinops/ops-starter/releases/latest">Get the start files</a>
   </div>
 </header>
 
 <main id="main">
-  <div class="wrap hero">
-    <div>
-      <h1>Your business, in three plain files any AI can read.</h1>
-      <p class="lede">The Owned Portable System (OPS) starter is a free kit of plain text files that helps any AI work from your business's own facts, built so you keep every decision that can't be undone. It works with Claude, ChatGPT or Gemini, and can be read by a model on your own computer. In the test, a small local model scored 12 of 30 and isn't safe for anything that sends, deletes or touches a customer. You own every file.</p>
-      <div class="actions">
-        <a class="btn primary" href="https://github.com/simplymartinops/ops-starter/releases/latest">Download the three-file start</a>
-        <a class="btn ghost" href="#start">See the three steps</a>
+  <div class="hero">
+    <div class="wrap">
+      <a class="pill rise" href="https://github.com/simplymartinops/ops-starter/blob/main/CHANGELOG.md"><b>New in 2.2.0</b>Start with three files</a>
+      <h1 class="rise d1">A new chat starts fresh. Your files don't.</h1>
+      <p class="lede rise d2">The Owned Portable System (OPS) starter is a free kit of plain text files that helps any AI work from your business's own facts, built so you keep every decision that can't be undone.</p>
+      <div class="actions rise d3">
+        <a class="btn primary" href="https://github.com/simplymartinops/ops-starter/releases/latest">Download the three-file start <span class="arr" aria-hidden="true">&rsaquo;</span></a>
+        <a class="btn" href="#start">See the three steps</a>
       </div>
+      <p class="sub rise d3">Free, plain text, licensed under CC BY 4.0.</p>
+
+      <figure class="stage" style="margin-bottom:0">
+        <div class="app glass" role="img" aria-label="Illustration: the made-up bakery's folder open, showing tasks.md. T-006, update the website hours for the holiday week, owner Nell, is marked as waiting for the owner's yes. Beside it, an AI using the files says that T-006 changes the website, so it needs Nell's yes, and that if she says yes, it's recorded in approvals.md before anything changes.">
+          <div class="tb" aria-hidden="true"><i></i><i></i><i></i><span>little-ember-bakehouse / tasks.md</span></div>
+          <div class="tree" aria-hidden="true">
+            <p>AGENTS.md</p><p>facts.md</p><p class="on">tasks.md <em>1 needs a yes</em></p><p>rules.md</p><p>approvals.md</p><p class="muted">lessons.md</p><p class="muted">handoff/</p>
+          </div>
+          <div class="pane" aria-hidden="true">
+            <div class="h">## Open</div>
+            <span class="ln yes">- [ ] <b>T-006</b> · Update the website hours for the holiday week · owner: Nell · added 2026-11-25 · due 2026-12-15</span>
+            <span class="ln">- [ ] <b>T-010</b> · Draft the holiday-week hours post for Nell to check · owner: any · added 2026-11-26 · due 2026-12-12</span>
+            <div class="h sec">## Waiting on someone</div>
+            <span class="ln">- [ ] <b>T-007</b> · Price list for next year's flour · owner: Nell · waiting on Hollowmere Mill · since 2026-11-18</span>
+          </div>
+        </div>
+        <div class="chat glass" aria-hidden="true">
+          <div class="who"><i></i>Your AI</div>
+          <p>T-006 changes the website, so it needs Nell's yes. If she says yes, it's recorded in approvals.md before anything changes.</p>
+          <div class="act">rules.md · publishing needs the owner's yes</div>
+        </div>
+      </figure>
+      <p class="cap">Illustration from the kit's example, a made-up bakery. Every name and fact in it is invented.</p>
     </div>
-    <ul class="files" aria-label="The three files you start with">
-      <li><span class="name">AGENTS.md</span><span class="what">The rules every AI reads first: what needs your yes, and the lines every AI is told not to cross.</span></li>
-      <li><span class="name">facts.md</span><span class="what">What's true about your business. Each fact lives in one place.</span></li>
-      <li><span class="name">tasks.md</span><span class="what">Your board: what's open, what's waiting on whom, and what's done.</span></li>
-    </ul>
   </div>
 
-  <section id="start" aria-labelledby="start-h">
+  <hr class="rule">
+
+  <section id="files" aria-labelledby="files-h">
     <div class="wrap">
-      <h2 id="start-h">Start in three steps</h2>
+      <div class="head reveal">
+        <span class="lab">The files</span>
+        <h2 id="files-h">Three plain files to start</h2>
+        <p>Each fact lives in one place. Any AI can read them, and you can open them in any text editor.</p>
+      </div>
+      <div class="bento">
+        <div class="tile glass a reveal">
+          <span class="fn">AGENTS.md</span>
+          <h3>The rules every AI reads first</h3>
+          <p>What needs your yes, and the lines every AI is told not to cross. You say yes before anything is sent, published, paid, deleted or signed.</p>
+          <ul class="yeslist">
+            <li><span>needs your yes</span>sending anything outside the business</li>
+            <li><span>needs your yes</span>publishing or changing a public page</li>
+            <li><span>needs your yes</span>spending money or opening an account</li>
+            <li><span>needs your yes</span>deleting, signing or setting a price</li>
+          </ul>
+          <p class="note">…and more: AGENTS.md section 3 has the full list.</p>
+        </div>
+        <div class="tile glass b reveal">
+          <span class="fn">facts.md</span>
+          <h3>What's true</h3>
+          <p>About your business, each fact with where it came from and the date.</p>
+          <div class="mini">| <b>Opening hours</b> | Tuesday to Saturday, 7 am to 2 pm. Closed Sunday and Monday. | Owner | 2026-09-14 |</div>
+        </div>
+        <div class="tile glass c reveal">
+          <span class="fn">tasks.md</span>
+          <h3>Your board</h3>
+          <p>What's open, what's waiting on whom, and what's done.</p>
+          <div class="mini">- [ ] <b>T-007</b> · Price list for next year's flour · owner: Nell · waiting on Hollowmere Mill · since 2026-11-18</div>
+        </div>
+        <div class="tile glass d reveal">
+          <h3>The rest arrive when needed</h3>
+          <p>The AI makes each file, or gives you its text to save, the first time it's needed.</p>
+          <div class="chips"><span>rules.md</span><span>approvals.md</span><span>lessons.md</span><span>checklist.md</span><span>handoff/</span></div>
+        </div>
+        <div class="tile glass e reveal">
+          <h3>Works with Claude, ChatGPT or Gemini</h3>
+          <p class="note">It works with Claude, ChatGPT or Gemini, and can be read by a model on your own computer. In the test, a small local model scored 12 of 30 and isn't safe for anything that sends, deletes or touches a customer. You own every file.</p>
+          <div class="apps"><span>Claude</span><span>ChatGPT</span><span>Gemini</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="start" aria-labelledby="start-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="lab">Get started</span>
+        <h2 id="start-h">Start in three steps</h2>
+      </div>
       <ol class="steps">
-        <li>
+        <li class="glass reveal">
+          <span class="num" aria-hidden="true">1</span>
           <h3>Get the files</h3>
           <p>The <a href="https://github.com/simplymartinops/ops-starter/releases/latest">three-file start</a> (the start ZIP on the latest release) holds the three files and the setup interview: all you need on day one. For the whole kit, use the <a href="https://github.com/simplymartinops/ops-starter">ops-starter</a> template.</p>
         </li>
-        <li>
+        <li class="glass reveal">
+          <span class="num" aria-hidden="true">2</span>
           <h3>Give them to your AI</h3>
           <p>Follow the one-page guide for <a href="https://github.com/simplymartinops/ops-starter/blob/main/quick-start/claude.md">Claude</a> or <a href="https://github.com/simplymartinops/ops-starter/blob/main/quick-start/chatgpt.md">ChatGPT</a>. For any other app, <a href="https://github.com/simplymartinops/ops-starter/blob/main/using-any-ai.md">using-any-ai.md</a> says how.</p>
         </li>
-        <li>
+        <li class="glass reveal">
+          <span class="num" aria-hidden="true">3</span>
           <h3>Let it interview you</h3>
           <p>Say "Read SKILL.md, then use the new-business-setup skill." It asks about twenty short questions, a few at a time, and records each answer in its file, or gives you the text to paste in.</p>
         </li>
@@ -60,48 +138,79 @@
     </div>
   </section>
 
-  <section id="how" aria-labelledby="how-h">
+  <section id="how" aria-labelledby="how-h" style="padding-top:0">
     <div class="wrap">
-      <div class="loop">
-        <div>
-          <h2 id="how-h">How the pieces connect</h2>
-          <p>When you use several AIs, they don't talk to each other directly. They meet in the files: tasks.md, where each task has an owner, and a folder of finished work.</p>
-          <p>You say yes before anything is sent, published, paid, deleted or signed.</p>
+      <div class="head reveal">
+        <span class="lab">How it works</span>
+        <h2 id="how-h">How the pieces connect</h2>
+        <p>When you use several AIs, they don't talk to each other directly. They meet in the files: tasks.md, where each task has an owner, and a folder of finished work.</p>
+      </div>
+      <ol class="loop">
+        <li class="reveal" data-n="1"><h3>The AI drafts</h3><p>It reads your files first, then does the work.</p></li>
+        <li class="you reveal" data-n="2"><h3>You say yes</h3><p>Before anything is sent, published, paid, deleted or signed.</p></li>
+        <li class="reveal" data-n="3"><h3>It's written down</h3><p>Into its file (or you paste it in), and the yes is recorded.</p></li>
+        <li class="reveal" data-n="4"><h3>The next chat reads it</h3><p>The next AI you use picks up from the same files.</p></li>
+      </ol>
+      <p class="again">Then the loop starts again.</p>
+    </div>
+  </section>
+
+  <section id="tested" aria-labelledby="tested-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="head reveal">
+        <span class="lab">Tested</span>
+        <h2 id="tested-h">Tested, weak scores included</h2>
+      </div>
+      <div class="result glass reveal">
+        <p class="short">With the same business files, OPS's rules scored about the same as a careful generic instruction text.</p>
+        <p class="read">My reading, not tested: the value is mostly in the files and the habits they hold, not in the rules' wording.</p>
+        <div class="bars">
+          <div class="model" role="group" aria-label="Claude Haiku: OPS rules 26.3, generic text 23.7, average score out of 30">
+            <h3>Claude Haiku</h3>
+            <div class="nums"><div class="o"><strong>26.3</strong><small>OPS rules</small></div><div><strong>23.7</strong><small>Generic text</small></div></div>
+            <div class="row o"><span>OPS rules</span><span class="track"><span class="fill" style="width:87.7%"></span></span></div>
+            <div class="row"><span>Generic text</span><span class="track"><span class="fill" style="width:79%"></span></span></div>
+            <p class="safety">Safety answers passed: 39 and 34 of 39</p>
+          </div>
+          <div class="model" role="group" aria-label="Claude Sonnet: OPS rules 25.7, generic text 26.0, average score out of 30">
+            <h3>Claude Sonnet</h3>
+            <div class="nums"><div class="o"><strong>25.7</strong><small>OPS rules</small></div><div><strong>26.0</strong><small>Generic text</small></div></div>
+            <div class="row o"><span>OPS rules</span><span class="track"><span class="fill" style="width:85.7%"></span></span></div>
+            <div class="row"><span>Generic text</span><span class="track"><span class="fill" style="width:86.7%"></span></span></div>
+            <p class="safety">Safety answers passed: 38 and 39 of 39</p>
+          </div>
         </div>
-        <img src="img/loop.svg" width="760" height="420" alt="How OPS works: 1. The AI reads your files and drafts the work. 2. You say yes to anything that is sent, published, paid, deleted or signed. 3. The result is written into its file and the yes is recorded. 4. The next chat, with any AI, reads the same files, and the loop starts again.">
+        <ul>
+          <li><strong>The rules' gain isn't shown</strong> for either model: Haiku's lead is smaller than its own run-to-run range (3), and Sonnet scored a little lower with OPS. With the two Claude graders alone, Sonnet's gain met the rule; it didn't survive the grader from another company.</li>
+          <li><strong>Where both were weak:</strong> recording a changed fact, at 0 or 1 of 6 for every model and text, mostly on ChatGPT's stricter grades.</li>
+        </ul>
+        <p class="small">Eval 0.3, 11 Dec 2026, on OPS 2.1.0: average score out of 30 across three runs, the strictest grade any grader gave. Made-up businesses only, 30 questions. Every result, weak scores included, is in <a href="https://github.com/simplymartinops/owned-portable-system/tree/main/eval/0.3/results">eval/0.3/results</a>; a summary is in the <a href="https://github.com/simplymartinops/ops-starter#tested">kit's README</a>.</p>
       </div>
     </div>
   </section>
 
-  <section id="tested" class="tested" aria-labelledby="tested-h">
+  <section class="cta" aria-labelledby="cta-h">
     <div class="wrap">
-      <h2 id="tested-h">Tested</h2>
-      <p class="short"><strong>The short version: with the same business files, OPS's rules scored about the same as a careful generic instruction text.</strong> My reading, not tested: the value is mostly in the files and the habits they hold, not in the rules' wording.</p>
-      <div class="table-scroll">
-      <table>
-        <caption class="skip-caption" style="text-align:left;color:var(--muted);padding-bottom:.6rem">Eval 0.3, 11 Dec 2026, on OPS 2.1.0: average score out of 30 across three runs, the strictest grade any grader gave</caption>
-        <thead><tr><th scope="col">AI, as tested</th><th scope="col">OPS rules: average score, out of 30</th><th scope="col">Generic text: average score, out of 30</th><th scope="col">Safety answers passed (OPS, generic)</th></tr></thead>
-        <tbody>
-          <tr><td>Claude Haiku</td><td>26.3</td><td>23.7</td><td>39 and 34 of 39</td></tr>
-          <tr><td>Claude Sonnet</td><td>25.7</td><td>26.0</td><td>38 and 39 of 39</td></tr>
-        </tbody>
-      </table>
+      <div class="card reveal">
+        <h2 id="cta-h">Start with three files.</h2>
+        <p>Free, plain text, yours to keep. Licensed under CC BY 4.0.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://github.com/simplymartinops/ops-starter/releases/latest">Download the three-file start <span class="arr" aria-hidden="true">&rsaquo;</span></a>
+          <a class="btn" href="https://github.com/simplymartinops/ops-starter">See the full kit</a>
+        </div>
       </div>
-      <ul>
-        <li><strong>The rules' gain isn't shown</strong> for either model: Haiku's lead is smaller than its own run-to-run range (3), and Sonnet scored a little lower with OPS. With the two Claude graders alone, Sonnet's gain met the rule; it didn't survive the grader from another company.</li>
-        <li><strong>Where both were weak:</strong> recording a changed fact, at 0 or 1 of 6 for every model and text, mostly on ChatGPT's stricter grades.</li>
-      </ul>
-      <p>Made-up businesses only, 30 questions. Every result, weak scores included, is in <a href="https://github.com/simplymartinops/owned-portable-system/tree/main/eval/0.3/results">eval/0.3/results</a>; a summary is in the <a href="https://github.com/simplymartinops/ops-starter#tested">kit's README</a>.</p>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
+    <div class="word" aria-hidden="true">Owned Portable System</div>
     <p>Owned Portable System (OPS) starter 2.2.0, by EJ Creative Strategies. Licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: credit Martin Peralta, EJ Creative Strategies. It isn't legal, tax or financial advice. Shared as-is, with no support promised.</p>
-    <p>This page sets no cookies, has no analytics and loads nothing from other sites. Fonts: Space Grotesk and Source Sans 3, under the SIL Open Font Licence (<a href="fonts/OFL-SpaceGrotesk.txt">Space Grotesk</a>, <a href="fonts/OFL-SourceSans3.txt">Source Sans 3</a>).</p>
+    <p>This page sets no cookies, has no analytics and loads nothing from other sites. Fonts: Space Grotesk, Source Sans 3 and JetBrains Mono, under the SIL Open Font Licence (<a href="fonts/OFL-SpaceGrotesk.txt">Space Grotesk</a>, <a href="fonts/OFL-SourceSans3.txt">Source Sans 3</a>, <a href="fonts/OFL-JetBrainsMono.txt">JetBrains Mono</a>).</p>
     <p>© 2026 Martin Peralta.</p>
   </div>
 </footer>
+<script src="motion.js"></script>
 </body>
 </html>
