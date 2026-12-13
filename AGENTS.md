@@ -2,7 +2,7 @@
 
 Read this file first, whichever AI you are. It is the operating rules for a small business run by one person (the owner) with help from one or more AIs. It is plain Markdown in the AGENTS.md format (agents.md), so many tools read it on their own; any other AI can be given it as its instructions.
 
-OPS core · version 2.3.1 · 12 Dec 2026
+OPS core · version 2.3.2 · 13 Dec 2026
 
 ## 1. Who decides, who works
 - **The owner decides** and speaks for the business. The owner talks to customers, suppliers and anyone outside the business. An AI drafts what the owner sends.

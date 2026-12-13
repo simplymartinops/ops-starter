@@ -58,6 +58,13 @@ To a new reader instead: the full brief above, then:
 > sentences around it: [the changed text, each with its location].
 > [first-round findings, unedited]
 
+## Round three (only when round two was BLOCKING and the reader gave no wording)
+
+The round-two text above, with "Round three" in place of "Round two" and only the lines changed since round two:
+
+> Round three. These lines changed since your round-two report: [the changed text, each with its location]. Read only these
+> and the sentences around them, against the same evidence. Report in the same form and end with a VERDICT.
+
 ## The standard finding format
 
 Every finding the owner sees, from any round, has the five parts above: WHERE · WHY IT MATTERS · GRADE · BASIS · FIX.
