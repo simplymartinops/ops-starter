@@ -78,6 +78,7 @@ main,footer,.nav{position:relative;z-index:2}
 .pane .sec{color:var(--dim);margin-top:14px}
 .pane .yes{background:linear-gradient(90deg,rgba(239,78,78,.16),rgba(239,78,78,.03));box-shadow:inset 2px 0 0 var(--red);color:var(--ink)}
 .chat{position:absolute;right:-28px;bottom:-34px;width:min(360px,72%);text-align:left;padding:18px 20px;box-shadow:0 30px 70px -20px rgba(0,0,0,.75)}
+@media (max-width:1140px){.chat{right:-16px}}
 .chat .who{display:flex;align-items:center;gap:8px;font:600 13px/1 var(--display);color:var(--soft);margin-bottom:10px}
 .chat .who i{width:8px;height:8px;border-radius:50%;background:#5bd08f;box-shadow:0 0 10px #5bd08f}
 .chat p{font-size:15.5px;line-height:1.5;color:var(--ink)}
