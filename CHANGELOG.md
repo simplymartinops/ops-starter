@@ -5,8 +5,9 @@ How to update, and which files are yours: README's [Updating](README.md#updating
 ## 2.3.1 · 12 Dec 2026
 To update: replace AGENTS.md and one skill, new-business-setup. If you use the start ZIP or skills ZIP, take only those files from it and keep your own facts.md and tasks.md.
 
-One line in the setup interview; the rules are unchanged.
+One line in the setup interview and one label on the front page; the rules are unchanged.
 - skills/new-business-setup: when the interview writes rules.md, it now says to copy all nine lines of AGENTS.md section 3's list, the last one ("anything else the business's own rules.md lists") included. In tests on made-up businesses, the AI sometimes left that last line out.
+- Front page: the "New in" label now names 2.3, the release that added the one-click start, instead of the current version.
 
 ## 2.3.0 · 12 Dec 2026
 To update: replace AGENTS.md and two skills, new-business-setup and check-in. If you use the start ZIP or skills ZIP, take only those files from it and keep your own facts.md and tasks.md.
