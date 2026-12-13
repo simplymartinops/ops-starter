@@ -12,8 +12,9 @@ To the AI: please help me update my OPS files.
 ## 2.3.1 · 12 Dec 2026
 To update: replace one skill, new-business-setup, and AGENTS.md (only its version line changed; if you edited AGENTS.md, changing that line is enough). If you use the start ZIP or skills ZIP, take only those files from it and keep your own facts.md and tasks.md. If you set up with an earlier version, check that your rules.md has the line 'anything else the business's own rules.md lists'; add it if it's missing.
 
-One line in the setup interview and one label on the front page; the rules are unchanged.
-- skills/new-business-setup: when the interview writes rules.md, it now says to copy all nine lines of AGENTS.md section 3's list, the last one ("anything else the business's own rules.md lists") included. In tests on made-up businesses, the AI left that last line out in 4 of 6 runs; with the new line it kept all nine in 3 of 3 runs (tested with Claude Sonnet only; not yet with other models or ChatGPT).
+Two lines in the setup interview and one label on the front page; the rules are unchanged.
+- skills/new-business-setup: when the interview writes rules.md, it now says to copy all nine lines of AGENTS.md section 3's list, the last one ("anything else the business's own rules.md lists") included. In tests on made-up businesses, the AI left that last line out in 4 of 6 runs; with the new line it kept all nine in 12 of 12 runs (6 with Claude Sonnet, 3 with Claude Haiku and 3 with ChatGPT; not yet tested with other AIs).
+- skills/new-business-setup: each task's owner is now a first name, an agent name or `any`. It used to say `owner`, so some AIs wrote "owner: owner" where the owner had given a name.
 - Front page: the "New in" label now names 2.3, the release that added the one-click start, instead of the current version.
 
 ## 2.3.0 · 12 Dec 2026
