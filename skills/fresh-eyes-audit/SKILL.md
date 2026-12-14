@@ -34,7 +34,7 @@ Use a fresh chat or a second AI that never saw the drafting. For anything signed
    - WORDING findings do not hold release. Apply the reader's wording unless the owner declines; a declined finding is recorded with the owner's reason and date. No second round for WORDING.
    - A BLOCKING finding holds release. Apply the fix, then run a second round covering all text changed since the first round (wording edits included) and the sentences around it, with the strongest model you have. The same reader if it can be messaged; otherwise a new reader with the same brief, the first round's findings exactly as returned, and the changed text marked.
    - A fix that needs a fact you don't have: mark it {CONFIRM: ...} and ask the owner. Never invent a fact to clear a finding.
-   - Round two still BLOCKING: if the reader wrote the fix in its own words, apply those words exactly; the owner's yes accepts that fix without a third read. If the reader gave no wording, apply your fix and run a third round that reads only the changed text. A third round still BLOCKING, or no yes from the owner: stop and tell the owner what is open. The document stays NOT YET CLEARED.
+   - Round two still BLOCKING: if the reader wrote the fix in its own words, apply those words exactly; the owner's yes accepts that fix without a third read. If the reader gave no wording, apply your fix and run a third round that reads only the changed text and the sentences around it. A third round still BLOCKING, or no yes from the owner: stop and tell the owner what is open. The document stays NOT YET CLEARED.
 6. **Record it** in `approvals.md` (below).
 
 ## Rules
