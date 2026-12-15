@@ -9,6 +9,17 @@ To the AI: please help me update my OPS files.
 
 # What changed in each release (CHANGELOG.md)
 
+## 2.4.0 · 15 Dec 2026
+To update: add skills/board; replace AGENTS.md (one new row in section 2 and the version line); your own files are untouched. If you use the skills ZIP, take skills/board from it.
+
+Your board: a page your AI builds from your files, so you see your business at a glance. One new line in the rules; everything else is optional.
+- skills/board (new): one private page (or a page file in your folder), or board.md in your folder if your AI can't make a page, showing what's due or late, what's yours to do, what's waiting on others, what was done this week, which facts are still to confirm, and a few quick facts. It is a view of tasks.md and facts.md, never a second copy: you never edit it; you tell your AI what changed, it changes the file and rebuilds the board ("update my board", or at "wrap up"). The skill tells your AI to use your own brand from your website or logo file (or plain greys if there is neither), to show no customer details and no price that isn't in facts.md, and to run seven checks before it says it's done (counts against the files, the look at phone and desktop width, nothing loaded from other sites, contrast, no customer details, a round trip with a test task, and a short report). Tested on two made-up businesses with Claude, on drafts of this skill: both passed all seven checks, one after a fix to the skill's wording that the checks found (a task showed twice).
+- AGENTS.md section 2: one new row, "board (optional)": a page or board.md the AI builds from facts.md and tasks.md; never edited by hand, never a second copy.
+- start/board-prompt.md (new) and a "Build your board" block on the front page: Copy the prompt, or Open in Claude. The prompt is built from skills/board when the kit is published, like the setup interview.
+- quick-start/claude.md: the full way is now Claude's desktop app with a project made from your business folder, so Claude writes your files itself (a paid plan); the earlier upload way stays for the Free plan. New: how to pick a plan, optional advisor mode, four quick tests, and building your board. Every app step re-checked against Anthropic's help pages on 15 Dec 2026.
+- quick-start/chatgpt.md: a "Your board" section. In one test (Free plan, default model), ChatGPT gave the board as board.md text, not a page, and said it can't keep a private page it can update in later chats; so in ChatGPT, use board.md.
+- README and the front page: "Start in four steps" (the board is step 4, optional), the board in the skills list, and tasks.md now called your task list, so "board" means one thing.
+
 ## 2.3.2 · 13 Dec 2026
 To update: replace one skill, fresh-eyes-audit (both files: SKILL.md and reference/brief.md), and AGENTS.md (only its version line changed; if you edited AGENTS.md, changing that line is enough). If you use the start ZIP or skills ZIP, take only those files from it and keep your own facts.md and tasks.md.
 

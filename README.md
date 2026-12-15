@@ -6,16 +6,17 @@ Or get the files first: the [three-file start](https://github.com/simplymartinop
 
 A free starter kit of plain text files that helps any AI work from your business's own facts, built so you keep every decision that can't be undone. It works with Claude, ChatGPT or Gemini, and can be read by a model on your own computer. In the test, a small local model scored 12 of 30 and isn't safe for anything that sends, deletes or touches a customer. You own every file.
 
-Version 2.3.2 · 13 Dec 2026 · tested on made-up businesses only (see "Tested"). Already using OPS? See [Updating](#updating).
+Version 2.4.0 · 15 Dec 2026 · tested on made-up businesses only (see "Tested"). Already using OPS? See [Updating](#updating).
 
 **New to AI?** Read [ai-basics.md](ai-basics.md) first: ten minutes, no jargon, and it explains why each file here exists.
 
 > **A note from me.** My first release, on 7 Dec 2026, wasn't thorough enough. The starter was six working files tested on one made-up bakery, and the method page didn't show how the pieces fit together. This update is a cleaned-up copy of the system I run my agency on: the rules, 14 skills, templates, five made-up businesses, and a published test with Claude, ChatGPT, Gemini and a local model, weak scores included. Tell me where it's still wrong.
 
-## Start in three steps
+## Start in four steps
 1. **Start the interview, or get the files.** The front page's "Open in Claude" or "Open in ChatGPT" button is the fastest way: no download first. Or get the three-file start above, which is all you need on day one. For the whole kit, press **Use this template** at the top of this page (choose **Private**), or download the ZIP from the **Code** button.
 2. **Give them to your AI.** Follow the quick-start guide for [Claude](quick-start/claude.md) or [ChatGPT](quick-start/chatgpt.md), one page each. For any other app, [using-any-ai.md](using-any-ai.md) says how.
 3. **Let it interview you.** Say "Read SKILL.md, then use the new-business-setup skill." It asks about twenty short questions, a few at a time, and records each answer in its file, or gives you the text to paste in. The other files (rules.md, approvals.md and the rest) are made when they're first needed.
+4. **Build your board (optional).** Press **Copy the prompt** under "Build your board" on the [front page](https://simplymartinops.github.io/ops-starter/#board), or say "Read skills/board/SKILL.md, then build my board." Your AI makes one private page that shows your business at a glance, from tasks.md and facts.md ([start/board-prompt.md](start/board-prompt.md)). If it can't make a page, it makes board.md in your folder. You never edit the board: tell your AI what changed, and it changes the file and rebuilds the board. Tested with Claude (built as files, on made-up businesses); for ChatGPT, see [its guide](quick-start/chatgpt.md#your-board).
 
 Want to see it filled in first? Open [examples/little-ember-bakehouse](examples/little-ember-bakehouse), a made-up bakery.
 
@@ -41,7 +42,7 @@ Want to see it filled in first? Open [examples/little-ember-bakehouse](examples/
 
 - **AGENTS.md** is the rules: what needs your yes, the lines no AI crosses, how several AIs share one task list.
 - **Your files** hold your business. Each fact lives in one place.
-- **tasks.md is your board:** what's open, what's waiting on whom and since when, and what's done. Any AI can read it, and you can open it in any text editor.
+- **tasks.md is your task list:** what's open, what's waiting on whom and since when, and what's done. Any AI can read it, and you can open it in any text editor. Your board (optional, skills/board) is a page your AI builds from it and from facts.md: a view, never a second copy.
 - **Skills** are how-tos the AI loads when a job matches (below).
 - **Several AIs** never talk to each other directly. They meet in tasks.md (each task has an owner) and handoff/ (each finished piece of work is a file).
 
@@ -62,6 +63,7 @@ Start with the core. Add a pack when you need it: each skill is its own folder, 
 | Skill | Use it to |
 |---|---|
 | check-in | Your monthly check: backup, website, follow-ups, tasks, the health check, a one-page recap. |
+| board | Build your board: one private page (or board.md) that shows your business at a glance, made from tasks.md and facts.md. |
 | product-numbers | Cost per unit, margin, break-even, a price change, worked out by a script. |
 | research-pass | Research any business (yours, a competitor, a possible customer) from public pages into a one-page brief. |
 
@@ -83,13 +85,13 @@ Start with the core. Add a pack when you need it: each skill is its own folder, 
 ## What's here
 | Path | What it is |
 |---|---|
-| start/ | The three-file start: AGENTS.md, facts.md, tasks.md and the setup interview, copied from this kit; and the two prompts the front page copies (interview-prompt.md, update-prompt.md), built from the same files. |
+| start/ | The three-file start: AGENTS.md, facts.md, tasks.md and the setup interview, copied from this kit; and the three prompts the front page copies (interview-prompt.md, update-prompt.md, board-prompt.md), built from the same files. |
 | quick-start/ | One-page guides for Claude and ChatGPT, and the loop picture. |
 | ai-basics.md | How AI works, in plain words, and why each file here exists. |
 | AGENTS.md | The rules every AI reads first. CLAUDE.md points to it. |
 | facts.md, tasks.md, rules.md, lessons.md, approvals.md, checklist.md | Your working files, blank. |
 | plans/, handoff/ | One plan per job; finished work from any AI. |
-| skills/ | The 14 skills above. |
+| skills/ | The 15 skills above. |
 | templates/ | Run sheet, decision record, audit report, and a blank business folder. |
 | examples/ | Five made-up businesses, every name and fact invented. |
 | using-any-ai.md | How to give the folder to a particular AI, and where its training setting is. |
