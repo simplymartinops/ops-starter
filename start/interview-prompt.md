@@ -1,4 +1,4 @@
-Before you send this: check your AI app's setting on whether your chats are used to train its models. Step 1 of the OPS guide for Claude (https://github.com/simplymartinops/ops-starter/blob/main/quick-start/claude.md) or ChatGPT (https://github.com/simplymartinops/ops-starter/blob/main/quick-start/chatgpt.md) shows where; this quick start skips the guides.
+Before you send this: check your AI app's setting on whether your chats are used to train its models. Step 4 of the OPS guide for Claude (https://github.com/simplymartinops/ops-starter/blob/main/quick-start/claude.md) or ChatGPT (https://github.com/simplymartinops/ops-starter/blob/main/quick-start/chatgpt.md) shows where; this quick start skips the guides.
 
 ---
 

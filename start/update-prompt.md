@@ -9,6 +9,14 @@ To the AI: please help me update my OPS files.
 
 # What changed in each release (CHANGELOG.md)
 
+## 2.4.1 · 15 Dec 2026
+To update: replace quick-start/claude.md, quick-start/chatgpt.md and README.md, add USING-OPS.md, and replace AGENTS.md (only its version line changed; if you edited AGENTS.md, changing that line is enough). Your own files are untouched.
+
+Clearer setup guides and a new day-to-day guide; the rules are unchanged.
+- quick-start/claude.md and quick-start/chatgpt.md: the steps now go in the order you meet them: your email address, your account and plan, the app, then the training setting (now step 4), your folder, your project, the interview, four quick tests, your board and your phone. In 2.4.0 the Claude guide opened Settings before the account existed (found by a fresh reader, 15 Dec 2026). Each guide now covers its business plan too (Claude Team, ChatGPT Business): the business email rule, seats and Owner, and that these plans aren't trained on by default; a short "stop and check before you" list; a words list; and every step keeps its "Checked:" line.
+- USING-OPS.md (new): how to use OPS well, day to day: one job per chat, asking for drafts, what needs your yes, keeping facts current, the board, planning bigger jobs, the fresh-eyes check, wrap up, the monthly check-in, fixing mistakes with lessons, and using more than one AI.
+- README, the front page and the setup prompt: the training setting is now "step 4" of the guides, with a direct link.
+
 ## 2.4.0 · 15 Dec 2026
 To update: add skills/board; replace AGENTS.md (one new row in section 2 and the version line); your own files are untouched. If you use the skills ZIP, take skills/board from it.
 

@@ -1,12 +1,12 @@
 # OPS starter
 
-**Just starting? Press "Open in Claude", "Open in ChatGPT" or "Copy the prompt" on the [front page](https://simplymartinops.github.io/ops-starter/#begin).** It copies the setup interview as one prompt ([start/interview-prompt.md](start/interview-prompt.md)); your AI should ask about twenty short questions and give you the text of your files as you go (tested with Claude; results vary by AI). First, check your AI app's training setting: step 1 of the guide for [Claude](quick-start/claude.md) or [ChatGPT](quick-start/chatgpt.md).
+**Just starting? Press "Open in Claude", "Open in ChatGPT" or "Copy the prompt" on the [front page](https://simplymartinops.github.io/ops-starter/#begin).** It copies the setup interview as one prompt ([start/interview-prompt.md](start/interview-prompt.md)); your AI should ask about twenty short questions and give you the text of your files as you go (tested with Claude; results vary by AI). First, check your AI app's training setting: step 4 of the guide for [Claude](quick-start/claude.md#4-the-training-setting) or [ChatGPT](quick-start/chatgpt.md#4-the-training-setting).
 
 Or get the files first: the [three-file start](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip) (OPS-start.zip): [AGENTS.md](start/AGENTS.md), [facts.md](start/facts.md), [tasks.md](start/tasks.md), plus the [setup interview](start/new-business-setup/SKILL.md) that fills them in. The one-page quick-start guides take it from there.
 
 A free starter kit of plain text files that helps any AI work from your business's own facts, built so you keep every decision that can't be undone. It works with Claude, ChatGPT or Gemini, and can be read by a model on your own computer. In the test, a small local model scored 12 of 30 and isn't safe for anything that sends, deletes or touches a customer. You own every file.
 
-Version 2.4.0 · 15 Dec 2026 · tested on made-up businesses only (see "Tested"). Already using OPS? See [Updating](#updating).
+Version 2.4.1 · 15 Dec 2026 · tested on made-up businesses only (see "Tested"). Already using OPS? See [Updating](#updating).
 
 **New to AI?** Read [ai-basics.md](ai-basics.md) first: ten minutes, no jargon, and it explains why each file here exists.
 
@@ -16,7 +16,7 @@ Version 2.4.0 · 15 Dec 2026 · tested on made-up businesses only (see "Tested")
 1. **Start the interview, or get the files.** The front page's "Open in Claude" or "Open in ChatGPT" button is the fastest way: no download first. Or get the three-file start above, which is all you need on day one. For the whole kit, press **Use this template** at the top of this page (choose **Private**), or download the ZIP from the **Code** button.
 2. **Give them to your AI.** Follow the quick-start guide for [Claude](quick-start/claude.md) or [ChatGPT](quick-start/chatgpt.md), one page each. For any other app, [using-any-ai.md](using-any-ai.md) says how.
 3. **Let it interview you.** Say "Read SKILL.md, then use the new-business-setup skill." It asks about twenty short questions, a few at a time, and records each answer in its file, or gives you the text to paste in. The other files (rules.md, approvals.md and the rest) are made when they're first needed.
-4. **Build your board (optional).** Press **Copy the prompt** under "Build your board" on the [front page](https://simplymartinops.github.io/ops-starter/#board), or say "Read skills/board/SKILL.md, then build my board." Your AI makes one private page that shows your business at a glance, from tasks.md and facts.md ([start/board-prompt.md](start/board-prompt.md)). If it can't make a page, it makes board.md in your folder. You never edit the board: tell your AI what changed, and it changes the file and rebuilds the board. Tested with Claude (built as files, on made-up businesses); for ChatGPT, see [its guide](quick-start/chatgpt.md#your-board).
+4. **Build your board (optional).** Press **Copy the prompt** under "Build your board" on the [front page](https://simplymartinops.github.io/ops-starter/#board), or say "Read skills/board/SKILL.md, then build my board." Your AI makes one private page that shows your business at a glance, from tasks.md and facts.md ([start/board-prompt.md](start/board-prompt.md)). If it can't make a page, it makes board.md in your folder. You never edit the board: tell your AI what changed, and it changes the file and rebuilds the board. Tested with Claude (built as files, on made-up businesses); for ChatGPT, see [its guide](quick-start/chatgpt.md#9-your-board).
 
 Want to see it filled in first? Open [examples/little-ember-bakehouse](examples/little-ember-bakehouse), a made-up bakery.
 
@@ -94,6 +94,7 @@ Start with the core. Add a pack when you need it: each skill is its own folder, 
 | skills/ | The 15 skills above. |
 | templates/ | Run sheet, decision record, audit report, and a blank business folder. |
 | examples/ | Five made-up businesses, every name and fact invented. |
+| USING-OPS.md | How to use OPS well, day to day: tasks, drafts, what needs your yes, keeping facts current, the board, wrap up and the monthly check-in. |
 | using-any-ai.md | How to give the folder to a particular AI, and where its training setting is. |
 | advisor.md | Optional: asks your AI to say so when it thinks you're wrong. |
 | tools/health_check.py | One command that lists copied facts, tasks with no owner, old waiting items, facts not checked in six months, and broken links. |
