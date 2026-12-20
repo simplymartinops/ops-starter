@@ -1,16 +1,22 @@
 # Quick start: OPS in Claude
 
-OPS 2.5.0 · 20 Dec 2026
+OPS 2.5.1 · 20 Dec 2026
 
 You need a Claude account and the three-file start (AGENTS.md, facts.md, tasks.md) plus the setup interview file (skills/new-business-setup/SKILL.md). The Free plan works for the upload way; the folder way, where Claude writes your files itself, needs a paid plan and Claude's desktop app.
 
-> **Fastest way: no download first.** Make your account and set the training setting (steps 1, 2 and 4 below). Then, on the [OPS front page](https://simplymartinops.github.io/ops-starter/#begin), press **Open in Claude**. Claude should open with the prompt in the message box; if the box is empty or it asks you to sign in first, paste the prompt (it's already copied). Read it, then press send. Your AI should ask about twenty short questions and give you the text of facts.md, tasks.md and rules.md as you go (tested with Claude; results vary by AI). Save each one, replacing your last copy of the same file: open a new plain-text file (in TextEdit choose Format, then Make Plain Text; or use Notepad), paste the text, and save it as facts.md, tasks.md or rules.md (in Notepad, set the type to All files so it doesn't add .txt). At the end, download and unpack the [start ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip) name its folder after your business (step 5), and put your saved files in it in place of its blank facts.md and tasks.md. Then, with a paid plan and the desktop app, go on from step 6; on the Free plan, go to the upload way (its step 2). Skip the interview step: it's done.
+> **Fastest way: no download first.**
+> 1. Make your account and set the training setting (steps 1, 2 and 4 below).
+> 2. On the [OPS front page](https://simplymartinops.github.io/ops-starter/#begin), press **Open in Claude**. Claude should open with the prompt in the message box; if the box is empty or it asks you to sign in first, paste the prompt (it's already copied). Read it, then press send.
+> 3. Your AI should ask about twenty short questions and give you the text of facts.md, tasks.md and rules.md as you go (tested with Claude; results vary by AI). If you reach the Free plan's limit partway, wait until it resets and carry on in the same chat.
+> 4. Make a new folder named after your business (for example in Documents) and save each file there, replacing your last copy of the same file: open a new plain-text file (in TextEdit choose Format, then Make Plain Text; or use Notepad), paste the text, and save it as facts.md, tasks.md or rules.md (in Notepad, set the type to All files so it doesn't add .txt).
+> 5. At the end, download the [start ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip) and unpack it (on a Mac, double-click it; on Windows, right-click it and choose Extract All). Move its files into your business folder, but keep your own saved facts.md and tasks.md instead of its blank ones (if your computer asks, choose not to replace them). You have now done step 5 of the guide below.
+> 6. On the Free plan, go to [the upload way](#the-upload-way-free-plan-or-no-desktop-app) and start at its step 4, **Make the project**. With a paid plan and the desktop app, go on from step 6. Either way, skip the interview: it's done.
 >
 > ![The Start the interview block on the OPS front page: a line asking you to check your AI app's training setting first, then three buttons: Open in Claude, Open in ChatGPT and Copy the prompt.](img/start-block.png)
 >
 > The steps below are the full way: a project in Claude's desktop app, working straight on your business folder, so Claude writes your files itself.
 
-**What you'll have at the end:** a folder on your computer with your business's files, a Claude project that works on that folder, four quick tests passed, your board, and Claude on your phone.
+**What you'll have at the end:** a folder on your computer with your business's files, a Claude project that works on that folder, four quick tests passed, your board, and Claude on your phone. On the upload way (Free plan): the same folder, a Claude project holding uploaded copies of its files, one test passed, and your board.
 
 **Stop and check before you** pay for more than the plan you chose, add another person, connect another account (email, calendar, files or any other service), or change anything about your web address or email. None of these is needed for these steps. If a screen doesn't match a step, stop there and read the page on that step's "Checked:" line; help pages change, and that page is the place to look. Words you may not know are explained at the end.
 
@@ -22,7 +28,7 @@ Checked: https://support.claude.com/en/articles/9267247 (Team's business email r
 
 ## 2. Your Claude account and plan
 Go to claude.ai, sign up with the email from step 1, and choose a plan. Pay with your own card (on Team, your business's card).
-- **Free:** use [the upload way](#the-upload-way-free-plan-or-no-desktop-app) below instead of step 6.
+- **Free:** you don't need the desktop app (step 3) or step 6; follow [the upload way](#the-upload-way-free-plan-or-no-desktop-app) below, which tells you which steps to do.
 - **Pro** (or Max): for one person. Working on a folder (Cowork) comes with every paid plan, in the desktop app.
 - **Team:** at least two members, and each seat is for one named person. Choose Standard seats unless you know you need Premium. Whoever creates the team should be its **Owner** (it may show as Primary Owner). Then invite each person, each on their own business email address. Nobody signs in as someone else. An Owner may need to turn Cowork on first.
 
@@ -42,7 +48,7 @@ Whatever the plan, customers' personal details stay out of these files and out o
 Checked: https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings, https://privacy.claude.com/en/articles/7996868, https://privacy.claude.com/en/articles/9267385, https://www.anthropic.com/legal/commercial-terms and https://www.anthropic.com/legal/data-processing-addendum, 20 Dec 2026
 
 ## 5. Your folder
-Download the [start ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip) (or the whole kit), unpack it, and put the files in one folder named after your business, where you keep your work files (for example, in Documents). That folder is the one home of your files: don't keep copies anywhere else, and don't rename the files inside it. On Team, the folder lives on one computer, so work on the business's files is done there.
+Download the [start ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip) (or the whole kit), unpack it, and put the files in one folder named after your business, where you keep your work files (for example, in Documents). That folder is the one home of your files: don't rename the files inside it, and on the folder way (step 6) don't keep copies anywhere else. On the upload way, the project holds uploaded copies, and your folder's copy is the one that counts. On Team, the folder lives on one computer, so work on the business's files is done there.
 Checked: an OPS step, not an app step (start/README.md), 20 Dec 2026
 
 ## 6. Your project, on your folder
@@ -50,7 +56,7 @@ In the desktop app, find **Projects** in the left sidebar, click **+** (or **New
 
 > Read AGENTS.md first and follow it. Then read facts.md and tasks.md. My agent name for you is `claude`. Write every change into the files in this folder.
 
-Then click **Create**. Don't attach or upload your files to the project as well: a second copy drifts from the first. A project made from a folder uses **Cowork**. On Team, if your message box shows separate Chat and Cowork choices, choose Cowork for every chat in this project. If you don't see **Use an existing folder**, check that you're in the desktop app on a paid plan (on Team, an Owner may need to turn Cowork on first); otherwise use the upload way below.
+Then click **Create**. On this folder way, don't also attach or upload your files to the project: a second copy drifts from the first. (The upload way below is the exception: there the project holds uploaded copies, and you replace them after each change.) A project made from a folder uses **Cowork**. On Team, if your message box shows separate Chat and Cowork choices, choose Cowork for every chat in this project. If you don't see **Use an existing folder**, check that you're in the desktop app on a paid plan (on Team, an Owner may need to turn Cowork on first); otherwise use the upload way below.
 Checked: https://support.claude.com/en/articles/14116274 and https://support.claude.com/en/articles/13345190-getting-started-with-cowork, 20 Dec 2026
 
 ## 7. Optional: advisor mode
@@ -90,15 +96,21 @@ Checked: https://support.claude.com/en/articles/15520349, 20 Dec 2026
 Day to day, see [How to use OPS well](../USING-OPS.md).
 
 ## The upload way (Free plan, or no desktop app)
-Your files live in the project instead of a folder, and you upload each change.
-1. Do steps 1, 2, 4 and 5 above.
-2. In Claude, open **Projects** (or go to claude.ai/projects) and click **+ New Project**. Name it after your business. If you see **Project coordinator**, turn it off. On the Free plan you can have up to five projects.
-3. On the project page, add AGENTS.md, facts.md, tasks.md and the setup interview (SKILL.md, from skills/new-business-setup/; in the project it shows as SKILL.md, the file meant below) to the project's files. If you already did the interview with Open in Claude, add the facts.md, tasks.md and rules.md you saved instead of the blank ones.
-4. Paste the line from step 6 above, without its last sentence, into the project's instructions, and save.
-5. Open a new chat in the project and say "Read skills/new-business-setup/SKILL.md, then use it." (Skip this if you already did the interview.) If Claude can't change your project's files itself, it gives you the new text of each file after each group of answers (AGENTS.md section 4): paste it into your copy on your computer and upload that file again, replacing the old one.
-6. For the board, the same prompt works; if Claude can't keep a page for you, it gives you board.md to save with your files.
+Your business folder stays the one home of your files; the project holds uploaded copies of them, and after each change you upload the new copy in place of the old one.
+1. **Your account.** If you don't have a Claude account yet, do steps 1 and 2 above and choose Free. If you have one, use it. You don't need the desktop app (step 3).
+2. **The training setting.** Do step 4.
+3. **Your folder.** Do step 5. If you did the interview with Open in Claude, you did this at its end.
+4. **Make the project.** In Claude, open **Projects** in the left sidebar (or go to claude.ai/projects) and click **+ New Project** at the top right. Name it after your business (Claude doesn't see the name). If you see **Project coordinator**, turn it off. On the Free plan you can have up to five projects.
+5. **Add the files.** On the project's page, click the **+** button and upload, from your folder, AGENTS.md, facts.md, tasks.md and the setup interview (SKILL.md, in skills/new-business-setup/; in the project it shows as SKILL.md, the file meant below). If you already did the interview with Open in Claude, upload AGENTS.md and the facts.md, tasks.md and rules.md you saved (they are in your folder now); you don't need SKILL.md.
+6. **Paste the instructions.** On the project's page, click **Set project instructions**, paste this line, and click **Save instructions**:
 
-Checked: https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects, 20 Dec 2026
+   > Read AGENTS.md first and follow it. Then read facts.md and tasks.md. My agent name for you is `claude`.
+
+7. **The interview.** Skip this if you already did it. Open a new chat in the project and say "Read skills/new-business-setup/SKILL.md, then use it." If Claude can't change your project's files itself, the interview tells it to give you each file's text after each group of answers. During the interview, just save that text over the copy in your business folder (how to save a plain-text file is in the Fastest way box, item 4); if Claude gives you only lines to add, ask for the whole file. Upload nothing until the interview ends. If you reach the Free plan's limit partway, your saved files keep your answers so far: wait until it resets and carry on in the same chat.
+8. **Replace the project's copies, and check.** If you uploaded your saved files under **Add the files**, skip to the check at the end of this step. When the interview ends, and whenever a file changes later: save the new text over the copy in your folder, then in the project, remove the old copy from the project's files and upload the new one with **+**, so the project holds one copy of each file. Anthropic's help page doesn't show how to remove a file; if you can't find a way, upload the new copy and tell Claude at the start of your next chat which upload is the newest. Then open a new chat in the project and ask "What are our opening hours, and where does that come from?" It should answer from facts.md and say so. Your project is ready. (The four tests in step 9 are written for the folder way; this is the one that fits here.)
+9. **Your board.** The prompt in step 10 above works here too; if Claude can't keep a page for you, it gives you board.md: save it in your folder and upload it like the others. If it changes facts.md (to record the board's link), replace that copy too, as under **Replace the project's copies**.
+
+Checked: https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects (+ New Project, the + button for files, Set project instructions and Save instructions, Project coordinator, five projects on Free; the page doesn't cover removing a file) and https://support.claude.com/en/articles/9517075-what-are-projects, 20 Dec 2026
 
 ## Good to know
 - **Free plan limits.** Free use has a limit that resets every five hours; Claude tells you when you reach it.
@@ -109,7 +121,7 @@ Checked: https://support.claude.com/en/articles/9519177-how-can-i-create-and-man
 - **Keep private things out.** No passwords, card numbers or customers' details in these files.
 
 ## Words
-- **folder**: one place on your computer that holds your OPS files. It is the one home of your files: don't keep other copies.
+- **folder**: one place on your computer that holds your OPS files. It is the one home of your files: on the folder way, keep no other copies; on the upload way, the project holds uploaded copies, and the folder's copy is the one that counts.
 - **project**: a space in Claude that keeps one business's chats, instructions and files together.
 - **chat**: one conversation with your AI. Start a new chat for each new job.
 - **Instructions**: short text you paste into a settings box. A project's instructions are read first by every chat in that project; instructions in your own settings apply to all your chats.
@@ -117,10 +129,10 @@ Checked: https://support.claude.com/en/articles/9519177-how-can-i-create-and-man
 - **agent name**: the short name your files use for your AI, so each task can say who does it (for example `claude` or `chatgpt`). A task owned by `any` can be done by any AI you use.
 - **board**: one page that shows your business at a glance, built by your AI from tasks.md and facts.md. You never edit it yourself.
 - **{CONFIRM}**: marks a fact in facts.md (or anything else) that you or a document haven't confirmed yet. Your AI is told never to state it as true or promise it to anyone. Older files may say "to confirm" or "unconfirmed"; they mean the same.
-- **ZIP**: one file that holds a whole folder, packed small. Unpacking it gives you the folder back.
+- **ZIP**: one file that holds a whole folder, packed small. Unpacking it gives you the folder back: on a Mac, double-click it; on Windows, right-click it and choose Extract All.
 - **Cowork**: Claude's way of working straight on the files in a folder on your computer. It needs a paid plan, and it can reach your folder only while the desktop app is open.
 - **Project coordinator**: a setting you may see when making a project in Claude. These steps don't use it: leave it off.
-- **Owner**: on Team, a person who manages the team's billing, members and settings.
+- **owner**: in everyday use, you, the business owner. A task's owner is whoever does it: a person's first name (for example Sam) or an AI's agent name (for example `claude`). **Owner**, with a capital O, is a Team role: a person who manages the team's billing, members and settings.
 - **data processing addendum**: the part of a business plan's terms that says how the provider handles your business's information.
 
 Licence: CC BY 4.0, Martin Peralta, EJ Creative Strategies.

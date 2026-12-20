@@ -2,7 +2,7 @@
 
 OPS is a free kit of plain text files that helps any AI work from your small business's own facts, while you keep every decision that can't be undone.
 
-Version 2.5.0 · 20 Dec 2026 · tested on made-up businesses only (see "Tested"). Already using OPS? See [Updating](#updating).
+Version 2.5.1 · 20 Dec 2026 · tested on made-up businesses only (see "Tested"). Already using OPS? See [Updating](#updating).
 
 ## Start
 1. **Check your AI app's training setting** first: step 4 of the guide for [Claude](quick-start/claude.md#4-the-training-setting) or [ChatGPT](quick-start/chatgpt.md#4-the-training-setting).

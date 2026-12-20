@@ -9,6 +9,15 @@ To the AI: please help me update my OPS files.
 
 # What changed in each release (CHANGELOG.md)
 
+## 2.5.1 · 20 Dec 2026
+To update: replace quick-start/, about/ and using-any-ai.md; your own files are untouched.
+
+Fixes to 2.5.0's guides; no rule changes (AGENTS.md changes only its version line).
+- **quick-start/claude.md, the Free plan:** the "Fastest way" box is now a numbered list, and "The upload way" is one numbered route from your account to a ready project, with the names Anthropic's help pages give: **+ New Project**, the **+** button for files, **Set project instructions** and **Save instructions**. It says that your folder stays the one home of your files and the project holds uploaded copies; to save files only in your folder during the interview and upload them once at the end; how to replace a file later; and one check that fits the upload way (the four tests are for the folder way). The box also says how to unpack the ZIP and what to do if you reach the Free plan's limit partway. Steps 5 and 6 now say their "one home" and "don't upload" lines are for the folder way, so the two ways no longer clash. Words: "owner" now has its everyday meaning (you; a task's owner is whoever does it) beside the Team role.
+- **about/method.md and about/beliefs.md:** the local-first essay link now goes to the essay's own address (inkandswitch.com/essay/local-first/); the old address only forwards there.
+- **using-any-ai.md, the ChatGPT row:** "it reads AGENTS.md itself" and the `~/.codex/config.toml` path are now sourced to OpenAI's own pages (opened 20 Dec 2026); only the program-folder tip is still one person's check of 8 Dec 2026.
+- **tools/tests:** a cached Python file (`__pycache__`) is no longer kept in the repository.
+
 ## 2.5.0 · 20 Dec 2026
 To update: replace AGENTS.md, skills/, templates/, quick-start/, start/, examples/, using-any-ai.md, USING-OPS.md and README.md, and add about/. Your own files are untouched. If you edited AGENTS.md, copy your changes into the new one (changes to what needs your yes can go in rules.md).
 

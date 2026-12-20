@@ -14,6 +14,6 @@ Running a small business got too complicated. Owners pay a different company for
 
 On AI: it's a tool, a bridge that lets one person operate with less complexity in between. A human stays at the helm and approves what matters.
 
-None of this is new. Owning your data and keeping things local are ideas the [local-first software](https://www.inkandswitch.com/local-first/) movement puts well; using fewer vendors is a common one too. What I've done is put them together for small, local businesses, and run my own agency on them.
+None of this is new. Owning your data and keeping things local are ideas the [local-first software](https://www.inkandswitch.com/essay/local-first/) movement puts well; using fewer vendors is a common one too. What I've done is put them together for small, local businesses, and run my own agency on them.
 
 Fewer companies holding your data also concentrates the risk: if one of them has an outage, more of your business stops. Privacy comes from practice, such as two-factor logins and backups, not from the number of vendors.

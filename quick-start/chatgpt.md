@@ -1,6 +1,6 @@
 # Quick start: OPS in ChatGPT
 
-OPS 2.5.0 · 20 Dec 2026
+OPS 2.5.1 · 20 Dec 2026
 
 You need a ChatGPT account (the Free plan works) and the three-file start (AGENTS.md, facts.md, tasks.md) plus the setup interview file (skills/new-business-setup/SKILL.md).
 

@@ -19,7 +19,7 @@ The context your AI works from (your facts, rules, tasks and lessons) lives in p
 None of the steps is new on its own, and each one has a name elsewhere:
 - **Transfer** follows the [build-operate-transfer](https://en.wikipedia.org/wiki/Build%E2%80%93operate%E2%80%93transfer) model from infrastructure projects, and later IT outsourcing: build a capability, run it, then hand full ownership to the client. Here the owner can leave at any time, not only at the end of a term.
 - **Encode** borrows from business operating systems like EOS, which writes down a company's core processes, and from Michael E. Gerber's The E-Myth Revisited, which tells owners to work on their business, not just in it. Here the processes become automations and AI instructions, not a binder.
-- **Owned and portable** comes from [local-first software](https://www.inkandswitch.com/local-first/) (Ink & Switch, 2019): "You own your data, in spite of the cloud."
+- **Owned and portable** comes from [local-first software](https://www.inkandswitch.com/essay/local-first/) (Ink & Switch, 2019): "You own your data, in spite of the cloud."
 - **How the AI is set up** is [context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents), which Anthropic calls the natural progression of prompt engineering. In my words: less about the right words in a prompt, more about everything the AI is given to work with.
 
 What I've done is put them together for small businesses, with AI doing the work and a person making the calls.
