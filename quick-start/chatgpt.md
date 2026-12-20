@@ -2,6 +2,8 @@
 
 OPS 2.5.1 · 20 Dec 2026
 
+OPS is made by Martin Peralta, owner of EJ Creative Strategies, not by OpenAI.
+
 You need a ChatGPT account (the Free plan works) and the three-file start (AGENTS.md, facts.md, tasks.md) plus the setup interview file (skills/new-business-setup/SKILL.md).
 
 > **Fastest way: no download first.** Make your account and set the training setting (steps 1, 2 and 4 below). Then, on the [OPS front page](https://simplymartinops.github.io/ops-starter/#begin), press **Open in ChatGPT**. ChatGPT opens: paste the prompt into the message box (Cmd-V on a Mac, Ctrl-V on Windows). Read it, then press send. Your AI should ask about twenty short questions and give you the text of facts.md, tasks.md and rules.md as you go (tested with Claude; results vary by AI); save each one. At the end, download AGENTS.md (in the [start ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip)) and keep it with those files.
