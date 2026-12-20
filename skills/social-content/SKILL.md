@@ -51,7 +51,7 @@ The brief and shot list live in the post's `post.md`.
 - Write what you learn into lessons.md.
 
 ## 6. Keeping this skill current
-- When a platform rule here turns out to be wrong, add a "Proposed:" task in tasks.md, owned by `owner`, with the source and date.
+- When a platform rule here turns out to be wrong, add a "Proposed:" task in tasks.md, owned by the owner (their first name), with the source and date.
 - Every three months, re-read the sources in `platforms.md` and update the lines and dates. Change `foundation.md` only when evidence shows a principle was wrong.
 
 ## Source

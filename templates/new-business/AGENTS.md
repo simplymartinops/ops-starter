@@ -5,8 +5,8 @@ Read the root AGENTS.md first (../AGENTS.md for a business folder at the top lev
 Owner: {first name}
 
 ## Agents that work here
-- {agent name, for example claude}: {what it does here, for example drafts replies and keeps tasks.md up to date}
-- {agent name}: {what it does here}
+- {agent name, for example claude}: {what it does here, for example drafts replies and keeps tasks.md up to date} · may write: {optional: the folders it may change, for example everything}
+- {agent name}: {what it does here} · may write: {optional}
 
 ## Files
 - facts.md: what is true about the business, one home per fact.

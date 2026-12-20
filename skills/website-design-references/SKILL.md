@@ -34,7 +34,7 @@ Provenance: this library is written from established web-design practice. Number
 8. LOOK, then deliver. Render the page and screenshot it at 375 px wide and at desktop width (1280 px), full page (a headless browser, or any browser resized). Look at the screenshots, not the source. Compare them with the art direction and the concept, line by line: does the stated direction show; does the signature element read at both widths; does one thing stand out per viewport; are the headline and primary button above the fold at 375 px; does anything look cheap (list below). Fix what fails, re-shoot what changed, and only then deliver. Keep the screenshots beside the build with a short note of what was found and fixed. Finding nothing is a valid result; say so.
    - A page snippet for a builder has no viewport tag (the builder's page head supplies it), so phone emulation lays it out at 980 px: render at a real layout width of 375 px (a plain 375 px viewport, or a copy with a viewport tag added).
    - A test environment may not load web fonts or images hosted on a CDN. Judge type and images in a normal browser or on the live page, or report them as not judged.
-9. End with FLAGGED ASSUMPTIONS: every placeholder, every unconfirmed fact, every default chosen.
+9. End with FLAGGED ASSUMPTIONS: every placeholder, every fact marked {CONFIRM}, every default chosen.
 
 Never invent a fact: anything not in the spec or facts.md is marked {CONFIRM}. Placeholder images and copy stay visibly placeholder.
 
@@ -213,7 +213,7 @@ Each recipe is a starting point, not a template. Workflow step 4 applies: at lea
 
 ## Keeping the library sharp
 - STUDY PASS (occasional): for one section type, open 3-5 original live sites, compare them with this library's rules, and propose specific edits. Never copy their code or content.
-- Patterns proven on real builds are added as "Proposed:" tasks in tasks.md, owned by `owner`.
+- Patterns proven on real builds are added as "Proposed:" tasks in tasks.md, owned by the owner (their first name).
 
 ## Source
 Part of OPS core (the version is in CHANGELOG.md), from https://github.com/simplymartinops/ops-starter. Licence: CC BY 4.0, credit Martin Peralta, EJ Creative Strategies (full terms in LICENSE).

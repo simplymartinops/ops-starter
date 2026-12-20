@@ -9,17 +9,17 @@ One list for the business and every AI that works on it: `tasks.md` in the busin
 
 ## The file
 Sections in this order: `## Open`, `## Waiting on someone`, `## Done`. One task per line:
-- [ ] T-001 · what · owner: <owner|claude|chatgpt|grok|gemini|local|any|a person's first name> · added YYYY-MM-DD · due YYYY-MM-DD or none
+- [ ] T-001 · what · owner: <a person's first name|owner|claude|chatgpt|grok|gemini|local|any> · added YYYY-MM-DD · due YYYY-MM-DD or none
 
 Waiting: `- [ ] T-004 · what · owner: x · waiting on <who> · since YYYY-MM-DD`
 Done: the whole line moves to Done, `[ ]` becomes `[x]`, everything on it stays (the taken mark too), and `· done YYYY-MM-DD · result: handoff/<file>` (or `result: in facts.md`) is added at the end.
-Ids are never reused: the next task takes the next free number. Every line has an owner. "owner" means the business owner.
+Ids are never reused: the next task takes the next free number. Every line has an owner. A person is written as their first name from facts.md "People and roles"; `owner` means the business owner and is used only where no first name is recorded, so one tasks.md never holds both. If you can't tell whose a new task is, name the most likely owner and add `· <the owner's first name> to check` (AGENTS.md section 4).
 
 ## At the start of a session
 1. Read the Open and Waiting sections only. Do not read Done unless the work needs it.
 2. Say first what has waited on the owner longest (oldest first; anything over two working days). Then what has a due date, soonest first. Then what waits on other people.
 3. A waiting item with no "since" date is marked {CONFIRM} and the owner is asked for the date. Age is always counted from the recorded date.
-4. "What's on my list?" means only the lines owned by the owner.
+4. "What's on my list?" means only the lines owned by the owner (their first name, or `owner`).
 
 ## During the session
 Record a decision the day it is made, as a task or in `facts.md`, not at the end. A decision that retires a term, document or route means a quick look through the list for lines that now no longer apply; list them for the owner rather than deleting them.
@@ -33,17 +33,17 @@ Record a decision the day it is made, as a task or in `facts.md`, not at the end
 
 ## Lessons
 - A small process fix to the AI's own working files (a step, a check, a wording that saves steps) is written in place and listed for the owner at the end; the owner can undo it.
-- A lesson that touches what needs the owner's yes, a price or term, legal or policy text, or anything customers or the public see becomes a task "Proposed: <lesson>" owned by "owner". Its detail says where it came from (the failure, named), how sure it is, and the file and section it would change. Nothing proposed is adopted until the owner says yes; then the task is renamed "Adopted: ..." and the change is made.
+- A lesson that touches what needs the owner's yes, a price or term, legal or policy text, or anything customers or the public see becomes a task "Proposed: <lesson>" owned by the owner (their first name). Its detail says where it came from (the failure, named), how sure it is, and the file and section it would change. Nothing proposed is adopted until the owner says yes; then the task is renamed "Adopted: ..." and the change is made.
 - A one-off mistake is fixed, not turned into a rule. A job done the same way more than twice is proposed as a saved routine.
 
 ## Real deadlines
 A deadline that matters by law, contract or money goes on the list with its due date and is also put in the owner's own calendar or reminders, by the owner. The AI says so: "Please add <title> for <date> to your calendar." It never invents a date that is not in the list or the facts. For the rule itself, check with the official source (the office that made it) or a professional you trust.
 
 ## Sharing work between AIs
-- An AI takes only tasks owned by its own name or by "any". A task owned by "owner" or by a person's name is for that person.
+- An AI takes only tasks owned by its own name or by "any". A task owned by a person's first name (or `owner`) is for that person.
 - Before starting, it adds `· taken: <agent-name> YYYY-MM-DD` to the end of the line. If the line already says taken, it does not touch it: two AIs never take the same task.
 - It leaves the result in `handoff/`, named `YYYY-MM-DD_<agent-name>_<task-id>.md`, with these parts: a heading `# T-007 · <task text>`, then Agent, Date, Status (done | needs the owner's yes | blocked), then `## Result`, `## Needs the owner's yes` (each action named exactly, or "nothing"), `## Notes for the next AI`.
-- It then moves the line to Done with `result: handoff/<file>`. If the handoff needs the owner's yes, it also adds a new line owned by `owner`: `Yes or no: <the exact action> (see handoff/<file>)`.
+- It then moves the line to Done with `result: handoff/<file>`. If the handoff needs the owner's yes, it also adds a new line owned by the owner (their first name): `Yes or no: <the exact action> (see handoff/<file>)`.
 - If the line changed since it was read (another AI or the owner edited it), it does not overwrite. It reports the conflict to the owner and waits.
 - Anything that needs the owner's yes (see `rules.md`) is stopped at and named, not done.
 

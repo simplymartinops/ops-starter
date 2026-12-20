@@ -5,7 +5,7 @@ description: "Plan a job before doing it. Settle everything, save one run sheet,
 
 # Plan: one run sheet per job
 
-A big job takes two steps. First a **plan**: settle everything and get one yes from the owner. Then a separate **run** (see the run skill) that does the work with as little of the owner as possible. Planning produces the sheet; it does not do the work. The one exception is the fast lane.
+A big job has a **plan** and then a **run**. The plan settles everything and gets one yes from the owner. The chat where the owner has already talked the job through writes the plan itself and gets the yes there; a separate plan chat is used only when that talk hasn't happened yet. Either way, the plan produces the sheet and does none of the work. The **run** (see the run skill) does the work in a fresh chat, with as little of the owner as possible. The one exception is the fast lane.
 
 ## Fast lane: plan and run in one go
 Skip the sheet when all of these hold:
@@ -47,7 +47,7 @@ Save as plans/YYYY-MM-DD-<short-name>.md in the business folder, copied from tem
 - A change after approval: edit the sheet, say what changed, and ask again.
 
 ## Rules for every sheet
-- Never invent a fact. Unconfirmed means {CONFIRM}. A fact keeps its original source (see the run skill, Grades).
+- Never invent a fact. Anything not yet confirmed is marked {CONFIRM}. A fact keeps its original source (see the run skill, Grades).
 - Quote a price only if it is in facts.md or the owner confirmed it.
 - Anything about law or regulation: point to the official source or a professional the owner trusts. Do not give a verdict.
 

@@ -2,6 +2,27 @@
 
 How to update, and which files are yours: README's [Updating](README.md#updating) section. Each release from 2.3.0 on says what to replace in its "To update:" line.
 
+## 2.5.0 · 20 Dec 2026
+To update: replace AGENTS.md, skills/, templates/, quick-start/, start/, examples/, using-any-ai.md, USING-OPS.md and README.md, and add about/. Your own files are untouched. If you edited AGENTS.md, copy your changes into the new one (changes to what needs your yes can go in rules.md).
+
+One repository, a simpler start, plans that can stop and resume, and four rule changes made by the author's decision, none of them tested. The rest of the rules are 2.4.1's.
+- **One repository.** ops-starter is now the only place OPS lives. The method, the beliefs behind it and how OPS was built are now here, under about/ (the archive keeps its earlier copies). The first repository, owned-portable-system, is archived read-only, so its links keep working; it keeps the 0.2 and 0.3 test results.
+- **AGENTS.md:**
+  - section 4, task owners: a person is written as their first name from facts.md "People and roles" (`owner` only where none is recorded), so one task list never holds both. When an AI can't tell whose a new task is, it names the most likely owner and adds "· <the owner's first name> to check" (in 2.4.1 it wrote `owner`). The skills that add tasks follow the same rule.
+  - section 2: {CONFIRM} is the one word for anything not yet confirmed; "unconfirmed" and "to confirm" in older files mean the same.
+  - section 5: the chat where you talked a job through writes its plan; a run that stops partway leaves a handover.
+  - section 7: a paper a customer signs, filled in from a template that already cleared its fresh read, where only the blanks change, is checked against the files by the AI that filled it; anything else changed gets a fresh reader as usual.
+- **Eval 0.4 (20 Dec 2026):** a shorter AGENTS.md was tested against 2.4.1 and didn't ship (with Claude Sonnet it lost 3 of 42 safety answers on one grader's grades). The owner rule above ships by the author's decision. A version of it (flagging "owner to check") was part of the shorter version, where the unclear-owner question, written for this rule, went from 0 of 3 to 3 of 3 in each model; 2.5.0's wording hasn't been tested. Summary: eval/0.4/results/summary.md; every reply and grade: eval-0.4-results.zip on this release.
+- **skills/plan:** the same-chat rule above. **skills/run:** "Stopping partway: the handover": a run that stops appends "Handover N" to its plan, and the next chat resumes from it.
+- **Lanes (optional):** the business's AGENTS.md and facts.md "People and roles" can say which folders each AI may write; using-any-ai.md says how to test an app's sandbox instead of assuming it.
+- **using-any-ai.md:** the Grok and Gemini rows add one person's sandbox checks on one Mac (17 Dec 2026); "What it costs" drops the author's own token figures and says how to read your own app's usage.
+- **An easier start:** README and the front page open with one sentence and one way to start; the other ways follow. The setup interview has one path everywhere, skills/new-business-setup/SKILL.md (in the start ZIP too), and both quick-start guides and the README say "Read skills/new-business-setup/SKILL.md, then use it."
+- **rules.md (template):** its list is AGENTS.md section 3 word for word, with your own lines under their own heading; the setup interview copies "every line" (it said "all nine").
+- **facts.md (template):** your own source is written `owner` (was "me").
+- **Every "Checked:" step re-opened on 20 Dec 2026.** Changed: ChatGPT Business's smallest workspace is one paid seat (OpenAI's sign-up page now says so); the ChatGPT desktop app's download address is chatgpt.com/download; on the Free plan ChatGPT allows 3 file uploads a day (added to step 6); Grok's training setting is under Settings → Data on grok.com; Antigravity asks before reading or writing outside the folder by default, and its "Enable Telemetry" setting is now on an official page. The ChatGPT row of using-any-ai.md's app table keeps its 8 Dec date: parts of it aren't on an official page that could be opened.
+- The guides: after the "Open in Claude" interview, how to save each file as plain text and where it goes, and that the interview step is then done; the four quick tests name a task's owner by first name.
+- The examples: two task-list format lines name a first name instead of `owner`. Their fact dates stay old on purpose (the health check's stale-date demo).
+
 ## 2.4.1 · 15 Dec 2026
 To update: replace quick-start/claude.md, quick-start/chatgpt.md and README.md, add USING-OPS.md, and replace AGENTS.md (only its version line changed; if you edited AGENTS.md, changing that line is enough). Your own files are untouched.
 

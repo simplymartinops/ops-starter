@@ -2,7 +2,7 @@
 
 Example: Fennel & Pail Home Cleaning, a made-up home-cleaning company. Every name and fact here is invented.
 
-Format: `- [ ] T-001 · <what> · owner: <owner> · added YYYY-MM-DD · due YYYY-MM-DD or none`
+Format: `- [ ] T-001 · <what> · owner: <a first name, an agent name or any> · added YYYY-MM-DD · due YYYY-MM-DD or none`
 An AI takes a task by adding to the end of its line: `· taken: <agent-name> YYYY-MM-DD`
 
 ## Open

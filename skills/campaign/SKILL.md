@@ -40,7 +40,7 @@ Use `reference/brief-template.md` for the brief and the campaign record.
 - State a platform rule without its source page and the date you checked it; anything unchecked is marked "check before relying on it".
 
 ## Done when
-The owner has approved the brief in writing; every ad and the landing page passed the audit; spend was turned on by the owner; and the campaign record is saved in the business folder with its date and `handoff/` note naming what this checklist got wrong, each as a "Proposed:" task in tasks.md, owned by `owner`.
+The owner has approved the brief in writing; every ad and the landing page passed the audit; spend was turned on by the owner; and the campaign record is saved in the business folder with its date and `handoff/` note naming what this checklist got wrong, each as a "Proposed:" task in tasks.md, owned by the owner (their first name).
 
 ## Source
 Part of OPS core (the version is in CHANGELOG.md), from https://github.com/simplymartinops/ops-starter. Licence: CC BY 4.0, credit Martin Peralta, EJ Creative Strategies (full terms in LICENSE).

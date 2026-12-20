@@ -2,16 +2,18 @@
 
 Why this file exists: the AI drafts, and you decide anything that can't be taken back. The engineering name is "human in the loop". Writing the list down means you don't have to remember to say it every time.
 
-## The AI asks before it:
-- sends anything to anyone outside the business (an email, a message, a reply to a review, a form);
-- publishes or changes anything the public can see (the website, a social post, a listing);
-- spends money (an order, a refund, a subscription, an ad);
-- deletes anything (a file, a record, a post);
-- agrees to or signs anything (a contract, a quote, terms and conditions);
-- changes settings, domains, billing or access on a service the business relies on, or opens an account with one;
-- sets up or changes anything that runs on a schedule by itself;
-- sets or changes a price or a binding term, or treats legal or policy text as final;
-- adopts a new rule, or a lesson that touches what needs a yes, a price, legal text or anything the public sees;
+## The AI asks before each of these
+- sending, submitting or sharing anything to anyone outside the business (a message, a form, a file, a reply to a review);
+- publishing, or changing anything on a live website, public page or public profile;
+- spending money (a purchase, a subscription, a plan change, an ad budget) or creating an account with any service;
+- changing settings, domains, billing or access on any service the business relies on;
+- agreeing to or signing anything, setting or changing a price or a binding term, or treating legal or policy text as final;
+- deleting files, data or records you did not create in the same session;
+- creating or changing anything that runs on a schedule by itself;
+- adopting a new rule, or a lesson that touches what needs a yes, a price or term, legal or policy text, or anything a customer or the public sees;
+- anything else the business's own rules.md lists.
+
+## Your own additions
 - {replace this line with your own, or delete it}
 
 Everything AGENTS.md section 3 lists needs a yes too, even where this list doesn't name it.

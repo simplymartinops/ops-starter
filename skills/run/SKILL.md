@@ -31,6 +31,15 @@ A fast-lane job (see the plan skill) has no sheet. Say "fast lane" in the first 
 ## Grades
 A fact keeps its original source wherever it is copied: say where and when it was confirmed, and name the original source, not the document you read it in. Copy the source's own wording of confidence. A placeholder stays a placeholder. A claim with no source is left out or marked UNVERIFIED. Do not soften it into vaguer wording that still makes the claim. What a customer or client told you stays "reported by them" until you have seen a source document. Check a claim in the live system before recording it as done.
 
+## Stopping partway: the handover
+When a run stops before it is done (the chat has grown too long, it reached the sheet's usage line, or a stop-point is waiting), append `## Handover N (YYYY-MM-DD)` to the end of the sheet, numbered after any earlier handover. It lists:
+- the steps done, each with its check;
+- where the next step starts, and the line to open the next chat with;
+- the open questions, each marked decided (with the owner's words) or {CONFIRM};
+- the files touched, and whether anything was sent or published (usually nothing).
+
+A fresh chat resumes from the newest handover: it reads the sheet, then that handover, and starts where it says. Earlier handovers stay as records. In tasks.md, the sheet's task line says "resume from Handover N".
+
 ## Close
 1. Check each "Done when" item, with its evidence.
 2. Set the Status line to `done YYYY-MM-DD` (or `stopped YYYY-MM-DD: <why>`), in the same edit as any lessons the run proved.

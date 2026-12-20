@@ -4,7 +4,7 @@ Example: Thistledown Garden Shop, a made-up garden shop in the made-up town of Q
 
 Why this file exists: tasks live apart from facts. A fact stays true until it changes, while a task gets done and goes away.
 
-Format: `- [ ] T-001 · <what> · owner: <owner|claude|chatgpt|local|any|a first name> · added YYYY-MM-DD · due YYYY-MM-DD or none`
+Format: `- [ ] T-001 · <what> · owner: <a first name|claude|chatgpt|local|any> · added YYYY-MM-DD · due YYYY-MM-DD or none`
 An AI takes a task by adding `· taken: <agent-name> YYYY-MM-DD`. An AI takes only tasks owned by its own name or "any". Ids are never reused.
 
 ## Open

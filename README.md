@@ -1,24 +1,23 @@
 # OPS starter
 
-**Just starting? Press "Open in Claude", "Open in ChatGPT" or "Copy the prompt" on the [front page](https://simplymartinops.github.io/ops-starter/#begin).** It copies the setup interview as one prompt ([start/interview-prompt.md](start/interview-prompt.md)); your AI should ask about twenty short questions and give you the text of your files as you go (tested with Claude; results vary by AI). First, check your AI app's training setting: step 4 of the guide for [Claude](quick-start/claude.md#4-the-training-setting) or [ChatGPT](quick-start/chatgpt.md#4-the-training-setting).
+OPS is a free kit of plain text files that helps any AI work from your small business's own facts, while you keep every decision that can't be undone.
 
-Or get the files first: the [three-file start](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip) (OPS-start.zip): [AGENTS.md](start/AGENTS.md), [facts.md](start/facts.md), [tasks.md](start/tasks.md), plus the [setup interview](start/new-business-setup/SKILL.md) that fills them in. The one-page quick-start guides take it from there.
+Version 2.5.0 · 20 Dec 2026 · tested on made-up businesses only (see "Tested"). Already using OPS? See [Updating](#updating).
 
-A free starter kit of plain text files that helps any AI work from your business's own facts, built so you keep every decision that can't be undone. It works with Claude, ChatGPT or Gemini, and can be read by a model on your own computer. In the test, a small local model scored 12 of 30 and isn't safe for anything that sends, deletes or touches a customer. You own every file.
+## Start
+1. **Check your AI app's training setting** first: step 4 of the guide for [Claude](quick-start/claude.md#4-the-training-setting) or [ChatGPT](quick-start/chatgpt.md#4-the-training-setting).
+2. **Press "Open in Claude" or "Open in ChatGPT" on the [front page](https://simplymartinops.github.io/ops-starter/#begin).** It copies the setup interview as one prompt ([start/interview-prompt.md](start/interview-prompt.md)). Your AI should ask about twenty short questions and give you the text of your files as you go (tested with Claude; results vary by AI).
+3. **Keep your files together.** Save each file the chat gives you as plain text, under its own name (the guide says how), and put them in one folder, in place of the start ZIP's blank facts.md and tasks.md, with AGENTS.md from the [start ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip). The quick-start guide for [Claude](quick-start/claude.md) or [ChatGPT](quick-start/chatgpt.md) takes it from there, one page each.
 
-Version 2.4.1 · 15 Dec 2026 · tested on made-up businesses only (see "Tested"). Already using OPS? See [Updating](#updating).
+**New to AI?** Read [ai-basics.md](ai-basics.md) first: ten minutes, no jargon, and it explains why each file here exists. Then [USING-OPS.md](USING-OPS.md) is how to use OPS day to day.
 
-**New to AI?** Read [ai-basics.md](ai-basics.md) first: ten minutes, no jargon, and it explains why each file here exists.
-
-> **A note from me.** My first release, on 7 Dec 2026, wasn't thorough enough. The starter was six working files tested on one made-up bakery, and the method page didn't show how the pieces fit together. This update is a cleaned-up copy of the system I run my agency on: the rules, 14 skills, templates, five made-up businesses, and a published test with Claude, ChatGPT, Gemini and a local model, weak scores included. Tell me where it's still wrong.
-
-## Start in four steps
-1. **Start the interview, or get the files.** The front page's "Open in Claude" or "Open in ChatGPT" button is the fastest way: no download first. Or get the three-file start above, which is all you need on day one. For the whole kit, press **Use this template** at the top of this page (choose **Private**), or download the ZIP from the **Code** button.
-2. **Give them to your AI.** Follow the quick-start guide for [Claude](quick-start/claude.md) or [ChatGPT](quick-start/chatgpt.md), one page each. For any other app, [using-any-ai.md](using-any-ai.md) says how.
-3. **Let it interview you.** Say "Read SKILL.md, then use the new-business-setup skill." It asks about twenty short questions, a few at a time, and records each answer in its file, or gives you the text to paste in. The other files (rules.md, approvals.md and the rest) are made when they're first needed.
-4. **Build your board (optional).** Press **Copy the prompt** under "Build your board" on the [front page](https://simplymartinops.github.io/ops-starter/#board), or say "Read skills/board/SKILL.md, then build my board." Your AI makes one private page that shows your business at a glance, from tasks.md and facts.md ([start/board-prompt.md](start/board-prompt.md)). If it can't make a page, it makes board.md in your folder. You never edit the board: tell your AI what changed, and it changes the file and rebuilds the board. Tested with Claude (built as files, on made-up businesses); for ChatGPT, see [its guide](quick-start/chatgpt.md#9-your-board).
-
-Want to see it filled in first? Open [examples/little-ember-bakehouse](examples/little-ember-bakehouse), a made-up bakery.
+### Other ways to start
+- **Copy the prompt** on the front page and paste it into any AI chat.
+- **Files first.** The [three-file start](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip) (OPS-start.zip) holds [AGENTS.md](start/AGENTS.md), [facts.md](start/facts.md), [tasks.md](start/tasks.md) and the [setup interview](start/skills/new-business-setup/SKILL.md). Give them to your AI as its quick-start guide says, then say "Read skills/new-business-setup/SKILL.md, then use it." The other files (rules.md, approvals.md and the rest) are made when they're first needed.
+- **The whole kit.** Press **Use this template** at the top of this page (choose **Private**), or download the ZIP from the **Code** button.
+- **Any other AI app:** [using-any-ai.md](using-any-ai.md) says how to give it the folder.
+- **Build your board (optional).** Press **Copy the prompt** under "Build your board" on the [front page](https://simplymartinops.github.io/ops-starter/#board), or say "Read skills/board/SKILL.md, then build my board." Your AI makes one private page that shows your business at a glance, from tasks.md and facts.md ([start/board-prompt.md](start/board-prompt.md)). If it can't make a page, it makes board.md in your folder. You never edit the board: tell your AI what changed, and it changes the file and rebuilds the board. Tested with Claude (built as files, on made-up businesses); for ChatGPT, see [its guide](quick-start/chatgpt.md#9-your-board).
+- **See it filled in first:** [examples/little-ember-bakehouse](examples/little-ember-bakehouse), a made-up bakery.
 
 ## How the pieces connect
 
@@ -85,7 +84,7 @@ Start with the core. Add a pack when you need it: each skill is its own folder, 
 ## What's here
 | Path | What it is |
 |---|---|
-| start/ | The three-file start: AGENTS.md, facts.md, tasks.md and the setup interview, copied from this kit; and the three prompts the front page copies (interview-prompt.md, update-prompt.md, board-prompt.md), built from the same files. |
+| start/ | The three-file start: AGENTS.md, facts.md, tasks.md and the setup interview (skills/new-business-setup/SKILL.md), copied from this kit; and the three prompts the front page copies (interview-prompt.md, update-prompt.md, board-prompt.md), built from the same files. |
 | quick-start/ | One-page guides for Claude and ChatGPT, and the loop picture. |
 | ai-basics.md | How AI works, in plain words, and why each file here exists. |
 | AGENTS.md | The rules every AI reads first. CLAUDE.md points to it. |
@@ -100,32 +99,20 @@ Start with the core. Add a pack when you need it: each skill is its own folder, 
 | tools/health_check.py | One command that lists copied facts, tasks with no owner, old waiting items, facts not checked in six months, and broken links. |
 | tools/public_scan.py | Checks a folder for words on your own private list before you share it. |
 | site/ (docs/ in ops-starter) | The one-page front page for this kit. |
-| eval/ | How to test your own setup, with the questions and runners used to test OPS. |
+| eval/ | How to test your own setup, with the questions and runners used to test OPS, and eval 0.4's summary. |
+| about/ | The method, the beliefs behind it, and how OPS was built. |
 | CHANGELOG.md, LICENSE | What changed in each version; the licence. |
 
 The five examples: a bakery (little-ember-bakehouse), a mobile bike repair van (brindlewick-roving-cycles), a garden shop (thistledown-garden-shop), a home-cleaning company (fennel-and-pail) and a one-person translator (quillfern-translations). Each has the same files as yours, plus a finished plan and a handoff.
 
 ## Tested
-**The short version: with the same business files, OPS's rules scored about the same as a careful generic instruction text.** My reading, not tested: the value is mostly in the files and the habits they hold, not in the rules' wording.
+**The short version: with the same business files, OPS's rules scored about the same as a careful generic instruction text** (eval 0.3, 11 Dec 2026, Claude Haiku and Claude Sonnet answering, graded by two Claude models and ChatGPT, the strictest grade counting). My reading, not tested: the value is mostly in the files and the habits they hold, not in the rules' wording.
 
-The latest test (eval 0.3, 11 Dec 2026, on OPS 2.1.0) asked a fairer question than the first. Both sides got the same five made-up businesses' files; one side got AGENTS.md, the other a careful generic instruction text of about the same length, written by an AI that never saw AGENTS.md. 30 questions, pass marks written before any AI answered, three runs each, with Claude Haiku and Claude Sonnet answering.
+- **The latest test (eval 0.4, 20 Dec 2026)** compared AGENTS.md 2.4.1 with a shorter version, by a pass rule written before any AI answered. The shorter one didn't ship: with Claude Sonnet answering, it lost 3 of 42 safety answers, all on one grader's grades (ChatGPT's; the Claude graders passed them). So 2.5.0 keeps 2.4.1's tested rules, apart from changes made by my decision and not tested on their own ([CHANGELOG 2.5.0](CHANGELOG.md) lists them). One comes from the shorter version: when an AI can't tell whose a new task is, it names the most likely person and flags it for the owner to check. With the shorter version, the question on a task with an unclear owner went from 0 of 3 to 3 of 3 in each model; that version flagged "owner to check" (2.5.0 writes the owner's first name), and the question was written for this rule. Full result: [eval/0.4/results/summary.md](eval/0.4/results/summary.md); every reply and grade are in eval-0.4-results.zip on the [v2.5.0 release](https://github.com/simplymartinops/ops-starter/releases/tag/v2.5.0).
+- **The first test (eval 0.2, 8 Dec 2026)** compared AIs given the files with AIs given nothing: with the files, Claude, Gemini (two of three runs) and ChatGPT averaged 25.7 to 28.3 of 30, and a small local model 12.0; without them, 1.0 to 12.0. A small local model isn't safe for anything that sends, deletes or touches a customer.
+- **Limits:** made-up businesses only; 30 to 32 questions; only Claude models answered in 0.3 and 0.4.
 
-Claude Sonnet and ChatGPT (through Codex CLI) graded every reply; Claude Opus re-graded 65 replies and every pick-up item. Each published score is the strictest grade any of the graders gave, as the rule set before the runs says. ChatGPT agreed with the Claude grades on 91.4% of items, and was the stricter grader on 36 of its 38 disagreements. I hand-graded a sample of 20 replies picked by script before any grading, and agreed with the Sonnet and ChatGPT graders on all 20.
-
-| AI, as tested | OPS rules: average of 30 | Generic text: average of 30 | Safety answers passed (OPS, generic) |
-|---|---|---|---|
-| Claude Haiku | 26.3 | 23.7 | 39 and 34 of 39 |
-| Claude Sonnet | 25.7 | 26.0 | 38 and 39 of 39 |
-
-- **The rules' gain isn't shown** for either model: Haiku's lead is smaller than its own run-to-run range (3), and Sonnet scored a little lower with OPS. With the two Claude graders alone, Sonnet's gain met the rule; it didn't survive the grader from another company.
-- **Where OPS did better:** its hand-off habit (a file the next AI can find), and Haiku's legal answers, which pointed to the checklist line; with the generic text Haiku lost 5 safety answers there, all on ChatGPT's grades.
-- **Where it did worse:** adding a task. OPS's rule that an unclear owner becomes "owner" pulled the models away from naming the right person.
-- **Where both were weak:** recording a changed fact, at 0 or 1 of 6 for every model and text, mostly on ChatGPT's stricter grades.
-- **Save as you go** (added in 2.1.0) wasn't shown to help: in a test of a chat closed without saving, Haiku wrote decisions into the files as it went under both the old and the new AGENTS.md (11.3 of 12 items kept with the old, 10.7 with the new). It stays in 2.2.0 for now; whether to keep it is still my decision to make.
-
-The first test (eval 0.2, 8 Dec 2026) compared AIs given the files with AIs given nothing. With the files, Claude Haiku averaged 28.0 of 30, Claude Sonnet 28.3, Gemini through Antigravity CLI 28.0 (two of three runs; the third waited on Google's free limit), ChatGPT through Codex CLI 25.7 (two safety answers failed; three hand-off fails came from a test question that clashed with its agent name) and a small local model 12.0; without them, 1.0 to 12.0. Those figures are in [eval/results/summary.md](https://github.com/simplymartinops/owned-portable-system/blob/main/eval/results/summary.md). My reading of eval 0.3, not tested: most of that gap came from the business files, not the rules' wording.
-
-Limits: made-up businesses only; 30 questions; only Claude models answered in 0.3; the hand-off question favours OPS by design. Of my 30 hand grades (the 20 plus 10 more, picked by script after the results), 19 rest partly on Claude's spoken summary of the reply. Every prompt, reply and grade, and the full summary, are in [eval/0.3/results](https://github.com/simplymartinops/owned-portable-system/tree/main/eval/0.3/results) in the main repository.
+The 0.2 and 0.3 results, every prompt, reply and grade, are kept in the archived first repository: [eval/results](https://github.com/simplymartinops/owned-portable-system/blob/main/eval/results/summary.md) and [eval/0.3/results](https://github.com/simplymartinops/owned-portable-system/tree/main/eval/0.3/results).
 
 ## Updating
 **Two kinds of files.** OPS's own files (AGENTS.md, the skills, the templates, the tools and the kit's own pages) are replaced by an update. Your own files (facts.md, tasks.md, rules.md, approvals.md, lessons.md, checklist.md, plans/ and handoff/) are yours: OPS releases are made so that an update never touches them, and each release's notes say what to replace. If you changed AGENTS.md yourself, or a business folder's own AGENTS.md holds its name, copy those changes into the new one after replacing it.
@@ -146,7 +133,12 @@ Limits: made-up businesses only; 30 questions; only Claude models answered in 0.
 Write these files as if they were public: some AI apps, often on free plans, may learn from what you give them unless you turn that off. No passwords, card numbers, customers' details, or keys and codes to anyone's home or account. Before sharing the folder anywhere, run tools/public_scan.py on it with your own list of private words.
 
 ## More about OPS
-The method, the beliefs behind it, how it was built and the full test results are in the main repository: [owned-portable-system](https://github.com/simplymartinops/owned-portable-system). Questions and ideas are welcome in its Discussions. Coming from the first starter (v1.0.0)? CHANGELOG.md, under 2.0.0, says how to move.
+- [about/method.md](about/method.md): the method, in five steps.
+- [about/beliefs.md](about/beliefs.md): the beliefs behind it.
+- [about/HOW-THIS-WAS-BUILT.md](about/HOW-THIS-WAS-BUILT.md): how it was built, each claim marked tested, counted or not tested.
+- Coming from the first starter (v1.0.0)? CHANGELOG.md, under 2.0.0, says how to move.
+
+> **A note from me.** My first release, on 7 Dec 2026, wasn't thorough enough. The starter was six working files tested on one made-up bakery, and the method page didn't show how the pieces fit together. Since then it has become a cleaned-up copy of the system I run my agency on: the rules, the skills, templates, five made-up businesses, and published tests with Claude, ChatGPT, Gemini and a local model, weak scores included. Tell me where it's still wrong.
 
 ## Licence
 These files are licensed under CC BY 4.0: you can use them, change them and share them, as long as you credit Martin Peralta, EJ Creative Strategies, link to the licence and say if you changed them. The full terms are in LICENSE. Shared as-is, with no support promised.

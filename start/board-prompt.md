@@ -27,7 +27,7 @@ AGENTS.md, facts.md, tasks.md, rules.md if there is one, USING-OPS.md if there i
   - done: `- [x] … · done YYYY-MM-DD · result: …` (the result may be missing; the line still counts)
   - Any line may end with `· taken: agent YYYY-MM-DD`. Example lines in braces `{…}` are template text: skip them.
 - **The owner** is the person named "owner" in a task, or the owner's first name from facts.md, "People and roles" (the row whose role says owner).
-- **facts.md** is Markdown tables. A row is **to confirm** when it has a Status column saying "to confirm" or "unconfirmed", or, with no Status column, when its value or source says "unconfirmed" or "to confirm", or still holds a `{blank}`. A row whose Status says "not needed today" is shown nowhere. Every other row is **confirmed**.
+- **facts.md** is Markdown tables. A row is **to confirm** when it has a Status column saying "to confirm" or "unconfirmed", or, with no Status column, when its value or source says {CONFIRM}, "unconfirmed" or "to confirm", or still holds a `{blank}`. A row whose Status says "not needed today" is shown nowhere. Every other row is **confirmed**.
 - **A main-job skill** (one with `## On the board`) names one extra section and, if it wants, the third big number, and says which lines of which file they come from. Nothing else from a skill goes on the board.
 - **A line you can't read** goes in a small "Couldn't read" list at the bottom, with its file and line number. Never drop a line silently, and never guess what it meant.
 

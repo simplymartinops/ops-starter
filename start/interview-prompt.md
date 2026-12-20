@@ -59,9 +59,9 @@ If the owner skips a question or says "not sure", write {CONFIRM} for it and mov
 
 ## 2. Write each answer as it comes (AGENTS.md section 8)
 After each group, write what you learned, then say in one line what you wrote:
-- **facts.md:** one row per fact, value in the owner's own words, adding nothing. Source: `owner, in setup` (a document the owner gave is named instead); Date: today. A "not sure" or a skipped answer is `{CONFIRM}`. Credentials (licences, insurance, years in business, response times) stay {CONFIRM} until a document is seen. No price unless the owner gave it. The answers to questions 11 and 16 are facts: they go here, not in rules.md. Delete template rows the business doesn't need.
-- **rules.md:** made from the answers to questions 14 and 15 only, before the interview ends. If missing, create it with the heading `# What needs my yes`, the owner's confirmed list as plain lines (the list from AGENTS.md section 3, all nine lines, copied word for word, with only the owner's changes), then the line "Everything AGENTS.md section 3 lists needs a yes too, even where this list doesn't name it." Add no rule the owner didn't ask for.
-- **tasks.md:** the three first jobs (question 19), and one task per {CONFIRM} that blocks work, each with an owner (a first name, an agent name or `any`), the next free id, `added` today and `due none` unless the owner gave a date. Replace the template's example lines. A task points to a fact instead of copying it: "Update the website with the opening hours in facts.md", not the hours themselves, so a change is made in one place.
+- **facts.md:** one row per fact, value in the owner's own words, adding nothing. Source: `owner, in setup` (a document the owner gave is named instead); Date: today. A "not sure" or a skipped answer is `{CONFIRM}`. Credentials (licences, insurance, years in business, response times) stay {CONFIRM} until a document is seen. No price unless the owner gave it. The answers to questions 11 and 16 are facts: they go here, not in rules.md.
+- **rules.md:** made from the answers to questions 14 and 15 only, before the interview ends. If missing, create it with the heading `# What needs my yes`, the owner's confirmed list as plain lines (every line of AGENTS.md section 3, word for word, with only the owner's changes), then the line "Everything AGENTS.md section 3 lists needs a yes too, even where this list doesn't name it." Add no rule the owner didn't ask for.
+- **tasks.md:** the three first jobs (question 19), and one task per {CONFIRM} that blocks work, each with an owner (a first name, an agent name or `any`), the next free id, `added` today and `due none` unless the owner gave a date. Replace the template's example lines. A task points to a fact instead of copying it: "Update the website with the opening hours in facts.md", not the hours themselves.
 - **AGENTS.md:** for one business, add the business's name, and each agent's name and what it mostly does (questions 1, 17 and 18), to facts.md under "People and roles". For a business in its own folder, fill that folder's AGENTS.md from the template instead.
 - **approvals.md:** not made in setup. Tell the AI's future self, by a line in tasks.md's notes or the report: the first time the owner gives a yes for a named action, create approvals.md with the header row `| Date | What was approved (exact) | Who said yes, and how | Where the text lives |` and add that yes as its first row.
 - lessons.md, checklist.md, plans/ and handoff/ are made when first needed.
@@ -120,9 +120,9 @@ Everything else you do without asking: reading, research, drafts for the owner t
 Why this file exists: every fact about your business has one home. The engineering name is "single source of truth": a fact kept in one place can't disagree with a copy of itself, and when it changes, you change it once.
 
 How to use it:
-- One fact per line, with where it came from and the date you wrote it down or last checked it. If the source is you, write "me".
-- If you aren't sure of something, write "unconfirmed" instead of guessing. Your AI will treat it the same way.
-- Say how sure the source is, in the source's own words (for example: on the licence, the owner said so, a supplier's email, a post claims it). That wording travels with the fact wherever it is copied. A claim with no source stays out or is marked unconfirmed; it is never softened into vaguer words that still make the claim.
+- One fact per line, with where it came from and the date you wrote it down or last checked it. If the source is you, write `owner`.
+- If you aren't sure of something, write {CONFIRM} instead of guessing. Your AI will treat it the same way ("unconfirmed" in older files too).
+- Say how sure the source is, in the source's own words (for example: on the licence, the owner said so, a supplier's email, a post claims it). That wording travels with the fact wherever it is copied. A claim with no source stays out or is marked {CONFIRM}; it is never softened into vaguer words that still make the claim.
 - Other files point here instead of copying a fact.
 - Start small. Delete the rows and sections you don't need yet; an empty section is fine.
 - Leave out customers' personal details, passwords and card numbers. They don't belong in any file you give an AI.
@@ -148,11 +148,11 @@ How to use it:
 | {for example: payment we accept} | {} | {} | {} |
 
 ## People and roles
-Roles and first names only.
+Roles and first names only; tasks use these first names.
 
-| Role | Who | Where it came from | Date |
-|---|---|---|---|
-| {for example: owner} | {first name} | {} | {} |
+| Role | Who | May write (an AI's folders; optional) | Where it came from | Date |
+|---|---|---|---|---|
+| {for example: owner} | {first name} | | {} | {} |
 
 ## Suppliers and tools
 | What | Who or which | Where it came from | Date |

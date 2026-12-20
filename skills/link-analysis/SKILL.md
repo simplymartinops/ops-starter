@@ -37,7 +37,7 @@ Read facts.md, rules.md, lessons.md and earlier link-analysis handoffs first, so
 Run `reference/idea-checklist.md` on every idea. Group findings by what matters to the business, not link by link, and say plainly which links are low value.
 
 ## 4. Propose
-End each batch with zero to two concrete proposals, or "nothing to adopt". Add each as a task in tasks.md with the source link. An idea that would change a rule, a price, a public claim or anything a customer sees is written as a "Proposed:" task in tasks.md, owned by `owner`, and waits for the owner's yes. Record one line per link, rejected ideas too, in the handoff for this batch (handoff/ by the naming rule), so nobody pitches them again.
+End each batch with zero to two concrete proposals, or "nothing to adopt". Add each as a task in tasks.md with the source link. An idea that would change a rule, a price, a public claim or anything a customer sees is written as a "Proposed:" task in tasks.md, owned by the owner (their first name), and waits for the owner's yes. Record one line per link, rejected ideas too, in the handoff for this batch (handoff/ by the naming rule), so nobody pitches them again.
 
 ## Source
 Part of OPS core (the version is in CHANGELOG.md), from https://github.com/simplymartinops/ops-starter. Licence: CC BY 4.0, credit Martin Peralta, EJ Creative Strategies (full terms in LICENSE).

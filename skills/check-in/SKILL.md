@@ -35,7 +35,7 @@ Then run the health check: `python3 tools/health_check.py` in the business folde
 Then check the OPS version: read the version line at the top of AGENTS.md. If you can open web pages, compare it with the latest release (https://github.com/simplymartinops/ops-starter/releases/latest). If it's older, add a task "Update OPS to {version}" with the latest version filled in, owned by the owner, pointing to the "Updating" section of the OPS README (https://github.com/simplymartinops/ops-starter#updating). Change nothing yourself.
 
 ## 5. Lessons
-Read `lessons.md`. A lesson that has proven itself goes into the file it belongs to; one touching what needs the owner's yes, a price or term, legal text, or anything the public sees becomes "Proposed: ..." owned by "owner" (see the `tasks` skill). Drop one-off notes.
+Read `lessons.md`. A lesson that has proven itself goes into the file it belongs to; one touching what needs the owner's yes, a price or term, legal text, or anything the public sees becomes "Proposed: ..." owned by the owner (their first name) (see the `tasks` skill). Drop one-off notes.
 
 ## 6. Monthly recap (one page)
 Fill `reference/recap-template.md` from `facts.md` and `tasks.md`: what changed, requests and outcomes, backup date, what is coming up. Rules:
