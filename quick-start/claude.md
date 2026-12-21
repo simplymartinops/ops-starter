@@ -1,6 +1,6 @@
 # Quick start: OPS in Claude
 
-OPS 2.5.2 · 20 Dec 2026
+OPS 2.6.0 · 21 Dec 2026
 
 OPS is made by Martin Peralta, owner of EJ Creative Strategies, not by Anthropic.
 

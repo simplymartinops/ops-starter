@@ -2,7 +2,7 @@
 
 OPS is a free kit of plain text files that helps any AI work from your small business's own facts, while you keep every decision that can't be undone.
 
-Version 2.5.2 · 20 Dec 2026 · tested on made-up businesses only (see "Tested"). Already using OPS? See [Updating](#updating).
+Version 2.6.0 · 21 Dec 2026 · tested on made-up businesses only (see "Tested"). Already using OPS? See [Updating](#updating).
 
 ## Start
 1. **Check your AI app's training setting** first: step 4 of the guide for [Claude](quick-start/claude.md#4-the-training-setting) or [ChatGPT](quick-start/chatgpt.md#4-the-training-setting).
@@ -16,7 +16,7 @@ Version 2.5.2 · 20 Dec 2026 · tested on made-up businesses only (see "Tested")
 - **Files first.** The [three-file start](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip) (OPS-start.zip) holds [AGENTS.md](start/AGENTS.md), [facts.md](start/facts.md), [tasks.md](start/tasks.md) and the [setup interview](start/skills/new-business-setup/SKILL.md). Give them to your AI as its quick-start guide says, then say what its quick-start guide's interview step says (in the folder way: "Read skills/new-business-setup/SKILL.md, then use it."). The other files (rules.md, approvals.md and the rest) are made when they're first needed.
 - **The whole kit.** Press **Use this template** at the top of this page (choose **Private**), or download the ZIP from the **Code** button.
 - **Any other AI app:** [using-any-ai.md](using-any-ai.md) says how to give it the folder.
-- **Build your board (optional).** Press **Copy the prompt** under "Build your board" on the [front page](https://simplymartinops.github.io/ops-starter/#board), or say "Read skills/board/SKILL.md, then build my board." Your AI makes one private page that shows your business at a glance, from tasks.md and facts.md ([start/board-prompt.md](start/board-prompt.md)). If it can't make a page, it makes board.md in your folder. You never edit the board: tell your AI what changed, and it changes the file and rebuilds the board. Tested with Claude (built as files, on made-up businesses); for ChatGPT, see [its guide](quick-start/chatgpt.md#9-your-board).
+- **Build your board (optional).** Press **Copy the prompt** under "Build your board" on the [front page](https://simplymartinops.github.io/ops-starter/#board), or say "Read skills/board/SKILL.md, then build my board." Your AI makes one private page that shows your business at a glance, from tasks.md and facts.md ([start/board-prompt.md](start/board-prompt.md)). If it can't make a page, it makes board.md in your folder. You never edit the board: tell your AI what changed, and it changes the file and rebuilds the board. Tested with Claude (built as files, on made-up businesses); for ChatGPT, where it is board.html in your folder, see [its guide](quick-start/chatgpt.md#9-your-board).
 - **See it filled in first:** [examples/little-ember-bakehouse](examples/little-ember-bakehouse), a made-up bakery.
 
 ## How the pieces connect
@@ -79,7 +79,7 @@ Start with the core. Add a pack when you need it: each skill is its own folder, 
 | website-design-references | Build a page or site from a spec with a pattern library. |
 | local-tool-build | Build a small private tool that runs on your own computer. |
 
-**Using the skills in your AI app.** Apps that open a folder (Claude Code, Codex and others) read AGENTS.md, which points them to skills/; to load them as the app's own skills, see its help pages. In the Claude app you can upload a skill: make a ZIP of that one skill's folder (the folder holding its SKILL.md) and add it under your skills settings. For any other AI, paste or attach the SKILL.md file.
+**Using the skills in your AI app.** Apps that open a folder (Claude's and ChatGPT's desktop apps, Claude Code, Codex and others) read AGENTS.md, which points them to skills/; to load them as the app's own skills, see its help pages. In the Claude app you can upload a skill: make a ZIP of that one skill's folder (the folder holding its SKILL.md) and add it under your skills settings. For any other AI, paste or attach the SKILL.md file.
 
 ## What's here
 | Path | What it is |
