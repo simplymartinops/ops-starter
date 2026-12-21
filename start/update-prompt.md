@@ -16,7 +16,7 @@ The ChatGPT guide now shows how to work straight on your folder; no rule changes
 - **quick-start/chatgpt.md:** the main route is now the folder way: a project in ChatGPT's desktop app with your business folder added and made primary, so ChatGPT writes your files itself. It says where the project's instructions go, to choose "Ask for approval" so requests come to you, how to make the board as board.html with a shortcut, and what the phone can and can't see. The upload way stays as one numbered route for the Free and Go plans, a web browser, or when you can't add a folder.
 - **What it rests on:** OpenAI's own pages, opened 21 Dec 2026, for adding a folder, making it primary, the permission choices and the Microsoft Store install. Some screens (Project settings, Advanced settings, where the instructions go) aren't on a page we could open; they come from one setup on one Windows laptop with ChatGPT Plus on 21 Dec 2026, and the guide marks each one. The folder way wasn't checked on a Mac, the Free, Go or Pro plan, or ChatGPT Business.
 - **using-any-ai.md, the ChatGPT row:** the folder project comes first; Codex and its permission profile follow, for technical users.
-- **README.md and the front page:** the ChatGPT board line, and a link to the guide's board step that went to the top of the page.
+- **README.md and the front page:** the ChatGPT board line, and a fixed link to the guide's board step (it used to go to the top of the page). The front page also says what to do if your AI doesn't know "update my board": paste the prompt again.
 
 ## 2.5.2 · 20 Dec 2026
 To update: replace quick-start/claude.md and README.md. AGENTS.md changes only its version line; replace it too if you want it to read 2.5.2. Your own files are untouched.

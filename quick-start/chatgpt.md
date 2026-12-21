@@ -5,14 +5,14 @@ OPS 2.6.0 · 21 Dec 2026
 OPS is made by Martin Peralta, owner of EJ Creative Strategies, not by OpenAI.
 
 You need a ChatGPT account and the three-file start (AGENTS.md, facts.md, tasks.md) plus the setup interview file (skills/new-business-setup/SKILL.md). There are two ways:
-- **The folder way** (steps 1 to 10): the ChatGPT desktop app works straight on the folder on your computer and writes your files itself. Use it on Plus, where we checked it. OpenAI also lists local chats for Pro and Business; we haven't checked those. On Free or Go, use the upload way.
+- **The folder way** (steps 1 to 10): the ChatGPT desktop app works straight on the folder on your computer and writes your files itself. Use it on Plus, where we checked it. OpenAI also lists local chats (chats in the desktop app that can work with files on your computer) for Pro and Business; we haven't checked those. On Free or Go, use the upload way.
 - **The upload way** (after step 10): the project holds uploaded copies, and you replace them when they change. Use it on the Free or Go plan, in a web browser, or if you can't add a folder.
 
 > **Fastest way: no download first.**
 > 1. Make your account and set the training setting (steps 1, 2 and 4 below).
 > 2. On the [OPS front page](https://simplymartinops.github.io/ops-starter/#begin), press **Open in ChatGPT**. ChatGPT opens: paste the prompt into the message box (Cmd-V on a Mac, Ctrl-V on Windows). Read its first lines, which say what it will do, then press send.
 > 3. Your AI should ask about twenty short questions and give you the text of facts.md, tasks.md and rules.md as you go (tested with Claude; results vary by AI). If it gives only some lines, ask for the whole file.
-> 4. Make a new folder named after your business (for example in Documents) and save each file there, replacing your last copy of the same file (saving after each group of questions is safest; the last version is the one that counts): open a new plain-text file (in TextEdit choose Format, then Make Plain Text, and if it asks, choose Use .md; or use Notepad), paste the text, and save it as facts.md, tasks.md or rules.md (in Notepad, set the type to All files so it doesn't add .txt).
+> 4. Make a new folder named after your business (for example in Documents) and save each file there, replacing your last copy of the same file (saving after each group of questions is safest; the last version is the one that counts): open a new plain-text file (in TextEdit choose Format, then Make Plain Text, and if it asks, choose Use .md; or use Notepad), paste that one file's text (from its first line, which starts with #, to its last; if you see no #, ask for the file as plain text in a code block), and save it as facts.md, tasks.md or rules.md (in Notepad, set the type to All files so it doesn't add .txt).
 > 5. At the end, download the [start ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip) and unpack it (on a Mac, double-click it; on Windows, right-click it and choose Extract All). Delete the blank facts.md and tasks.md that came in the ZIP, then move everything else, folders included, into your business folder, beside your own saved files. You have now done step 5 of the guide below.
 > 6. On Plus (or Pro or Business, which we haven't checked), do step 3 (the desktop app), then go on from step 6. On Free or Go, go to [the upload way](#the-upload-way-free-plan-a-web-browser-or-no-folder) and start at its step 3, **Make the project**. Either way, the interview is done, so don't send its message again. In the folder way, still do the rest of step 7 (Work, and Ask for approval) in each new chat.
 >
@@ -22,7 +22,7 @@ You need a ChatGPT account and the three-file start (AGENTS.md, facts.md, tasks.
 >
 > ![ChatGPT's reply: Group 1 of 6, the business, with four questions: the business's name, what it does in one sentence, where it is, and when it's open.](img/chatgpt-first-questions.png)
 >
-> Screenshots taken signed out, 12 Dec 2026, with an earlier wording of the prompt; your AI's wording may differ.
+> Screenshots taken signed out, 12 Dec 2026, with an earlier wording of the prompt (it says "step 1" where the prompt now says "step 4"); your AI's wording may differ.
 >
 > The steps below are the full way: a project in ChatGPT's desktop app, working straight on your business folder.
 
@@ -54,7 +54,7 @@ Checked: https://chatgpt.com/download, 20 Dec 2026; https://learn.chatgpt.com/do
 
 ## 4. The training setting
 Decide whether your chats may be used to train OpenAI's models.
-- **Free, Go, Plus and Pro:** at chatgpt.com, click your profile icon (bottom left), then **Settings**, then **Data controls**. The setting **Improve the model for everyone** decides it. Turn it off if you'd rather they weren't used. It covers your whole account, on the computer and on the phone (on a phone, Settings is under the menu at the top). No OpenAI page we could open says whether this setting covers work on a folder.
+- **Free, Go, Plus and Pro:** at chatgpt.com, click your profile icon (bottom left), then **Settings**, then **Data controls**. The setting **Improve the model for everyone** decides it. Turn it off if you'd rather they weren't used. It covers your whole account, on the computer and on the phone (on a phone, Settings is under the menu at the top). No OpenAI page we could open says whether this setting covers work on a folder, so keep anything you wouldn't want used out of the folder.
 - **Business:** OpenAI doesn't train its models on your workspace's data by default, so you don't need to change a setting. Business runs under OpenAI's Services Agreement, which includes its data processing addendum (the part of OpenAI's terms about how it handles personal data for your business).
 
 On the folder way your files can stay on your computer, but the parts ChatGPT reads for a job may be sent to OpenAI, like anything you type. So whatever the plan, customers' personal details (such as names, phone numbers, emails and addresses) stay out of these files and out of your chats (an OPS rule, AGENTS.md section 7).
@@ -144,6 +144,8 @@ Checked: https://help.openai.com/en/articles/10169521 (making a project, adding 
 - **project**: a space in ChatGPT that keeps one business's chats, instructions and files together.
 - **chat**: one conversation with your AI. Start a new chat for each new job.
 - **primary**: the one folder in a project that new chats start in. Yours is the folder that holds AGENTS.md.
+- **Codex**: another part of the ChatGPT app, made for technical work. You don't need it for these steps.
+- **OpenAI**: the company that makes ChatGPT.
 - **Work**: ChatGPT's way of doing longer jobs, such as changing files. Newer versions of the app may not show it as a separate choice.
 - **Ask for approval**: the permission choice that sends ChatGPT's requests to you. With "Approve for me", an AI reviewer answers some of them instead.
 - **Instructions**: short text you paste into a settings box. A project's instructions are given to every chat in that project.
