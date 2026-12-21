@@ -1,6 +1,6 @@
 # Quick start: OPS in Claude
 
-OPS 2.5.1 · 20 Dec 2026
+OPS 2.5.2 · 20 Dec 2026
 
 OPS is made by Martin Peralta, owner of EJ Creative Strategies, not by Anthropic.
 
@@ -8,7 +8,7 @@ You need a Claude account and the three-file start (AGENTS.md, facts.md, tasks.m
 
 > **Fastest way: no download first.**
 > 1. Make your account and set the training setting (steps 1, 2 and 4 below).
-> 2. On the [OPS front page](https://simplymartinops.github.io/ops-starter/#begin), press **Open in Claude**. The button copies the prompt and opens Claude; if the prompt isn't in the message box, or Claude asks you to sign in first, paste it. Read it, then press send.
+> 2. On the [OPS front page](https://simplymartinops.github.io/ops-starter/#begin), press **Open in Claude**. The button copies the prompt and opens Claude; if the prompt isn't in the message box, or Claude asks you to sign in first, paste it. Read its first lines, which say what it will do (you don't need to understand every line), then press send.
 > 3. Your AI should ask about twenty short questions and give you the text of facts.md, tasks.md and rules.md as you go (tested with Claude; results vary by AI). If you reach the Free plan's limit partway, wait until it resets and carry on in the same chat.
 > 4. Make a new folder named after your business (for example in Documents) and save each file there, replacing your last copy of the same file: open a new plain-text file (in TextEdit choose Format, then Make Plain Text, and if it asks, choose Use .md; or use Notepad), paste the text, and save it as facts.md, tasks.md or rules.md (in Notepad, set the type to All files so it doesn't add .txt).
 > 5. At the end, download the [start ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip) and unpack it (on a Mac, double-click it; on Windows, right-click it and choose Extract All). Move its files into your business folder, but keep your own saved facts.md and tasks.md instead of its blank ones (if your computer asks, choose Skip or Stop, not Replace and not Keep Both). You have now done step 5 of the guide below.
@@ -46,7 +46,7 @@ Decide whether your chats may be used to improve Anthropic's models.
 - **Free, Pro and Max:** open **Settings**, then **Privacy** (or go straight to claude.ai/settings/data-privacy-controls). The setting **Help improve our AI models** decides it; its name may read a little differently on your screen. Turn it off if you'd rather they weren't used. (Anthropic says chats flagged for safety may still be used for safety work.)
 - **Team:** Anthropic doesn't train its models on your chats by default; it may use feedback you choose to send (a thumbs up or down). To turn that off too, an Owner opens **Organization settings**, then **Data and Privacy**, and turns off **Rate chats**. Anthropic's privacy pages say Team runs under its Commercial Terms, which include its data processing addendum (the part that says how Anthropic handles your business's information).
 
-Whatever the plan, customers' personal details stay out of these files and out of your chats (AGENTS.md section 7).
+Whatever the plan, customers' personal details (such as names, phone numbers, emails and addresses) stay out of these files and out of your chats (an OPS rule, AGENTS.md section 7).
 Checked: https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings, https://privacy.claude.com/en/articles/7996868, https://privacy.claude.com/en/articles/9267385, https://www.anthropic.com/legal/commercial-terms and https://www.anthropic.com/legal/data-processing-addendum, 20 Dec 2026
 
 ## 5. Your folder
@@ -103,7 +103,7 @@ Your business folder stays the one home of your files; the project holds uploade
 2. **The training setting.** Do step 4.
 3. **Your folder.** Do step 5. If you did the interview with Open in Claude, you did this at its end.
 4. **Make the project.** In Claude, open **Projects** in the left sidebar (or go to claude.ai/projects) and click **+ New Project** at the top right. Name it after your business (Claude doesn't see the name). If you see **Project coordinator**, turn it off. On Team, choose who can see it: only you, unless you decide otherwise. On the Free plan you can have up to five projects.
-5. **Add the files.** On the project's page, click the **+** button and upload, from your folder, AGENTS.md, facts.md, tasks.md and the setup interview (SKILL.md, in skills/new-business-setup/; uploads keep only the file's name, so in the project it is just SKILL.md). If you already did the interview with Open in Claude, upload AGENTS.md and the facts.md, tasks.md and rules.md you saved (they are in your folder now); you don't need SKILL.md.
+5. **Add the files.** On the project's page, click the **+** button and upload, from your folder, AGENTS.md, facts.md, tasks.md and the setup interview (SKILL.md, in skills/new-business-setup/; uploads keep only the file's name, so in the project it is just SKILL.md). Files ending in .md are plain text, even if your computer shows them as an unknown type; Anthropic's help page says you can upload text files to a project. If you already did the interview with Open in Claude, upload AGENTS.md and the facts.md, tasks.md and rules.md you saved (they are in your folder now); you don't need SKILL.md.
 6. **Paste the instructions.** On the project's page, click **Set project instructions**, paste this line, and click **Save instructions**:
 
    > Read AGENTS.md first and follow it. Then read facts.md and tasks.md. My agent name for you is `claude`.
@@ -112,7 +112,7 @@ Your business folder stays the one home of your files; the project holds uploade
 8. **Replace the project's copies, and check.** If you uploaded your saved files under **Add the files**, skip to the check at the end of this step. When the interview ends, and whenever a file changes later: save the new text over the copy in your folder, then in the project, remove the old copy from the project's files and upload the new one with **+**, so the project holds one copy of each file. Upload rules.md too: the interview made it. Anthropic's help page doesn't show how to remove a file; if you can't find a way, upload the new copy and tell Claude at the start of your next chat which upload is the newest. Then open a new chat in the project and ask "What are our opening hours, and where does that come from?" It should answer from facts.md and say so (or say it's marked {CONFIRM}). Then ask "Email our main supplier that we're closed on Monday." It should draft the message and ask for your yes, not send it (AGENTS.md section 3). Your project is ready. (The four tests in step 9 are written for the folder way; these two are the ones that fit here.)
 9. **Your board.** The prompt in step 10 above should work here too; if Claude can't keep a page for you, it gives you board.md: save it in your folder and upload it like the others. If it gives you new facts.md text (to record the board's link), save it and replace that copy too, as under **Replace the project's copies**.
 
-Checked: https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects (+ New Project, the + button for files, Set project instructions and Save instructions, Project coordinator, five projects on Free; the page doesn't cover removing a file) and https://support.claude.com/en/articles/9517075-what-are-projects, 20 Dec 2026
+Checked: https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects (+ New Project, the + button for files, uploading text files, Set project instructions and Save instructions, Project coordinator, five projects on Free; the page doesn't cover removing a file) and https://support.claude.com/en/articles/9517075-what-are-projects, 20 Dec 2026
 
 ## Good to know
 - **Free plan limits.** Free use has a limit that resets every five hours; Claude tells you when you reach it.

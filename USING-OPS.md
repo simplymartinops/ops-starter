@@ -1,6 +1,6 @@
 # How to use OPS well
 
-OPS 2.5.1 · 20 Dec 2026
+OPS 2.5.2 · 20 Dec 2026
 
 Your setup is done (the quick-start guide for [Claude](quick-start/claude.md) or [ChatGPT](quick-start/chatgpt.md)). This page is how to use OPS day to day so it keeps working for you. The rules themselves are in [AGENTS.md](AGENTS.md); where this page and AGENTS.md differ, AGENTS.md wins.
 

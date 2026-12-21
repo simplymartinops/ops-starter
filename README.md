@@ -2,14 +2,14 @@
 
 OPS is a free kit of plain text files that helps any AI work from your small business's own facts, while you keep every decision that can't be undone.
 
-Version 2.5.1 · 20 Dec 2026 · tested on made-up businesses only (see "Tested"). Already using OPS? See [Updating](#updating).
+Version 2.5.2 · 20 Dec 2026 · tested on made-up businesses only (see "Tested"). Already using OPS? See [Updating](#updating).
 
 ## Start
 1. **Check your AI app's training setting** first: step 4 of the guide for [Claude](quick-start/claude.md#4-the-training-setting) or [ChatGPT](quick-start/chatgpt.md#4-the-training-setting).
 2. **Press "Open in Claude" or "Open in ChatGPT" on the [front page](https://simplymartinops.github.io/ops-starter/#begin).** It copies the setup interview as one prompt ([start/interview-prompt.md](start/interview-prompt.md)). Your AI should ask about twenty short questions and give you the text of your files as you go (tested with Claude; results vary by AI).
-3. **Keep your files together.** Save each file the chat gives you as plain text, under its own name (the guide says how), and put them in one folder, in place of the start ZIP's blank facts.md and tasks.md, with AGENTS.md from the [start ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip). The quick-start guide for [Claude](quick-start/claude.md) or [ChatGPT](quick-start/chatgpt.md) takes it from there, one page each.
+3. **Keep your files together.** Save each file the chat gives you (it should give you facts.md, tasks.md and rules.md) as plain text, under its own name (the guide says how), and put them in one folder, in place of the start ZIP's blank facts.md and tasks.md, with AGENTS.md from the [start ZIP](https://github.com/simplymartinops/ops-starter/releases/latest/download/OPS-start.zip). The quick-start guide for [Claude](quick-start/claude.md) or [ChatGPT](quick-start/chatgpt.md) takes it from there, one page each.
 
-**New to AI?** Read [ai-basics.md](ai-basics.md) first: ten minutes, no jargon, and it explains why each file here exists. Then [USING-OPS.md](USING-OPS.md) is how to use OPS day to day.
+**New to AI?** Optional: read [ai-basics.md](ai-basics.md) before you start: ten minutes, no jargon, and it explains why each file here exists. Then [USING-OPS.md](USING-OPS.md) is how to use OPS day to day.
 
 ### Other ways to start
 - **Copy the prompt** on the front page and paste it into any AI chat.

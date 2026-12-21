@@ -1,6 +1,6 @@
 # Quick start: OPS in ChatGPT
 
-OPS 2.5.1 · 20 Dec 2026
+OPS 2.5.2 · 20 Dec 2026
 
 OPS is made by Martin Peralta, owner of EJ Creative Strategies, not by OpenAI.
 

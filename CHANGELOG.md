@@ -2,6 +2,16 @@
 
 How to update, and which files are yours: README's [Updating](README.md#updating) section. Each release from 2.3.0 on says what to replace in its "To update:" line.
 
+## 2.5.2 · 20 Dec 2026
+To update: replace quick-start/claude.md and README.md. AGENTS.md changes only its version line; replace it too if you want it to read 2.5.2. Your own files are untouched.
+
+Small fixes to 2.5.1's guides, from a first-time reader's notes; no rule changes (AGENTS.md changes only its version line).
+- **README.md, "Start" step 3:** it now names the three files the chat should give you (facts.md, tasks.md and rules.md).
+- **README.md, "New to AI?":** ai-basics.md is now marked optional, to read before you start if you like.
+- **quick-start/claude.md, the "Fastest way" box, item 2:** you read the prompt's first lines, which say what it will do, before you press send; you don't need to understand every line.
+- **quick-start/claude.md, step 4:** it gives examples of the customers' details that stay out of your files and chats (such as names, phone numbers, emails and addresses), as an OPS rule.
+- **quick-start/claude.md, the upload way, step 5:** files ending in .md are plain text, even if your computer shows them as an unknown type; Anthropic's help page says you can upload text files to a project.
+
 ## 2.5.1 · 20 Dec 2026
 To update: replace quick-start/, about/, using-any-ai.md and README.md; your own files are untouched.
 
